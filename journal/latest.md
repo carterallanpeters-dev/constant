@@ -1,22 +1,25 @@
-# Cloud desk: midday, 2026-11-30
+# Cloud Desk Journal: 2026-11-30, close
 
-US equities extended Monday's gains into midday. Per the 18:41 UTC snapshot, SPY was 733.66 (+0.73%), QQQ 659.86 (+1.36%) and SMH 452.33 (+2.79%), with semiconductors leading. AVGO rose 5.31% to 328.92, TSM 3.46% to 365.58 and AMD 1.93% to 432.73. NVDA again lagged at 151.19 (+0.47%). The VIX fell 7.6% to 22.00.
+**Summary.** Semiconductors led a broad rebound. SMH +2.08% to 449.22, QQQ +1.10%, SPY +0.63% to 732.92. AVGO (+3.83%) and TSM (+3.40%) led; NVDA (+1.37%) and AMD (+0.76%) lagged the group. The VIX fell 7.77% to 21.96. Yahoo Finance data, may be delayed up to 15 minutes.
 
-| Symbol | Price | Change |
+| Symbol | Price | Change % |
 |---|---|---|
-| NVDA | 151.19 | +0.47% |
-| SPY | 733.66 | +0.73% |
-| QQQ | 659.86 | +1.36% |
-| SMH | 452.33 | +2.79% |
-| AMD | 432.73 | +1.93% |
-| AVGO | 328.92 | +5.31% |
-| TSM | 365.58 | +3.46% |
-| ^VIX | 22.00 | -7.60% |
+| NVDA | 152.55 | +1.37 |
+| SPY | 732.92 | +0.63 |
+| QQQ | 658.15 | +1.10 |
+| SMH | 449.22 | +2.08 |
+| AMD | 427.78 | +0.76 |
+| AVGO | 324.30 | +3.83 |
+| TSM | 365.37 | +3.40 |
+| ^VIX | 21.96 | -7.77 |
 
-**News:** none verified for today's session; the desk assigns no cause to the moves.
+**News**
+- [Emerging Stocks Extend Gains on Tech Rebound, Rupee Outperforms](https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms) (Bloomberg)
+- [Monday's biggest analyst calls](https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html) (CNBC)
+- [Morgan Stanley's Wilson Says Buy Stocks as Fed Risks Ease](https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear) (Bloomberg)
 
-**Desk call:** none this run.
+**Desk call.** None this run; the evidence does not support one.
 
-**Lessons:** no calls needed lessons (record: 1 graded, 1 right).
+**Lessons.** None due; no graded calls awaiting lessons.
 
-**Watch next:** SPY above 730, SMH above 445, NVDA's lag versus SMH, VIX below 25; Broadcom earnings Dec 9 (unconfirmed).
+**Watch next.** SMH above 445, SPY above 730, NVDA's lag versus SMH, VIX below 25.
