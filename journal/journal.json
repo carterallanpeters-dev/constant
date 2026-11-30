@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T21:40:46+00:00",
+  "updated": "2026-11-30T15:40:49+00:00",
   "entries": [
     {
       "session": "close",
@@ -3162,6 +3162,57 @@
       "watch_next": "Next full session is Monday, November 30. Watch whether SPY holds above 725 and SMH above 435, whether NVDA's lag versus SMH persists, and whether the VIX stays below 30. Broadcom earnings are reported for December 9 (from search results, not independently confirmed).",
       "desk_call": null,
       "at": "2026-11-27T21:40:46+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "US stocks opened the first full December-eve session higher. Per the 15:40 UTC snapshot, SPY was 731.49 (+0.44%), QQQ 656.63 (+0.87%) and SMH 447.65 (+1.72%), with chips leading. AVGO gained 3.65% to 323.74 and TSM 3.60% to 366.05, while AMD rose 1.05% to 428.98. NVDA again lagged, at 148.77 (-1.14%). The VIX eased 1.76% to 23.39. A same-day news search returned no verified coverage of today's session, so the desk assigns no cause to the moves.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 148.77,
+          "chg_pct": -1.14
+        },
+        {
+          "sym": "SPY",
+          "price": 731.49,
+          "chg_pct": 0.44
+        },
+        {
+          "sym": "QQQ",
+          "price": 656.63,
+          "chg_pct": 0.87
+        },
+        {
+          "sym": "SMH",
+          "price": 447.65,
+          "chg_pct": 1.72
+        },
+        {
+          "sym": "AMD",
+          "price": 428.98,
+          "chg_pct": 1.05
+        },
+        {
+          "sym": "AVGO",
+          "price": 323.74,
+          "chg_pct": 3.65
+        },
+        {
+          "sym": "TSM",
+          "price": 366.05,
+          "chg_pct": 3.6
+        },
+        {
+          "sym": "^VIX",
+          "price": 23.39,
+          "chg_pct": -1.76
+        }
+      ],
+      "movers": "AVGO (+3.65%) and TSM (+3.60%) led the watchlist. NVDA (-1.14%) was the only equity down, continuing its lag versus the semiconductor group (SMH +1.72%).",
+      "news": [],
+      "watch_next": "Midday and close runs: whether SPY holds above 725, whether NVDA's lag versus SMH persists, and whether the VIX stays below 30. Broadcom earnings are reported for December 9 (from earlier search results, not independently confirmed).",
+      "desk_call": null,
+      "at": "2026-11-30T15:40:49+00:00"
     }
   ],
   "calls": [

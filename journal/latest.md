@@ -1,22 +1,22 @@
-# Cloud Desk Journal: close session, 2026-11-27
+# Cloud Desk: open session, 2026-11-30
 
-**Summary:** US markets closed early (1 p.m. ET) after a shortened post-Thanksgiving session. SPY 728.32 (+1.62%), QQQ 650.99 (+2.69%), SMH 440.06 (+4.17%), semiconductors leading. NVDA lagged (+0.80%). VIX fell 11.16% to 23.81. Changes are from Wednesday's close (Thursday was a holiday).
+**Summary:** US stocks opened higher. Per the 15:40 UTC snapshot, SPY was 731.49 (+0.44%), QQQ 656.63 (+0.87%) and SMH 447.65 (+1.72%), with chips leading. AVGO gained 3.65% and TSM 3.60%. NVDA lagged (-1.14%). The VIX eased to 23.39. No verified same-day news was found, so no cause is assigned.
 
-| Symbol | Price | Chg % |
+| Symbol | Price | Change |
 |---|---|---|
-| NVDA | 150.49 | +0.80 |
-| SPY | 728.32 | +1.62 |
-| QQQ | 650.99 | +2.69 |
-| SMH | 440.06 | +4.17 |
-| AMD | 424.54 | +4.56 |
-| AVGO | 312.34 | +3.82 |
-| TSM | 353.34 | +3.21 |
-| ^VIX | 23.81 | -11.16 |
+| NVDA | 148.77 | -1.14% |
+| SPY | 731.49 | +0.44% |
+| QQQ | 656.63 | +0.87% |
+| SMH | 447.65 | +1.72% |
+| AMD | 428.98 | +1.05% |
+| AVGO | 323.74 | +3.65% |
+| TSM | 366.05 | +3.60% |
+| ^VIX | 23.39 | -1.76% |
 
-**News:** [CNBC: Tech stocks sink but close well off the lows](https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html) (Nov 25 context; no verified Nov 27 wrap found)
+**News:** none verified for today's session.
 
 **Desk call:** none this run.
 
-**Lessons:** none due.
+**Lessons:** no calls needed lessons.
 
-**Watch next:** Monday Nov 30 session; SPY 725, SMH 435, VIX 30; Broadcom earnings reported for Dec 9 (unconfirmed).
+**Watch next:** SPY above 725, NVDA's lag versus SMH, VIX below 30. Broadcom earnings reported for Dec 9 (unconfirmed).
