@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:40:45+00:00",
+  "updated": "2026-12-01T15:40:50+00:00",
   "entries": [
     {
       "session": "close",
@@ -3331,6 +3331,68 @@
       "watch_next": "Next open: whether SMH holds above 445 and SPY above 730, whether NVDA's lag versus SMH persists, and whether the VIX stays below 25. Broadcom earnings are reported for December 9 (not independently confirmed).",
       "desk_call": null,
       "at": "2026-11-30T21:40:45+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "US stocks opened December higher with semiconductors leading. Per the 15:40 UTC snapshot, SPY was 737.11 (+0.57%), QQQ 664.20 (+0.92%) and SMH 459.64 (+2.32%). AMD jumped 5.79% to 452.56, AVGO gained 4.29% to 338.22 and NVDA rose 3.49% to 157.87, ending its recent lag versus the group. TSM added 1.67% to 371.48. The VIX fell 6.15% to 20.61. CNBC and Bloomberg tie Nvidia's move to new open-weight AI models and a Semafor report that the U.S. government stake in the chipmaker was floated; no verified cause was found for AMD or AVGO.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 157.87,
+          "chg_pct": 3.49
+        },
+        {
+          "sym": "SPY",
+          "price": 737.11,
+          "chg_pct": 0.57
+        },
+        {
+          "sym": "QQQ",
+          "price": 664.2,
+          "chg_pct": 0.92
+        },
+        {
+          "sym": "SMH",
+          "price": 459.64,
+          "chg_pct": 2.32
+        },
+        {
+          "sym": "AMD",
+          "price": 452.56,
+          "chg_pct": 5.79
+        },
+        {
+          "sym": "AVGO",
+          "price": 338.22,
+          "chg_pct": 4.29
+        },
+        {
+          "sym": "TSM",
+          "price": 371.48,
+          "chg_pct": 1.67
+        },
+        {
+          "sym": "^VIX",
+          "price": 20.61,
+          "chg_pct": -6.15
+        }
+      ],
+      "movers": "AMD (+5.79%) was the biggest mover, followed by AVGO (+4.29%) and NVDA (+3.49%). The desk found no verified catalyst for AMD's move.",
+      "news": [
+        {
+          "title": "Stocks making the biggest moves early Tuesday: Robinhood, GSK, Nvidia & more",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "title": "Acciones suben; Nvidia repunta por posible compra de participaci\u00f3n de EE.UU.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/acciones-suben-nvidia-repunta-por-posible-compra-de-participacion-de-ee-uu"
+        }
+      ],
+      "watch_next": "Midday and close runs: whether SPY holds above 735 and SMH above 455, whether the VIX stays near or below 21, and any follow-up on the reported U.S. stake in Nvidia. Broadcom earnings are reported for December 9 (not independently confirmed).",
+      "desk_call": null,
+      "at": "2026-12-01T15:40:50+00:00"
     }
   ],
   "calls": [
