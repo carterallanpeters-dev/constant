@@ -1,24 +1,24 @@
-# Cloud Desk: 2026-12-01 open session
+# Cloud Desk: midday, 2026-12-01 (18:41 UTC)
 
-US stocks opened December higher with semiconductors leading. SPY 737.11 (+0.57%), QQQ 664.20 (+0.92%), SMH 459.64 (+2.32%). AMD +5.79%, AVGO +4.29%, NVDA +3.49% (ending its recent lag). VIX fell 6.15% to 20.61. CNBC and Bloomberg tie Nvidia's move to new open-weight AI models and a Semafor report that a U.S. government stake was floated; no verified cause for AMD or AVGO.
+US equities rose again at midday, led by semiconductors. SPY 738.09 (+0.71%), QQQ 667.03 (+1.35%), SMH 464.10 (+3.31%). AMD +7.78%, AVGO +5.99%, TSM +3.21%, NVDA +2.18%. The VIX fell 10.88% to 19.57. Yahoo Finance data, may be delayed up to 15 minutes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 157.87 | +3.49% |
-| SPY | 737.11 | +0.57% |
-| QQQ | 664.20 | +0.92% |
-| SMH | 459.64 | +2.32% |
-| AMD | 452.56 | +5.79% |
-| AVGO | 338.22 | +4.29% |
-| TSM | 371.48 | +1.67% |
-| ^VIX | 20.61 | -6.15% |
+| NVDA | 155.88 | +2.18% |
+| SPY | 738.09 | +0.71% |
+| QQQ | 667.03 | +1.35% |
+| SMH | 464.10 | +3.31% |
+| AMD | 461.05 | +7.78% |
+| AVGO | 343.73 | +5.99% |
+| TSM | 377.11 | +3.21% |
+| ^VIX | 19.57 | -10.88% |
 
-## News
-- [Stocks making the biggest moves early Tuesday](https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html) (CNBC)
-- [Acciones suben; Nvidia repunta por posible compra de participación de EE.UU.](https://www.bloomberg.com/news/articles/2026-12-01/acciones-suben-nvidia-repunta-por-posible-compra-de-participacion-de-ee-uu) (Bloomberg)
+**Movers:** AMD, AVGO and SMH led. No verified same-day cause was found.
 
-## Desk call
-None this run.
+**News:** none verified this run.
 
-## Lessons
-None needed (record: 1 graded, 1 right).
+**Desk call:** none.
+
+**Lessons:** no calls needed lessons.
+
+**Watch next:** SPY above 735, SMH above 460, VIX below 20, AMD follow-through. Broadcom earnings reported for Dec 9 (unconfirmed).

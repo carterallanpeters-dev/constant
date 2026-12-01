@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:40:50+00:00",
+  "updated": "2026-12-01T18:41:28+00:00",
   "entries": [
     {
       "session": "close",
@@ -3393,6 +3393,57 @@
       "watch_next": "Midday and close runs: whether SPY holds above 735 and SMH above 455, whether the VIX stays near or below 21, and any follow-up on the reported U.S. stake in Nvidia. Broadcom earnings are reported for December 9 (not independently confirmed).",
       "desk_call": null,
       "at": "2026-12-01T15:40:50+00:00"
+    },
+    {
+      "session": "midday",
+      "summary": "US equities rose again at midday. Per the 18:41 UTC snapshot, SPY was 738.09 (+0.71%), QQQ 667.03 (+1.35%) and SMH 464.10 (+3.31%), with semiconductors leading. AMD gained 7.78% to 461.05, AVGO 5.99% to 343.73, TSM 3.21% to 377.11 and NVDA 2.18% to 155.88. The VIX fell 10.88% to 19.57, below 20 for the first time in the recent journal entries. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 155.88,
+          "chg_pct": 2.18
+        },
+        {
+          "sym": "SPY",
+          "price": 738.09,
+          "chg_pct": 0.71
+        },
+        {
+          "sym": "QQQ",
+          "price": 667.03,
+          "chg_pct": 1.35
+        },
+        {
+          "sym": "SMH",
+          "price": 464.1,
+          "chg_pct": 3.31
+        },
+        {
+          "sym": "AMD",
+          "price": 461.05,
+          "chg_pct": 7.78
+        },
+        {
+          "sym": "AVGO",
+          "price": 343.73,
+          "chg_pct": 5.99
+        },
+        {
+          "sym": "TSM",
+          "price": 377.11,
+          "chg_pct": 3.21
+        },
+        {
+          "sym": "^VIX",
+          "price": 19.57,
+          "chg_pct": -10.88
+        }
+      ],
+      "movers": "AMD (+7.78%) was the biggest mover, followed by AVGO (+5.99%) and SMH (+3.31%). Two searches for same-day coverage returned only articles from other dates, so the desk does not assign a verified cause.",
+      "news": [],
+      "watch_next": "Close run: whether SPY holds above 735 and SMH above 460, whether the VIX stays below 20, and whether AMD's move extends or fades. Broadcom earnings are reported for December 9 (from earlier search results, not independently confirmed).",
+      "desk_call": null,
+      "at": "2026-12-01T18:41:28+00:00"
     }
   ],
   "calls": [
