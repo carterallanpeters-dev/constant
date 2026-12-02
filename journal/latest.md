@@ -1,24 +1,24 @@
-# Cloud Desk: midday, 2026-12-01 (18:41 UTC)
+# Cloud Desk: 2026-12-02 (open session)
 
-US equities rose again at midday, led by semiconductors. SPY 738.09 (+0.71%), QQQ 667.03 (+1.35%), SMH 464.10 (+3.31%). AMD +7.78%, AVGO +5.99%, TSM +3.21%, NVDA +2.18%. The VIX fell 10.88% to 19.57. Yahoo Finance data, may be delayed up to 15 minutes.
+**Summary:** Semiconductors reversed lower at the open after two days of gains. Per the 15:40 UTC snapshot, SMH fell 2.93% to 453.42, QQQ 0.96% to 663.56 and SPY 0.20% to 737.59. NVDA dropped 3.85%, TSM 2.43%, AVGO 1.51%, AMD 1.01%. VIX rose 1.61% to 19.57. CNBC ties Nvidia's decline to lawmakers saying CEO Jensen Huang acknowledged some chips were diverted to China; Marvell fell about 6.7% after earnings. Yahoo Finance data, may be delayed up to 15 minutes.
 
-| Symbol | Price | Change |
+| Symbol | Price | Change % |
 |---|---|---|
-| NVDA | 155.88 | +2.18% |
-| SPY | 738.09 | +0.71% |
-| QQQ | 667.03 | +1.35% |
-| SMH | 464.10 | +3.31% |
-| AMD | 461.05 | +7.78% |
-| AVGO | 343.73 | +5.99% |
-| TSM | 377.11 | +3.21% |
-| ^VIX | 19.57 | -10.88% |
+| NVDA | 150.65 | -3.85 |
+| SPY | 737.59 | -0.20 |
+| QQQ | 663.56 | -0.96 |
+| SMH | 453.42 | -2.93 |
+| AMD | 459.01 | -1.01 |
+| AVGO | 336.70 | -1.51 |
+| TSM | 369.11 | -2.43 |
+| ^VIX | 19.57 | +1.61 |
 
-**Movers:** AMD, AVGO and SMH led. No verified same-day cause was found.
+**News**
+- [Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more](https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html) (CNBC)
+- [Jim Cramer's top 10 things to watch in the stock market Wednesday](https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html) (CNBC)
 
-**News:** none verified this run.
+**Desk call:** None this run.
 
-**Desk call:** none.
+**Lessons:** None needed; no ungraded calls.
 
-**Lessons:** no calls needed lessons.
-
-**Watch next:** SPY above 735, SMH above 460, VIX below 20, AMD follow-through. Broadcom earnings reported for Dec 9 (unconfirmed).
+**Watch next:** SMH above 450, SPY above 735, VIX below 20, Nvidia China-diversion follow-up.

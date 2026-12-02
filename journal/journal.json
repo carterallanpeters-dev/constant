@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:41:28+00:00",
+  "updated": "2026-12-02T15:41:22+00:00",
   "entries": [
     {
       "session": "close",
@@ -3444,6 +3444,68 @@
       "watch_next": "Close run: whether SPY holds above 735 and SMH above 460, whether the VIX stays below 20, and whether AMD's move extends or fades. Broadcom earnings are reported for December 9 (from earlier search results, not independently confirmed).",
       "desk_call": null,
       "at": "2026-12-01T18:41:28+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "Semiconductors reversed lower at the open after two days of gains. Per the 15:40 UTC snapshot, SMH fell 2.93% to 453.42, QQQ fell 0.96% to 663.56 and SPY fell 0.20% to 737.59. NVDA dropped 3.85% to 150.65, TSM lost 2.43% to 369.11, AVGO fell 1.51% to 336.70 and AMD slipped 1.01% to 459.01. The VIX rose 1.61% to 19.57, still below 20. CNBC's morning movers page ties Nvidia's decline to lawmakers saying CEO Jensen Huang acknowledged some chips had been diverted to China, and shows Marvell down about 6.7% after earnings. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 150.65,
+          "chg_pct": -3.85
+        },
+        {
+          "sym": "SPY",
+          "price": 737.59,
+          "chg_pct": -0.2
+        },
+        {
+          "sym": "QQQ",
+          "price": 663.56,
+          "chg_pct": -0.96
+        },
+        {
+          "sym": "SMH",
+          "price": 453.42,
+          "chg_pct": -2.93
+        },
+        {
+          "sym": "AMD",
+          "price": 459.01,
+          "chg_pct": -1.01
+        },
+        {
+          "sym": "AVGO",
+          "price": 336.7,
+          "chg_pct": -1.51
+        },
+        {
+          "sym": "TSM",
+          "price": 369.11,
+          "chg_pct": -2.43
+        },
+        {
+          "sym": "^VIX",
+          "price": 19.57,
+          "chg_pct": 1.61
+        }
+      ],
+      "movers": "NVDA (-3.85%) and SMH (-2.93%) were the biggest decliners. CNBC attributes Nvidia's drop to the China chip-diversion comments to Congress; the Marvell post-earnings decline (about 6.7% per CNBC) likely weighed on the group, though the desk has not verified that link.",
+      "news": [
+        {
+          "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html"
+        }
+      ],
+      "watch_next": "Midday and close runs: whether SMH holds above 450 after the gap down, whether SPY holds above 735, whether the VIX stays below 20, and further news on the Nvidia China-diversion story. Broadcom earnings are reported for December 9 (not independently confirmed).",
+      "desk_call": null,
+      "at": "2026-12-02T15:41:22+00:00"
     }
   ],
   "calls": [
