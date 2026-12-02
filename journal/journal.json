@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:41:22+00:00",
+  "updated": "2026-12-02T18:41:39+00:00",
   "entries": [
     {
       "session": "close",
@@ -3506,6 +3506,57 @@
       "watch_next": "Midday and close runs: whether SMH holds above 450 after the gap down, whether SPY holds above 735, whether the VIX stays below 20, and further news on the Nvidia China-diversion story. Broadcom earnings are reported for December 9 (not independently confirmed).",
       "desk_call": null,
       "at": "2026-12-02T15:41:22+00:00"
+    },
+    {
+      "session": "midday",
+      "summary": "US equities were mixed at midday and semiconductors gave back part of Tuesday's gains. Per the 18:41 UTC snapshot, SPY was 739.79 (+0.10%) while QQQ was 667.61 (-0.36%) and SMH was 458.82 (-1.78%). NVDA fell 2.66% to 152.50 and TSM lost 1.19% to 373.80, while AMD (463.74, +0.01%) and AVGO (341.76, -0.03%) were flat. The VIX fell 4.15% to 18.46, its lowest level in the recent journal entries. SMH has recovered slightly from the open (453.42 at the 15:40 UTC snapshot). Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 152.5,
+          "chg_pct": -2.66
+        },
+        {
+          "sym": "SPY",
+          "price": 739.79,
+          "chg_pct": 0.1
+        },
+        {
+          "sym": "QQQ",
+          "price": 667.61,
+          "chg_pct": -0.36
+        },
+        {
+          "sym": "SMH",
+          "price": 458.82,
+          "chg_pct": -1.78
+        },
+        {
+          "sym": "AMD",
+          "price": 463.74,
+          "chg_pct": 0.01
+        },
+        {
+          "sym": "AVGO",
+          "price": 341.76,
+          "chg_pct": -0.03
+        },
+        {
+          "sym": "TSM",
+          "price": 373.8,
+          "chg_pct": -1.19
+        },
+        {
+          "sym": "^VIX",
+          "price": 18.46,
+          "chg_pct": -4.15
+        }
+      ],
+      "movers": "NVDA (-2.66%) and SMH (-1.78%) were the biggest decliners. One search for same-day coverage returned only articles from other dates, so the desk does not assign a verified cause beyond the earlier-session reports of the Nvidia China-diversion story and Marvell's post-earnings drop.",
+      "news": [],
+      "watch_next": "Close run: whether SMH holds above 450 and SPY above 735, whether the VIX stays below 20, and further news on the Nvidia China-diversion story. Broadcom earnings are reported for December 9 (not independently confirmed).",
+      "desk_call": null,
+      "at": "2026-12-02T18:41:39+00:00"
     }
   ],
   "calls": [
