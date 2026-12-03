@@ -1,24 +1,24 @@
-# Cloud Desk Journal: midday, 2026-12-03 (18:40 UTC)
+# Cloud Desk Journal: close, 2026-12-03
 
-US equities were mixed at midday while semiconductors rebounded sharply. SPY 737.81 (-0.14%), QQQ 670.40 (+0.62%), SMH 464.72 (+2.04%), AMD 482.62 (+5.43%). TSM +1.15%, AVGO -0.36%, NVDA -1.56%. VIX 18.73 (+1.90%), below 20. Yahoo Finance data, may be delayed up to 15 minutes.
+US equities finished slightly higher with semiconductors rebounding strongly. Per the 21:40 UTC snapshot, SPY was 739.18 (+0.04%) and QQQ 672.16 (+0.89%), while SMH rose 3.02% to 469.17. AMD led at 490.43 (+7.14%); NVDA lagged at 150.57 (-0.76%). The VIX was 18.46. Prices are Yahoo Finance data and may be delayed up to 15 minutes.
 
-| Symbol | Price | Change |
+| Symbol | Price | Change % |
 |---|---|---|
-| NVDA | 149.35 | -1.56% |
-| SPY | 737.81 | -0.14% |
-| QQQ | 670.40 | +0.62% |
-| SMH | 464.72 | +2.04% |
-| AMD | 482.62 | +5.43% |
-| AVGO | 339.13 | -0.36% |
-| TSM | 374.87 | +1.15% |
-| ^VIX | 18.73 | +1.90% |
+| NVDA | 150.57 | -0.76 |
+| SPY | 739.18 | +0.04 |
+| QQQ | 672.16 | +0.89 |
+| SMH | 469.17 | +3.02 |
+| AMD | 490.43 | +7.14 |
+| AVGO | 344.08 | +1.09 |
+| TSM | 376.05 | +1.47 |
+| ^VIX | 18.46 | +0.44 |
 
-**Movers:** AMD led, NVDA lagged. Search coverage (relayed from Reuters and Investing.com) links this to Jensen Huang's congressional testimony on alleged China chip exports and rotation away from Nvidia's regulatory risk. Unverified: no primary Reuters or CNBC page could be opened.
+**Movers:** AMD (+7.14%) led; cause not verified from trusted sources.
 
-**News:** none cited this run (CNBC was unreachable from the cloud session; other results were not on the trusted list).
+**News:** [AMD stock quote (CNBC)](https://www.cnbc.com/quotes/AMD)
 
-**Desk call:** none.
+**Desk call:** none this run.
 
-**Lessons:** none due.
+**Lessons:** none needed (no ungraded calls).
 
-**Watch next:** SMH above 460, SPY above 735, VIX below 20, AMD's gain, Huang testimony news. Broadcom earnings reported for Dec 9 (unconfirmed).
+**Watch next:** SMH above 465, SPY above 735, VIX below 20, AMD holding its gain; Broadcom earnings reported for Dec 9 (unconfirmed).
