@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:40:55+00:00",
+  "updated": "2026-12-03T15:41:14+00:00",
   "entries": [
     {
       "session": "close",
@@ -3619,6 +3619,68 @@
       "watch_next": "Next open: whether SMH holds above 450 and SPY above 735, whether the VIX stays below 20, and further news on the Nvidia China-diversion story. Broadcom earnings are reported for December 9 (not independently confirmed).",
       "desk_call": null,
       "at": "2026-12-02T21:40:55+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "The market was split at the open, with chips diverging from the broad index. Per the 15:40 UTC snapshot, SPY fell 0.41% to 735.84 while QQQ rose 0.39% to 668.84 and SMH rose 1.72% to 463.24, partly recovering Wednesday's 2.51% drop. AMD led at +4.22% (477.05) and TSM gained 1.46% to 376.01, while NVDA slipped another 2.20% to 148.38 and AVGO was nearly flat (-0.16%). The VIX jumped 6.91% to 19.65, back near the 20 line. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 148.38,
+          "chg_pct": -2.2
+        },
+        {
+          "sym": "SPY",
+          "price": 735.84,
+          "chg_pct": -0.41
+        },
+        {
+          "sym": "QQQ",
+          "price": 668.84,
+          "chg_pct": 0.39
+        },
+        {
+          "sym": "SMH",
+          "price": 463.24,
+          "chg_pct": 1.72
+        },
+        {
+          "sym": "AMD",
+          "price": 477.05,
+          "chg_pct": 4.22
+        },
+        {
+          "sym": "AVGO",
+          "price": 339.8,
+          "chg_pct": -0.16
+        },
+        {
+          "sym": "TSM",
+          "price": 376.01,
+          "chg_pct": 1.46
+        },
+        {
+          "sym": "^VIX",
+          "price": 19.65,
+          "chg_pct": 6.91
+        }
+      ],
+      "movers": "AMD (+4.22%) was the biggest gainer and NVDA (-2.20%) the weakest chip name. The desk could not verify a same-day cause for the AMD move; search results only covered earlier dates. NVDA's weakness continues the China chip-diversion story CNBC reported on Wednesday.",
+      "news": [
+        {
+          "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "title": "Stocks decline on Nvidia drop, encryption security concerns: Live updates",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+        }
+      ],
+      "watch_next": "Midday and close runs: whether SMH holds above 460 after the rebound, whether SPY holds above 735, whether the VIX stays below 20, and whether AMD's gain holds. Broadcom earnings are reported for December 9 (not independently confirmed).",
+      "desk_call": null,
+      "at": "2026-12-03T15:41:14+00:00"
     }
   ],
   "calls": [
