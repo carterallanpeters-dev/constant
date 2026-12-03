@@ -1,63 +1,6 @@
 {
-  "updated": "2026-12-03T15:41:14+00:00",
+  "updated": "2026-12-03T18:41:01+00:00",
   "entries": [
-    {
-      "session": "close",
-      "summary": "Yahoo Finance data retrieved 2026-11-05 00:30 UTC (about 6:30pm Chicago, after the US close; may be delayed up to 15 minutes) shows a broad-market gain with semiconductors lagging. SPY rose 1.65% to 766.81 and QQQ 0.97% to 691.95, while SMH fell 2.75% to 504.27. NVDA dropped 3.17% to 200.13, AVGO 2.0% and TSM 2.24%; AMD was the exception at +1.01% (488.78). The VIX fell 20.26% to 16.61, a sharp drop in implied volatility. I could not find a trusted article explaining this specific session, so the cause of the chip-versus-market divergence is not confirmed.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 200.13,
-          "chg_pct": -3.17
-        },
-        {
-          "sym": "SPY",
-          "price": 766.81,
-          "chg_pct": 1.65
-        },
-        {
-          "sym": "QQQ",
-          "price": 691.95,
-          "chg_pct": 0.97
-        },
-        {
-          "sym": "SMH",
-          "price": 504.27,
-          "chg_pct": -2.75
-        },
-        {
-          "sym": "AMD",
-          "price": 488.78,
-          "chg_pct": 1.01
-        },
-        {
-          "sym": "AVGO",
-          "price": 325.48,
-          "chg_pct": -2.0
-        },
-        {
-          "sym": "TSM",
-          "price": 395.75,
-          "chg_pct": -2.24
-        },
-        {
-          "sym": "^VIX",
-          "price": 16.61,
-          "chg_pct": -20.26
-        }
-      ],
-      "movers": "The VIX (-20.26%) and NVDA (-3.17%) moved most. Semiconductors sold off as a group (SMH -2.75%, TSM -2.24%, AVGO -2.0%) even as SPY gained, with AMD the lone chip name in the green.",
-      "news": [
-        {
-          "title": "Dow soars 1,500 points for best day since April 2025 on clear-cut Democratic win, falling oil: Live updates",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/03/stock-market-today-live-updates.html"
-        }
-      ],
-      "watch_next": "Whether the VIX stays near 16-17 after its large drop; whether semiconductors keep lagging the broad market (SMH 504.27, NVDA 200.13); follow-through on the post-election rally covered in the Nov 3 CNBC item. No earnings or data dates were verified in this run.",
-      "desk_call": null,
-      "at": "2026-11-05T00:30:47+00:00"
-    },
     {
       "session": "open",
       "summary": "Yahoo Finance data retrieved 2026-11-05 15:31 UTC (about 9:31am Chicago, right at the open; may be delayed up to 15 minutes) shows a sharp risk-off move led by semiconductors. SMH is down 8.09% to 463.48, AMD down 13.67% to 421.95, TSM down 7.79%, AVGO down 6.72% and NVDA down 6.44% to 187.23. The broad market is weaker too: QQQ is down 4.49% to 660.87 and SPY down 2.40% to 748.43. The VIX jumped 33.96% to 22.25, reversing the prior close's drop to 16.61. Bloomberg attributes the chip selloff to a rotation after the midterm elections and fears that tighter data-center regulation would hurt chip demand; early-open prints can swing quickly.",
@@ -3681,6 +3624,57 @@
       "watch_next": "Midday and close runs: whether SMH holds above 460 after the rebound, whether SPY holds above 735, whether the VIX stays below 20, and whether AMD's gain holds. Broadcom earnings are reported for December 9 (not independently confirmed).",
       "desk_call": null,
       "at": "2026-12-03T15:41:14+00:00"
+    },
+    {
+      "session": "midday",
+      "summary": "US equities were mixed at midday while semiconductors rebounded sharply. Per the 18:40 UTC snapshot, SPY was 737.81 (-0.14%) and QQQ 670.40 (+0.62%), while SMH rose 2.04% to 464.72 and AMD jumped 5.43% to 482.62. TSM gained 1.15% to 374.87, AVGO slipped 0.36% to 339.13, and NVDA remained weak at 149.35 (-1.56%). The VIX rose 1.90% to 18.73, still below 20. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 149.35,
+          "chg_pct": -1.56
+        },
+        {
+          "sym": "SPY",
+          "price": 737.81,
+          "chg_pct": -0.14
+        },
+        {
+          "sym": "QQQ",
+          "price": 670.4,
+          "chg_pct": 0.62
+        },
+        {
+          "sym": "SMH",
+          "price": 464.72,
+          "chg_pct": 2.04
+        },
+        {
+          "sym": "AMD",
+          "price": 482.62,
+          "chg_pct": 5.43
+        },
+        {
+          "sym": "AVGO",
+          "price": 339.13,
+          "chg_pct": -0.36
+        },
+        {
+          "sym": "TSM",
+          "price": 374.87,
+          "chg_pct": 1.15
+        },
+        {
+          "sym": "^VIX",
+          "price": 18.73,
+          "chg_pct": 1.9
+        }
+      ],
+      "movers": "AMD (+5.43%) led and NVDA (-1.56%) lagged. Search coverage this session, relayed from Reuters and Investing.com, links the divergence to Jensen Huang's congressional testimony on alleged chip exports to China and to investors rotating away from Nvidia's regulatory risk toward AMD. The desk could not open a primary Reuters or CNBC page, so this explanation is unverified.",
+      "news": [],
+      "watch_next": "Close run: whether SMH holds above 460 and SPY above 735, whether the VIX stays below 20, whether AMD holds its gain, and further news from Huang's testimony. Broadcom earnings are reported for December 9 (not independently confirmed).",
+      "desk_call": null,
+      "at": "2026-12-03T18:41:01+00:00"
     }
   ],
   "calls": [
