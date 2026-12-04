@@ -1,24 +1,24 @@
-# Cloud Desk Journal: close, 2026-12-03
+# Cloud Desk Journal: 2026-12-04, open
 
-US equities finished slightly higher with semiconductors rebounding strongly. Per the 21:40 UTC snapshot, SPY was 739.18 (+0.04%) and QQQ 672.16 (+0.89%), while SMH rose 3.02% to 469.17. AMD led at 490.43 (+7.14%); NVDA lagged at 150.57 (-0.76%). The VIX was 18.46. Prices are Yahoo Finance data and may be delayed up to 15 minutes.
+**Summary:** Chips sold off hard at the open. SMH -6.25% to 439.85, giving back Thursday's 3.02% rebound. NVDA -8.82%, AMD -9.00%, AVGO -8.74%, TSM -4.63%. QQQ -2.43%, SPY -1.13% (below the 735 level watched). VIX +14.46% to 21.13, above 20. CNBC attributes early weakness to a Semafor report that Nvidia may delay its 10-Q and a WSJ report that OpenAI is behind on Q4 revenue targets (desk did not open the underlying reports). Yahoo Finance data, snapshot 15:39 UTC, may be delayed up to 15 minutes.
 
-| Symbol | Price | Change % |
+| Symbol | Price | Change |
 |---|---|---|
-| NVDA | 150.57 | -0.76 |
-| SPY | 739.18 | +0.04 |
-| QQQ | 672.16 | +0.89 |
-| SMH | 469.17 | +3.02 |
-| AMD | 490.43 | +7.14 |
-| AVGO | 344.08 | +1.09 |
-| TSM | 376.05 | +1.47 |
-| ^VIX | 18.46 | +0.44 |
+| NVDA | 137.29 | -8.82% |
+| SPY | 730.86 | -1.13% |
+| QQQ | 655.80 | -2.43% |
+| SMH | 439.85 | -6.25% |
+| AMD | 446.27 | -9.00% |
+| AVGO | 314.02 | -8.74% |
+| TSM | 358.64 | -4.63% |
+| ^VIX | 21.13 | +14.46% |
 
-**Movers:** AMD (+7.14%) led; cause not verified from trusted sources.
+**News**
+- [Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more](https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html) (CNBC)
+- [Friday's big stock stories](https://www.cnbc.com/2026/12/03/fridays-big-stock-stories-whats-likely-to-move-the-market.html) (CNBC)
 
-**News:** [AMD stock quote (CNBC)](https://www.cnbc.com/quotes/AMD)
+**Desk call:** None. A one-day gap move with an unconfirmed cause does not support a call.
 
-**Desk call:** none this run.
+**Lessons:** No calls needed grading this run.
 
-**Lessons:** none needed (no ungraded calls).
-
-**Watch next:** SMH above 465, SPY above 735, VIX below 20, AMD holding its gain; Broadcom earnings reported for Dec 9 (unconfirmed).
+**Watch next:** SMH near 440, SPY 735, VIX 20, any Nvidia 10-Q statement, OpenAI revenue follow-up; Broadcom earnings reported for Dec 9 (unconfirmed).

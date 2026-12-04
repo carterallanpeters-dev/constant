@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-03T21:40:19+00:00",
+  "updated": "2026-12-04T15:40:10+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "Yahoo Finance data retrieved 2026-11-05 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows the chip selloff deepening since the open. SMH is down 9.83% to 454.70, AMD down 15.48% to 413.13, TSM down 9.50%, AVGO down 8.65% and NVDA down 8.55% to 183.02. The broad market is also sharply lower: QQQ down 5.80% to 651.78 and SPY down 3.99% to 736.24. The VIX is up 62.07% to 26.92, versus 22.25 at the open. CNBC and Bloomberg attribute the move to fears that a Democratic sweep will bring tighter regulation of data-center buildout.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 183.02,
-          "chg_pct": -8.55
-        },
-        {
-          "sym": "SPY",
-          "price": 736.24,
-          "chg_pct": -3.99
-        },
-        {
-          "sym": "QQQ",
-          "price": 651.78,
-          "chg_pct": -5.8
-        },
-        {
-          "sym": "SMH",
-          "price": 454.7,
-          "chg_pct": -9.83
-        },
-        {
-          "sym": "AMD",
-          "price": 413.13,
-          "chg_pct": -15.48
-        },
-        {
-          "sym": "AVGO",
-          "price": 297.34,
-          "chg_pct": -8.65
-        },
-        {
-          "sym": "TSM",
-          "price": 358.16,
-          "chg_pct": -9.5
-        },
-        {
-          "sym": "^VIX",
-          "price": 26.92,
-          "chg_pct": 62.07
-        }
-      ],
-      "movers": "AMD (-15.48%) and the VIX (+62.07%) moved most; SMH (-9.83%) and TSM (-9.50%) followed. CNBC's live blog reports the semiconductor ETF near an 11% drop, its worst day since March 2020, and the Nasdaq Composite in correction territory.",
-      "news": [
-        {
-          "title": "Stock market today: Live updates",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/04/stock-market-today-live-updates.html"
-        },
-        {
-          "title": "Chipmaker Selloff Deepens on Fears of Tighter Regulation",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-05/chipmaker-selloff-deepens-on-fears-of-tighter-regulation-video"
-        },
-        {
-          "title": "How the midterms could fuel the K-shaped AI trade",
-          "source": "CNBC",
-          "url": "https://cnbc.com/2026/11/05/ai-data-centers-midterms-capacity.html"
-        }
-      ],
-      "watch_next": "Whether SMH holds near 455 into the close and whether the VIX stays above 25; any policy statements on data-center regulation; follow-through in AI-infrastructure names such as CoreWeave. No earnings or data release dates were verified in this run.",
-      "desk_call": null,
-      "at": "2026-11-05T18:40:59+00:00"
-    },
     {
       "session": "close",
       "summary": "Yahoo Finance data retrieved 2026-11-05 21:40 UTC (about 3:40pm Chicago, near the close; may be delayed up to 15 minutes) shows the chip selloff finishing as a broad rout. SMH is down 11.21% to 447.73, AMD down 17.26% to 404.40, TSM down 10.78%, AVGO down 10.43% and NVDA down 9.26% to 181.60. QQQ is down 6.49% to 647.05 and SPY down 4.41% to 733.00. The VIX is up 69.66% to 28.18, versus 26.92 at midday. CNBC reports the Nasdaq Composite fell about 5.5%, its worst day since April 2025 and into correction territory, with investors tying the move to fears that the midterm results will slow the AI data-center buildout.",
@@ -3664,6 +3597,68 @@
       "watch_next": "Next open: whether SMH holds above 465 and SPY above 735, whether the VIX stays below 20, whether AMD holds its large gain, and further news on the Nvidia China-diversion story. Broadcom earnings are reported for December 9 (not independently confirmed).",
       "desk_call": null,
       "at": "2026-12-03T21:40:19+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "Chips sold off hard at the open. Per the 15:39 UTC snapshot, SMH fell 6.25% to 439.85, giving back yesterday's 3.02% rebound and more. NVDA dropped 8.82% to 137.29, AMD 9.00% to 446.27, AVGO 8.74% to 314.02 and TSM 4.63% to 358.64. QQQ fell 2.43% to 655.80 and SPY 1.13% to 730.86, so SPY is now below the 735 level the desk was watching. The VIX jumped 14.46% to 21.13, above 20. CNBC attributes the early weakness to a Semafor report that Nvidia may delay its 10-Q and a WSJ report that OpenAI is behind on internal Q4 revenue targets. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 137.29,
+          "chg_pct": -8.82
+        },
+        {
+          "sym": "SPY",
+          "price": 730.86,
+          "chg_pct": -1.13
+        },
+        {
+          "sym": "QQQ",
+          "price": 655.8,
+          "chg_pct": -2.43
+        },
+        {
+          "sym": "SMH",
+          "price": 439.85,
+          "chg_pct": -6.25
+        },
+        {
+          "sym": "AMD",
+          "price": 446.27,
+          "chg_pct": -9.0
+        },
+        {
+          "sym": "AVGO",
+          "price": 314.02,
+          "chg_pct": -8.74
+        },
+        {
+          "sym": "TSM",
+          "price": 358.64,
+          "chg_pct": -4.63
+        },
+        {
+          "sym": "^VIX",
+          "price": 21.13,
+          "chg_pct": 14.46
+        }
+      ],
+      "movers": "AMD (-9.00%), NVDA (-8.82%) and AVGO (-8.74%) led the decline, reversing AMD's +7.14% gain from Thursday. CNBC's early-Friday coverage cites an unconfirmed Semafor report of a possible Nvidia 10-Q delay and a WSJ report on OpenAI revenue targets hitting neocloud and chip names; the desk did not open the underlying reports.",
+      "news": [
+        {
+          "title": "Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "title": "Friday's big stock stories: What's likely to move the market in the next trading session",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/fridays-big-stock-stories-whats-likely-to-move-the-market.html"
+        }
+      ],
+      "watch_next": "Midday and close runs: whether SMH stabilizes near 440 or extends the drop, whether SPY reclaims 735, whether the VIX stays above 20, any Nvidia statement on the 10-Q timing, and follow-up on the OpenAI revenue report. Broadcom earnings are reported for December 9 (not independently confirmed).",
+      "desk_call": null,
+      "at": "2026-12-04T15:40:10+00:00"
     }
   ],
   "calls": [
