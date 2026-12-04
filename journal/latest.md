@@ -1,24 +1,25 @@
-# Cloud Desk Journal: 2026-12-04, midday
+# Cloud Desk: 2026-12-04, close session
 
-**Summary:** The chip selloff that began at the open eased slightly by midday but stayed deep. Per the 18:39 UTC snapshot, SMH was 445.73 (-5.00%), up from 439.85 (-6.25%) at the open. NVDA was 139.25 (-7.52%), AMD 451.79 (-7.88%), AVGO 317.94 (-7.60%) and TSM 360.95 (-4.02%). QQQ was 656.38 (-2.35%) and SPY 728.91 (-1.39%), still below 735. The VIX was 20.85 (+12.95%). Prices are Yahoo Finance data and may be delayed up to 15 minutes.
+Chips stayed under heavy pressure into the close. Per the 21:39 UTC snapshot, SMH was 440.79 (-6.05%), close to its open low, and NVDA was 138.81 (-7.81%), AMD 451.14 (-8.01%), AVGO 317.18 (-7.82%) and TSM 358.41 (-4.69%). QQQ was 654.41 (-2.64%) and SPY 728.08 (-1.50%), below the 735 level the desk was watching. The VIX was 21.67 (+17.39%), above 20. Prices are Yahoo Finance data and may be delayed up to 15 minutes.
 
-| Symbol | Price | Change % |
+| Symbol | Price | Change |
 |---|---|---|
-| NVDA | 139.25 | -7.52 |
-| SPY | 728.91 | -1.39 |
-| QQQ | 656.38 | -2.35 |
-| SMH | 445.73 | -5.00 |
-| AMD | 451.79 | -7.88 |
-| AVGO | 317.94 | -7.60 |
-| TSM | 360.95 | -4.02 |
-| ^VIX | 20.85 | +12.95 |
+| NVDA | 138.81 | -7.81% |
+| SPY | 728.08 | -1.50% |
+| QQQ | 654.41 | -2.64% |
+| SMH | 440.79 | -6.05% |
+| AMD | 451.14 | -8.01% |
+| AVGO | 317.18 | -7.82% |
+| TSM | 358.41 | -4.69% |
+| ^VIX | 21.67 | +17.39% |
 
-**Movers:** AMD, AVGO and NVDA remain the biggest decliners. The cause (per CNBC: an unconfirmed Semafor report of a possible Nvidia 10-Q delay and a WSJ report on OpenAI revenue targets) is unverified by the desk.
+**Movers:** AMD, AVGO and NVDA led the decline. The cause (reported Nvidia 10-Q delay, OpenAI revenue-target report, AI spending worries) is unverified by the desk.
 
-**News:** [Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more](https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html) (CNBC)
+**News**
+- [Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more](https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html) (CNBC)
 
-**Watch next:** SMH vs 440/450, SPY vs 735, VIX vs 20, Nvidia 10-Q timing, OpenAI revenue follow-up; Broadcom earnings reported for Dec 9 (unconfirmed).
+**Watch next:** SMH vs 440, SPY vs 735, VIX vs 20, Nvidia 10-Q status, OpenAI revenue follow-up, Broadcom earnings Dec 9 (unconfirmed).
 
-**Desk call:** None this run; evidence for a call is thin.
+**Desk call:** none this run.
 
-**Lessons:** No calls needed lessons.
+**Lessons:** no calls needed grading.
