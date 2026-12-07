@@ -1,22 +1,27 @@
-# Cloud Desk: midday journal, 2026-12-07
+# Cloud Desk: close session, 2026-12-07
 
-**Summary:** The chip and AI selloff deepened into midday. Per the 18:39 UTC snapshot (Yahoo Finance, up to 15 minutes delayed), SMH was 424.17 (-3.77%), NVDA 129.88 (-6.43%), AMD 429.67 (-4.76%), AVGO 309.96 (-2.28%) and TSM 342.78 (-4.36%). QQQ was 644.46 (-1.52%) and SPY 721.50 (-0.90%), below the 735 level the desk was watching. The VIX was 23.70 (+9.37%). CNBC ties the pressure to Nvidia's delayed 10-Q (material weaknesses in internal controls) and a broader tech sell-off.
+Chips and AI names finished Monday lower, with the selloff easing slightly from midday. Per the 21:39 UTC snapshot (Yahoo Finance, may be delayed up to 15 minutes), SMH was 423.32 (-3.96%) and the VIX 23.26 (+7.34%). SPY and QQQ remain below the 735 level the desk was watching. CNBC ties the pressure to Nvidia's delayed quarterly filing and a broader tech selloff.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 129.88 | -6.43% |
-| SPY | 721.50 | -0.90% |
-| QQQ | 644.46 | -1.52% |
-| SMH | 424.17 | -3.77% |
-| AMD | 429.67 | -4.76% |
-| AVGO | 309.96 | -2.28% |
-| TSM | 342.78 | -4.36% |
-| ^VIX | 23.70 | +9.37% |
+| NVDA | 130.87 | -5.72% |
+| SPY | 721.14 | -0.95% |
+| QQQ | 644.16 | -1.57% |
+| SMH | 423.32 | -3.96% |
+| AMD | 428.69 | -4.98% |
+| AVGO | 310.22 | -2.19% |
+| TSM | 340.80 | -4.91% |
+| ^VIX | 23.26 | +7.34% |
 
-**News**
+## News
+- [Stock market news for Dec. 7, 2026](https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html) (CNBC)
 - [Stocks moving the most today: Live updates](https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html) (CNBC)
-- [Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low](https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html) (CNBC)
 
-**Desk call:** None this run.
+## Desk call
+None this run.
 
-**Lessons:** No calls needed a lesson.
+## Lessons
+No calls needed a lesson this run.
+
+## Watch next
+SMH vs 420, SPY vs 735, VIX above 20, any Nvidia 10-Q update, the Fed meeting, Broadcom earnings Dec 9 (not independently confirmed).
