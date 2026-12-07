@@ -1,25 +1,24 @@
-# Cloud Desk: 2026-12-04, close session
+# Cloud Desk: 2026-12-07 (open)
 
-Chips stayed under heavy pressure into the close. Per the 21:39 UTC snapshot, SMH was 440.79 (-6.05%), close to its open low, and NVDA was 138.81 (-7.81%), AMD 451.14 (-8.01%), AVGO 317.18 (-7.82%) and TSM 358.41 (-4.69%). QQQ was 654.41 (-2.64%) and SPY 728.08 (-1.50%), below the 735 level the desk was watching. The VIX was 21.67 (+17.39%), above 20. Prices are Yahoo Finance data and may be delayed up to 15 minutes.
+Chips and AI names fell again at the Monday open. SMH 425.02 (-3.58%), NVDA 131.25 (-5.45%), AMD 431.63 (-4.32%), AVGO 311.04 (-1.94%), TSM 343.97 (-4.03%). QQQ -1.19%, SPY -0.64% (below the 735 level watched). VIX 22.54 (+4.01%). CNBC attributes the pressure to a delayed Nvidia quarterly filing and AI-spending worries (unverified by the desk against the filing). Prices from Yahoo Finance, may be delayed up to 15 minutes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 138.81 | -7.81% |
-| SPY | 728.08 | -1.50% |
-| QQQ | 654.41 | -2.64% |
-| SMH | 440.79 | -6.05% |
-| AMD | 451.14 | -8.01% |
-| AVGO | 317.18 | -7.82% |
-| TSM | 358.41 | -4.69% |
-| ^VIX | 21.67 | +17.39% |
+| NVDA | 131.25 | -5.45% |
+| SPY | 723.43 | -0.64% |
+| QQQ | 646.65 | -1.19% |
+| SMH | 425.02 | -3.58% |
+| AMD | 431.63 | -4.32% |
+| AVGO | 311.04 | -1.94% |
+| TSM | 343.97 | -4.03% |
+| ^VIX | 22.54 | +4.01% |
 
-**Movers:** AMD, AVGO and NVDA led the decline. The cause (reported Nvidia 10-Q delay, OpenAI revenue-target report, AI spending worries) is unverified by the desk.
+## News
+- [Our top 10 things to watch in the stock market Monday](https://www.cnbc.com/investingclub/2026/12/07/our-top-10-things-to-watch-in-the-stock-market-monday.html) (CNBC)
+- [Stock market today: Live updates](https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html) (CNBC)
 
-**News**
-- [Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more](https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html) (CNBC)
+## Desk call
+None this run.
 
-**Watch next:** SMH vs 440, SPY vs 735, VIX vs 20, Nvidia 10-Q status, OpenAI revenue follow-up, Broadcom earnings Dec 9 (unconfirmed).
-
-**Desk call:** none this run.
-
-**Lessons:** no calls needed grading.
+## Lessons
+No calls needed lessons this run.

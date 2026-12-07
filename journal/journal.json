@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-04T21:40:00+00:00",
+  "updated": "2026-12-07T15:40:04+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "Yahoo Finance data retrieved 2026-11-06 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows the rebound holding after Thursday's rout. SMH is up 3.01% to 461.21, AMD up 8.76% to 439.84, TSM up 5.82% and NVDA up 2.90% to 186.86, while AVGO is roughly flat at -0.21%. QQQ is up 1.64% to 657.64 and SPY up 0.68% to 737.97. The VIX is down 9.30% to 25.56, versus 23.65 at the open, so volatility has partly re-risen since the morning. Bloomberg ties the chip bounce to solid economic data that reinforced speculation of a Fed rate increase in December, while CNBC cautions it is too early to call Thursday the washout.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 186.86,
-          "chg_pct": 2.9
-        },
-        {
-          "sym": "SPY",
-          "price": 737.97,
-          "chg_pct": 0.68
-        },
-        {
-          "sym": "QQQ",
-          "price": 657.64,
-          "chg_pct": 1.64
-        },
-        {
-          "sym": "SMH",
-          "price": 461.21,
-          "chg_pct": 3.01
-        },
-        {
-          "sym": "AMD",
-          "price": 439.84,
-          "chg_pct": 8.76
-        },
-        {
-          "sym": "AVGO",
-          "price": 290.93,
-          "chg_pct": -0.21
-        },
-        {
-          "sym": "TSM",
-          "price": 373.64,
-          "chg_pct": 5.82
-        },
-        {
-          "sym": "^VIX",
-          "price": 25.56,
-          "chg_pct": -9.3
-        }
-      ],
-      "movers": "AMD (+8.76%) and TSM (+5.82%) led the rebound, with SMH +3.01% and NVDA +2.90%. AVGO lagged at -0.21%, and the VIX is down 9.30% but has given back part of its morning decline (23.65 to 25.56).",
-      "news": [
-        {
-          "title": "AI Stocks Rebound After $2.3 Trillion Tech Selloff Wipes Out Market Value",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-06/ai-stocks-rebound-as-investors-weigh-whether-selloff-is-over"
-        },
-        {
-          "title": "Watch Chip Stocks Roar Back as Strong Data Sink Bonds",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-06/chip-stocks-roar-back-as-strong-data-sink-bonds-video"
-        },
-        {
-          "title": "Nasdaq futures make a small comeback after the tech wreck sends it into correction territory",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/06/morning-squawk-blue-wave-stocks.html"
-        }
-      ],
-      "watch_next": "Whether SMH holds above Thursday's close of about 448 into the close and whether the VIX stays below 26; bond yields and Fed-hike expectations after the strong data; any policy statements on data-center regulation. No earnings or data release dates were verified in this run.",
-      "desk_call": null,
-      "at": "2026-11-06T18:40:52+00:00"
-    },
     {
       "session": "close",
       "summary": "Yahoo Finance data retrieved 2026-11-06 21:40 UTC (about 3:40pm Chicago, near the close; may be delayed up to 15 minutes) shows the rebound holding into the close after Thursday's rout. SMH is up 3.62% to 463.96, AMD up 11.04% to 449.04, TSM up 6.33% and NVDA up 2.78% to 186.64, while AVGO is up only 0.74%. QQQ is up 1.40% to 656.10 and SPY up 0.31% to 735.29, both below their morning gains. The VIX is down 9.01% to 25.64, versus 23.65 at the open, so volatility has partly re-risen. Today's same-day close coverage could not be found in this run's search, so the reasons below rely on earlier-in-day reports from Bloomberg and CNBC.",
@@ -3639,6 +3572,68 @@
       "watch_next": "Next open: whether SMH holds above 440 or gaps lower, whether SPY reclaims 735, whether the VIX stays above 20, whether Nvidia confirms or files its 10-Q, and follow-up on the OpenAI revenue report. Broadcom earnings are reported for December 9 (not independently confirmed).",
       "desk_call": null,
       "at": "2026-12-04T21:40:00+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "Chips and AI names fell again at the Monday open. Per the 15:39 UTC snapshot, SMH was 425.02 (-3.58%), NVDA 131.25 (-5.45%), AMD 431.63 (-4.32%), AVGO 311.04 (-1.94%) and TSM 343.97 (-4.03%). QQQ was 646.65 (-1.19%) and SPY 723.43 (-0.64%), both below Friday's closes and below the 735 level the desk had been watching. The VIX was 22.54 (+4.01%), above 20. CNBC coverage attributes the pressure to a delayed Nvidia quarterly filing and continued worries about AI spending. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 131.25,
+          "chg_pct": -5.45
+        },
+        {
+          "sym": "SPY",
+          "price": 723.43,
+          "chg_pct": -0.64
+        },
+        {
+          "sym": "QQQ",
+          "price": 646.65,
+          "chg_pct": -1.19
+        },
+        {
+          "sym": "SMH",
+          "price": 425.02,
+          "chg_pct": -3.58
+        },
+        {
+          "sym": "AMD",
+          "price": 431.63,
+          "chg_pct": -4.32
+        },
+        {
+          "sym": "AVGO",
+          "price": 311.04,
+          "chg_pct": -1.94
+        },
+        {
+          "sym": "TSM",
+          "price": 343.97,
+          "chg_pct": -4.03
+        },
+        {
+          "sym": "^VIX",
+          "price": 22.54,
+          "chg_pct": 4.01
+        }
+      ],
+      "movers": "NVDA (-5.45%), AMD (-4.32%) and TSM (-4.03%) led the decline, extending Friday's heavy losses. Per CNBC search-result text (the desk could not open the full articles from this environment), Nvidia delayed its quarterly filing citing material weaknesses in internal control over financial reporting; this is unverified by the desk against the filing itself.",
+      "news": [
+        {
+          "title": "Our top 10 things to watch in the stock market Monday",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/07/our-top-10-things-to-watch-in-the-stock-market-monday.html"
+        },
+        {
+          "title": "Stock market today: Live updates",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        }
+      ],
+      "watch_next": "Midday and close runs: whether SMH holds above 420 or extends lower, whether SPY reclaims 735, whether the VIX stays above 20, any Nvidia filing or statement on its delayed 10-Q, and follow-up on the OpenAI revenue report. Broadcom earnings are reported for December 9 (not independently confirmed).",
+      "desk_call": null,
+      "at": "2026-12-07T15:40:04+00:00"
     }
   ],
   "calls": [
