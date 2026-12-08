@@ -1,27 +1,25 @@
-# Cloud Desk: close session, 2026-12-07
+# Cloud Desk: open journal, 2026-12-08
 
-Chips and AI names finished Monday lower, with the selloff easing slightly from midday. Per the 21:39 UTC snapshot (Yahoo Finance, may be delayed up to 15 minutes), SMH was 423.32 (-3.96%) and the VIX 23.26 (+7.34%). SPY and QQQ remain below the 735 level the desk was watching. CNBC ties the pressure to Nvidia's delayed quarterly filing and a broader tech selloff.
+**Summary:** Markets were roughly flat at the Tuesday open after Monday's chip selloff. SPY 721.46 (+0.04%), QQQ 645.98 (+0.28%), still below the 735 level the desk was watching. SMH 422.27 (-0.25%), NVDA 130.59 (-0.21%), AVGO 308.50 (-0.55%), TSM 340.85 (+0.01%). AMD was weak at 417.50 (-2.61%), though CNBC describes a premarket chip bounce; the desk cannot reconcile the two. VIX 22.35 (-3.91%), still above 20. Yahoo Finance data, up to 15 minutes delayed.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 130.87 | -5.72% |
-| SPY | 721.14 | -0.95% |
-| QQQ | 644.16 | -1.57% |
-| SMH | 423.32 | -3.96% |
-| AMD | 428.69 | -4.98% |
-| AVGO | 310.22 | -2.19% |
-| TSM | 340.80 | -4.91% |
-| ^VIX | 23.26 | +7.34% |
+| NVDA | 130.59 | -0.21% |
+| SPY | 721.46 | +0.04% |
+| QQQ | 645.98 | +0.28% |
+| SMH | 422.27 | -0.25% |
+| AMD | 417.50 | -2.61% |
+| AVGO | 308.50 | -0.55% |
+| TSM | 340.85 | +0.01% |
+| ^VIX | 22.35 | -3.91% |
 
-## News
-- [Stock market news for Dec. 7, 2026](https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html) (CNBC)
-- [Stocks moving the most today: Live updates](https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html) (CNBC)
+**News**
+- [Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'](https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html) (CNBC)
+- [Tuesday's big stock stories](https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html) (CNBC)
+- [AMD is under scrutiny over China, but analysts say it's not another Nvidia](https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html) (CNBC)
 
-## Desk call
-None this run.
+**Desk call:** None this run.
 
-## Lessons
-No calls needed a lesson this run.
+**Lessons:** None needed (no ungraded calls).
 
-## Watch next
-SMH vs 420, SPY vs 735, VIX above 20, any Nvidia 10-Q update, the Fed meeting, Broadcom earnings Dec 9 (not independently confirmed).
+**Watch next:** SMH above 420, SPY vs 735, VIX above 20, AMD/China news, Nvidia 10-Q, Broadcom earnings Dec 9 (unconfirmed), Fed meeting this week.

@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-07T21:39:56+00:00",
+  "updated": "2026-12-08T15:39:54+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "Yahoo Finance data retrieved 2026-11-09 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows the rally widening since the open. SPY is up 2.32% to 752.38 and QQQ up 3.19% to 677.04, while SMH is up 4.43% to 484.52, AMD up 12.49% to 505.13 and AVGO up 8.55% to 318.79. NVDA is the exception, down 5.55% to 176.28 versus down 4.28% at the open. The VIX is down 20.48% to 20.39, from 21.07 at the morning entry. CNBC attributes Nvidia's drop to scrutiny of CEO Jensen Huang over a reported relationship and AMD's gain to an Oppenheimer upgrade.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 176.28,
-          "chg_pct": -5.55
-        },
-        {
-          "sym": "SPY",
-          "price": 752.38,
-          "chg_pct": 2.32
-        },
-        {
-          "sym": "QQQ",
-          "price": 677.04,
-          "chg_pct": 3.19
-        },
-        {
-          "sym": "SMH",
-          "price": 484.52,
-          "chg_pct": 4.43
-        },
-        {
-          "sym": "AMD",
-          "price": 505.13,
-          "chg_pct": 12.49
-        },
-        {
-          "sym": "AVGO",
-          "price": 318.79,
-          "chg_pct": 8.55
-        },
-        {
-          "sym": "TSM",
-          "price": 390.15,
-          "chg_pct": 3.92
-        },
-        {
-          "sym": "^VIX",
-          "price": 20.39,
-          "chg_pct": -20.48
-        }
-      ],
-      "movers": "AMD (+12.49%) and AVGO (+8.55%) led, while NVDA (-5.55%) lagged on company-specific news. The VIX fell to 20.39, its lowest level in this journal so far.",
-      "news": [
-        {
-          "title": "Nasdaq defies Nvidia impact as Huang faces espionage affair probe",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/09/nasdaq-defies-nvidia-impact-huang-faces-espionage-affair-probe.html"
-        },
-        {
-          "title": "AMD shares are primed for a comeback, says Oppenheimer",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/09/amd-oppenheimer-upgrade-outperform.html"
-        },
-        {
-          "title": "Stocks making the biggest moves midday: AST SpaceMobile, First Solar, Coherent & more",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/09/stock-market-movers-live-updates.html"
-        }
-      ],
-      "watch_next": "Whether NVDA stabilizes after the Huang investigation headlines, whether SMH holds above 480 and the VIX stays near 20 into the close. CNBC-sourced coverage notes Nvidia reports quarterly earnings on Nov. 17; this date was not confirmed against company investor relations in this run.",
-      "desk_call": null,
-      "at": "2026-11-09T18:40:21+00:00"
-    },
     {
       "session": "close",
       "summary": "Yahoo Finance data retrieved 2026-11-09 21:41 UTC (about 3:40pm Chicago, near the close; may be delayed up to 15 minutes) shows the rally holding into the close. SPY is 752.69 (+2.37%) and QQQ 679.35 (+3.54%), while SMH is 487.41 (+5.05%), AMD 508.58 (+13.26%), AVGO 319.48 (+8.78%) and TSM 388.62 (+3.51%). NVDA is the exception at 178.67 (-4.27%). The VIX is 19.92 (-22.31%), down from 25.64 at Friday's last entry. CNBC and Bloomberg attribute Nvidia's drop to a board probe after CEO Jensen Huang admitted an affair with a woman U.S. intelligence reportedly considers a Chinese spy, and AMD's gain to an Oppenheimer upgrade to outperform with a $600 target.",
@@ -3629,6 +3562,73 @@
       "watch_next": "Next open: whether SMH holds above 420 or gaps lower, whether SPY reclaims 735, whether the VIX stays above 20, any Nvidia filing or statement on its 10-Q, and the Federal Reserve meeting later this week. Broadcom earnings are reported for December 9 (not independently confirmed).",
       "desk_call": null,
       "at": "2026-12-07T21:39:56+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "Markets were roughly flat at the Tuesday open after Monday's chip selloff. Per the 15:39 UTC snapshot, SPY was 721.46 (+0.04%) and QQQ 645.98 (+0.28%), still below the 735 level the desk had been watching. SMH was 422.27 (-0.25%), NVDA 130.59 (-0.21%), AVGO 308.50 (-0.55%) and TSM 340.85 (+0.01%), so the selloff paused rather than reversed. AMD was the weak spot at 417.50 (-2.61%), even though CNBC coverage describes a chip bounce in premarket trading; the desk cannot reconcile the two from the data in hand. The VIX was 22.35 (-3.91%), still above 20. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 130.59,
+          "chg_pct": -0.21
+        },
+        {
+          "sym": "SPY",
+          "price": 721.46,
+          "chg_pct": 0.04
+        },
+        {
+          "sym": "QQQ",
+          "price": 645.98,
+          "chg_pct": 0.28
+        },
+        {
+          "sym": "SMH",
+          "price": 422.27,
+          "chg_pct": -0.25
+        },
+        {
+          "sym": "AMD",
+          "price": 417.5,
+          "chg_pct": -2.61
+        },
+        {
+          "sym": "AVGO",
+          "price": 308.5,
+          "chg_pct": -0.55
+        },
+        {
+          "sym": "TSM",
+          "price": 340.85,
+          "chg_pct": 0.01
+        },
+        {
+          "sym": "^VIX",
+          "price": 22.35,
+          "chg_pct": -3.91
+        }
+      ],
+      "movers": "AMD (-2.61%) was the largest decliner on the watchlist; the rest were within about 0.6% of flat. Per CNBC search-result text (full articles not opened), Nvidia remains under pressure from its delayed 10-Q and analysts describe the stock as in 'the penalty box'; this is not verified by the desk against the filing.",
+      "news": [
+        {
+          "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html"
+        },
+        {
+          "title": "Tuesday's big stock stories: What's likely to move the market in the next trading session",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+        },
+        {
+          "title": "AMD is under scrutiny over China, but analysts say it's not another Nvidia",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
+        }
+      ],
+      "watch_next": "Midday and close runs: whether SMH holds above 420, whether SPY reclaims 735, whether the VIX stays above 20, AMD's move and any China export-control news, and any Nvidia statement on its 10-Q. Broadcom earnings are reported for December 9 (not independently confirmed) and the Federal Reserve meets later this week.",
+      "desk_call": null,
+      "at": "2026-12-08T15:39:54+00:00"
     }
   ],
   "calls": [
