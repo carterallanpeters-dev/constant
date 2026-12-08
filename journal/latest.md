@@ -1,22 +1,26 @@
-# Cloud Desk: midday journal, 2026-12-08
+# Cloud Desk Journal: 2026-12-08, close
 
-**Summary:** Stocks steadied at midday Tuesday after Monday's chip selloff. SPY 723.50 (+0.33%) and QQQ 648.38 (+0.66%) remain below the 735 level the desk is watching. Chips were flat to slightly lower; AMD was weakest at -1.92%. VIX 21.88 (-5.93%), still above 20. Yahoo Finance data, may be delayed up to 15 minutes (snapshot 18:39 UTC).
+**Summary:** US stocks recovered part of Monday's losses at Tuesday's close while chips stayed mixed. SPY 724.36 (+0.45%) and QQQ 649.73 (+0.86%) remain below the 735 level the desk is watching. SMH 422.91 (-0.10%), NVDA 129.86 (-0.77%), AVGO 312.04 (+0.59%), TSM 337.64 (-0.93%). AMD weakest at 418.96 (-2.27%). VIX 21.83 (-6.15%), still above 20.
 
-| Symbol | Price | Change |
+| Symbol | Price | Change % |
 |---|---|---|
-| NVDA | 130.79 | -0.06% |
-| SPY | 723.50 | +0.33% |
-| QQQ | 648.38 | +0.66% |
-| SMH | 422.54 | -0.18% |
-| AMD | 420.46 | -1.92% |
-| AVGO | 307.46 | -0.89% |
-| TSM | 339.24 | -0.46% |
-| ^VIX | 21.88 | -5.93% |
+| NVDA | 129.86 | -0.77 |
+| SPY | 724.36 | +0.45 |
+| QQQ | 649.73 | +0.86 |
+| SMH | 422.91 | -0.10 |
+| AMD | 418.96 | -2.27 |
+| AVGO | 312.04 | +0.59 |
+| TSM | 337.64 | -0.93 |
+| ^VIX | 21.83 | -6.15 |
+
+Source: Yahoo Finance via yfinance, 21:39 UTC, may be delayed up to 15 minutes.
 
 **News**
 - [Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'](https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html) (CNBC)
-- [Tuesday's big stock stories](https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html) (CNBC)
+- [AMD is under scrutiny over China, but analysts say it's not another Nvidia](https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html) (CNBC)
 
-**Desk call:** none this run.
+**Desk call:** none this run; the evidence does not support one.
 
-**Lessons:** none needed; no calls awaiting lessons.
+**Lessons:** none due.
+
+**Watch next:** Nvidia's delayed 10-Q (reportedly due Wednesday, unconfirmed), the Fed decision Wednesday (unverified), SMH 420, SPY 735, VIX 20, Broadcom earnings Dec 9 (unconfirmed).
