@@ -1,25 +1,22 @@
-# Cloud Desk: open journal, 2026-12-08
+# Cloud Desk: midday journal, 2026-12-08
 
-**Summary:** Markets were roughly flat at the Tuesday open after Monday's chip selloff. SPY 721.46 (+0.04%), QQQ 645.98 (+0.28%), still below the 735 level the desk was watching. SMH 422.27 (-0.25%), NVDA 130.59 (-0.21%), AVGO 308.50 (-0.55%), TSM 340.85 (+0.01%). AMD was weak at 417.50 (-2.61%), though CNBC describes a premarket chip bounce; the desk cannot reconcile the two. VIX 22.35 (-3.91%), still above 20. Yahoo Finance data, up to 15 minutes delayed.
+**Summary:** Stocks steadied at midday Tuesday after Monday's chip selloff. SPY 723.50 (+0.33%) and QQQ 648.38 (+0.66%) remain below the 735 level the desk is watching. Chips were flat to slightly lower; AMD was weakest at -1.92%. VIX 21.88 (-5.93%), still above 20. Yahoo Finance data, may be delayed up to 15 minutes (snapshot 18:39 UTC).
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 130.59 | -0.21% |
-| SPY | 721.46 | +0.04% |
-| QQQ | 645.98 | +0.28% |
-| SMH | 422.27 | -0.25% |
-| AMD | 417.50 | -2.61% |
-| AVGO | 308.50 | -0.55% |
-| TSM | 340.85 | +0.01% |
-| ^VIX | 22.35 | -3.91% |
+| NVDA | 130.79 | -0.06% |
+| SPY | 723.50 | +0.33% |
+| QQQ | 648.38 | +0.66% |
+| SMH | 422.54 | -0.18% |
+| AMD | 420.46 | -1.92% |
+| AVGO | 307.46 | -0.89% |
+| TSM | 339.24 | -0.46% |
+| ^VIX | 21.88 | -5.93% |
 
 **News**
 - [Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'](https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html) (CNBC)
 - [Tuesday's big stock stories](https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html) (CNBC)
-- [AMD is under scrutiny over China, but analysts say it's not another Nvidia](https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html) (CNBC)
 
-**Desk call:** None this run.
+**Desk call:** none this run.
 
-**Lessons:** None needed (no ungraded calls).
-
-**Watch next:** SMH above 420, SPY vs 735, VIX above 20, AMD/China news, Nvidia 10-Q, Broadcom earnings Dec 9 (unconfirmed), Fed meeting this week.
+**Lessons:** none needed; no calls awaiting lessons.
