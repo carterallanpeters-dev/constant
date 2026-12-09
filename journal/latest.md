@@ -1,26 +1,24 @@
-# Cloud Desk Journal: 2026-12-08, close
+# Cloud Desk Journal: 2026-12-09, open
 
-**Summary:** US stocks recovered part of Monday's losses at Tuesday's close while chips stayed mixed. SPY 724.36 (+0.45%) and QQQ 649.73 (+0.86%) remain below the 735 level the desk is watching. SMH 422.91 (-0.10%), NVDA 129.86 (-0.77%), AVGO 312.04 (+0.59%), TSM 337.64 (-0.93%). AMD weakest at 418.96 (-2.27%). VIX 21.83 (-6.15%), still above 20.
+**Summary:** Chip stocks bounced at Wednesday's open ahead of a crowded day. SPY 725.09 (+0.10%) and QQQ 652.74 (+0.46%) remain below the 735 level the desk is watching. SMH 432.41 (+2.25%), NVDA 132.95 (+2.38%), AMD 432.82 (+3.31%), AVGO 314.57 (+0.81%), TSM 340.24 (+0.77%). VIX 21.17 (-3.02%), still above 20. Yahoo Finance data, may be delayed up to 15 minutes.
 
 | Symbol | Price | Change % |
 |---|---|---|
-| NVDA | 129.86 | -0.77 |
-| SPY | 724.36 | +0.45 |
-| QQQ | 649.73 | +0.86 |
-| SMH | 422.91 | -0.10 |
-| AMD | 418.96 | -2.27 |
-| AVGO | 312.04 | +0.59 |
-| TSM | 337.64 | -0.93 |
-| ^VIX | 21.83 | -6.15 |
+| NVDA | 132.95 | +2.38 |
+| SPY | 725.09 | +0.10 |
+| QQQ | 652.74 | +0.46 |
+| SMH | 432.41 | +2.25 |
+| AMD | 432.82 | +3.31 |
+| AVGO | 314.57 | +0.81 |
+| TSM | 340.24 | +0.77 |
+| ^VIX | 21.17 | -3.02 |
 
-Source: Yahoo Finance via yfinance, 21:39 UTC, may be delayed up to 15 minutes.
+**Movers:** AMD, NVDA and SMH led. Secondary outlets cite caution around Nvidia's delayed 10-Q, Broadcom's after-close earnings and the Fed decision; not tied to a trusted-source article.
 
-**News**
-- [Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'](https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html) (CNBC)
-- [AMD is under scrutiny over China, but analysts say it's not another Nvidia](https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html) (CNBC)
+**News:** none cited. No Reuters/CNBC/Bloomberg/WSJ/FT/Barron's/MarketWatch article was found this run.
 
-**Desk call:** none this run; the evidence does not support one.
+**Watch next:** Fed decision 2 p.m. ET (quarter-point hike widely expected, unverified), Nvidia 10-Q due today (unconfirmed), Broadcom results after the close; SMH 420, SPY 735, VIX 20.
 
-**Lessons:** none due.
+**Desk call:** none this run.
 
-**Watch next:** Nvidia's delayed 10-Q (reportedly due Wednesday, unconfirmed), the Fed decision Wednesday (unverified), SMH 420, SPY 735, VIX 20, Broadcom earnings Dec 9 (unconfirmed).
+**Lessons:** none needed (no calls awaiting lessons).
