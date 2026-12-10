@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-09T21:40:03+00:00",
+  "updated": "2026-12-10T15:40:11+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "Yahoo Finance data retrieved 2026-11-11 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows a strong risk-on rally that extends the morning move. SPY is 761.96 (+1.61%), QQQ 694.82 (+2.97%) and SMH 515.22 (+6.53%), up from 505.03 at the open check and well above the 480 level the desk had been watching. AMD leads at 565.13 (+9.69%), followed by AVGO 352.83 (+6.28%), TSM 416.08 (+4.94%) and NVDA 177.19 (+4.91%), which is rebounding after two losing sessions. The VIX is 17.42 (-10.48%). CNBC ties the Nvidia rebound to a bounce after the scandal-driven selloff and reports CoreWeave surging after earnings; a single cause for the broad rally was not confirmed.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 177.19,
-          "chg_pct": 4.91
-        },
-        {
-          "sym": "SPY",
-          "price": 761.96,
-          "chg_pct": 1.61
-        },
-        {
-          "sym": "QQQ",
-          "price": 694.82,
-          "chg_pct": 2.97
-        },
-        {
-          "sym": "SMH",
-          "price": 515.22,
-          "chg_pct": 6.53
-        },
-        {
-          "sym": "AMD",
-          "price": 565.13,
-          "chg_pct": 9.69
-        },
-        {
-          "sym": "AVGO",
-          "price": 352.83,
-          "chg_pct": 6.28
-        },
-        {
-          "sym": "TSM",
-          "price": 416.08,
-          "chg_pct": 4.94
-        },
-        {
-          "sym": "^VIX",
-          "price": 17.42,
-          "chg_pct": -10.48
-        }
-      ],
-      "movers": "AMD (+9.69%) is the biggest gainer and SMH (+6.53%) is on pace for a very large one-day move, so the strength is sector-wide. NVDA (+4.91%) is rebounding as CEO scrutiny continues.",
-      "news": [
-        {
-          "title": "Stocks making the biggest moves Wednesday: CoreWeave, Nvidia, NextNav & more",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/11/stocks-moving-the-most-today-live-updates.html"
-        },
-        {
-          "title": "Nvidia stock rises as CEO Huang faces scrutiny over affair",
-          "source": "CNBC",
-          "url": "https://cnbc.com/2026/11/11/nvidia-stock-jensen-huang-affair-china.html"
-        },
-        {
-          "title": "Nvidia scandal fails to bring down the tech bulls as spy investigation widens",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/10/nvidia-scandal-fails-to-bring-down-the-tech-bulls-as-spy-investigation-widens.html"
-        }
-      ],
-      "watch_next": "Whether SMH holds above 510 into the close after a 6%+ move, whether NVDA keeps recovering ahead of earnings (listed by CNBC for Nov. 17; not confirmed against company investor relations), and whether the VIX stays below 20. Inflation data and Fed-hike odds still need confirmation from a primary source.",
-      "desk_call": null,
-      "at": "2026-11-11T18:40:42+00:00"
-    },
     {
       "session": "close",
       "summary": "Yahoo Finance data retrieved 2026-11-11 21:40 UTC (about 3:40pm Chicago; may be delayed up to 15 minutes) shows the chip-led rebound holding into the close, though off the midday highs. SPY is 759.81 (+1.32%), QQQ 690.38 (+2.31%) and SMH 506.96 (+4.82%), down from 515.22 (+6.53%) at midday but still well above the 480 level the desk had been watching. AMD is 552.90 (+7.32%, versus +9.69% at midday), AVGO 345.22 (+3.99%), TSM 413.35 (+4.25%) and NVDA 173.73 (+2.87%), which recovered part of the prior two sessions' losses. The VIX is 17.49 (-10.12%), below 20. CNBC describes the Nvidia move as a bounce after the CEO-scandal selloff; a single cause for the broad rally was not confirmed.",
@@ -3608,6 +3541,57 @@
       "watch_next": "Broadcom fiscal fourth-quarter results after the close (options were pricing roughly a 9% move per a secondary source, unverified), Nvidia's delayed 10-Q if not yet filed, and the market reaction to the Fed's signal of more 2027 hikes. Levels: whether SMH holds above 420, whether SPY reclaims 735, and whether the VIX closes below 20.",
       "desk_call": null,
       "at": "2026-12-09T21:40:03+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "Stocks sold off at Thursday's open, with chips mostly lower and Broadcom the exception. Per the 15:39 UTC snapshot, SPY was 714.25 (-1.45%) and QQQ 644.43 (-1.42%), further below the 735 level the desk has been watching. SMH was 425.00 (-2.47%), NVDA 127.96 (-3.66%), AMD 421.95 (-3.63%) and TSM 330.83 (-3.10%), giving back most of Wednesday's chip bounce. AVGO rose to 329.67 (+4.20%), against the tape. The VIX jumped to 22.58 (+8.92%), back above 20. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 127.96,
+          "chg_pct": -3.66
+        },
+        {
+          "sym": "SPY",
+          "price": 714.25,
+          "chg_pct": -1.45
+        },
+        {
+          "sym": "QQQ",
+          "price": 644.43,
+          "chg_pct": -1.42
+        },
+        {
+          "sym": "SMH",
+          "price": 425.0,
+          "chg_pct": -2.47
+        },
+        {
+          "sym": "AMD",
+          "price": 421.95,
+          "chg_pct": -3.63
+        },
+        {
+          "sym": "AVGO",
+          "price": 329.67,
+          "chg_pct": 4.2
+        },
+        {
+          "sym": "TSM",
+          "price": 330.83,
+          "chg_pct": -3.1
+        },
+        {
+          "sym": "^VIX",
+          "price": 22.58,
+          "chg_pct": 8.92
+        }
+      ],
+      "movers": "NVDA (-3.66%), AMD (-3.63%) and TSM (-3.10%) fell most, while AVGO (+4.20%) rose and the VIX gained 8.92%. Broadcom reported fiscal fourth-quarter results after Wednesday's close, which may explain its move, but the desk found no trusted-source report of the results or of the reasons for today's selloff, so the cause is unconfirmed.",
+      "news": [],
+      "watch_next": "Whether SMH holds above 420 (it is 425.00 now), whether SPY can reclaim 735 after falling to 714, and whether the VIX stays above 20. Confirm Broadcom's reported results and guidance and the reaction to the Fed's quarter-point hike and signal of further 2027 hikes (per CNBC, cited in the previous run) from a trusted source, and check whether Nvidia has filed its delayed 10-Q.",
+      "desk_call": null,
+      "at": "2026-12-10T15:40:11+00:00"
     }
   ],
   "calls": [

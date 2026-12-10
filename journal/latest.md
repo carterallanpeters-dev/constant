@@ -1,26 +1,24 @@
-# Cloud Desk Journal: close, 2026-12-09
+# Cloud Desk: open, 2026-12-10
 
-**Summary:** Chips led a flat-to-higher market on Fed day. Per the 21:39 UTC snapshot (shortly before the final close), SPY 724.75 (+0.05%), QQQ 653.69 (+0.61%), still below the 735 level the desk watches. SMH +3.04%, NVDA +2.28%, AMD +4.51%, AVGO +1.39%, TSM +1.12%. VIX 20.73 (-5.04%). CNBC reports a quarter-point Fed hike with more hikes signaled for 2027; sources disagree on index closes, so figures are snapshot values, not official closes. Yahoo Finance data, may be delayed up to 15 minutes.
+**Summary:** Stocks sold off at Thursday's open, with chips mostly lower and Broadcom the exception. Per the 15:39 UTC snapshot, SPY was 714.25 (-1.45%) and QQQ 644.43 (-1.42%), further below the 735 level the desk has been watching. SMH was 425.00 (-2.47%), NVDA 127.96 (-3.66%), AMD 421.95 (-3.63%) and TSM 330.83 (-3.10%), giving back most of Wednesday's chip bounce. AVGO rose to 329.67 (+4.20%). The VIX jumped to 22.58 (+8.92%). Prices are Yahoo Finance data and may be delayed up to 15 minutes.
 
-| Symbol | Price | Change % |
+| Symbol | Price | Change |
 |---|---|---|
-| NVDA | 132.82 | +2.28 |
-| SPY | 724.75 | +0.05 |
-| QQQ | 653.69 | +0.61 |
-| SMH | 435.76 | +3.04 |
-| AMD | 437.85 | +4.51 |
-| AVGO | 316.37 | +1.39 |
-| TSM | 341.43 | +1.12 |
-| ^VIX | 20.73 | -5.04 |
+| NVDA | 127.96 | -3.66% |
+| SPY | 714.25 | -1.45% |
+| QQQ | 644.43 | -1.42% |
+| SMH | 425.00 | -2.47% |
+| AMD | 421.95 | -3.63% |
+| AVGO | 329.67 | +4.20% |
+| TSM | 330.83 | -3.10% |
+| ^VIX | 22.58 | +8.92% |
 
-**Movers:** AMD and SMH led; no trusted source found tying the rally to one cause. Broadcom reports after the close.
+**Movers:** NVDA, AMD and TSM fell most; AVGO rose. Broadcom reported after Wednesday's close, which may explain its move, but no trusted-source report was found, so the cause is unconfirmed.
 
-**News**
-- [Fed interest rate decision December 2026: Live updates](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html) (CNBC)
-- [Stock market news for Dec. 9, 2026](https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html) (CNBC)
+**News:** No trusted-source items could be verified this run.
 
-**Desk call:** none this run.
+**Watch next:** SMH above 420, SPY reclaiming 735, VIX above 20; confirm Broadcom results and the Fed reaction from a trusted source; Nvidia's delayed 10-Q.
 
-**Lessons:** no calls needed lessons.
+**Desk call:** None this run.
 
-**Watch next:** Broadcom results, Nvidia 10-Q, reaction to Fed's 2027 hike signal; SMH 420, SPY 735, VIX 20.
+**Lessons:** None needed (no calls awaiting lessons).
