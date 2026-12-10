@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-10T18:35:13+00:00",
+  "updated": "2026-12-10T21:35:17+00:00",
   "entries": [
-    {
-      "session": "open",
-      "summary": "Yahoo Finance data retrieved 2026-11-12 15:42 UTC (about 9:42am Chicago; may be delayed up to 15 minutes) shows Nvidia falling sharply while the broad market slips only slightly. NVDA is 165.34 (-4.83%), down from 173.73 at yesterday's last check. SPY is 758.36 (-0.19%), QQQ 687.38 (-0.43%) and SMH 500.37 (-1.30%), right at the 500 level the desk was watching. Other chip names diverge: AMD is 568.70 (+2.86%) and AVGO 361.07 (+4.59%), while TSM is 407.08 (-1.52%). The VIX is 18.30 (+4.63%), still below 20. CNBC reports Nvidia fell as CEO Jensen Huang announced he is stepping down; intraday moves reported by CNBC were larger than the -4.83% shown here at this snapshot.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 165.34,
-          "chg_pct": -4.83
-        },
-        {
-          "sym": "SPY",
-          "price": 758.36,
-          "chg_pct": -0.19
-        },
-        {
-          "sym": "QQQ",
-          "price": 687.38,
-          "chg_pct": -0.43
-        },
-        {
-          "sym": "SMH",
-          "price": 500.37,
-          "chg_pct": -1.3
-        },
-        {
-          "sym": "AMD",
-          "price": 568.7,
-          "chg_pct": 2.86
-        },
-        {
-          "sym": "AVGO",
-          "price": 361.07,
-          "chg_pct": 4.59
-        },
-        {
-          "sym": "TSM",
-          "price": 407.08,
-          "chg_pct": -1.52
-        },
-        {
-          "sym": "^VIX",
-          "price": 18.3,
-          "chg_pct": 4.63
-        }
-      ],
-      "movers": "NVDA (-4.83%) is the biggest decliner on the leadership news, while AVGO (+4.59%) and AMD (+2.86%) are gaining, suggesting money rotating within chips rather than leaving the sector entirely.",
-      "news": [
-        {
-          "title": "Nvidia stock falls nearly 10% as CEO Jensen Huang announces resignation",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html"
-        },
-        {
-          "title": "Stocks making the biggest moves premarket: Nvidia, AMD, Corteva & more",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/12/stocks-moving-the-most-today-live-updates.html"
-        },
-        {
-          "title": "Nvidia Tumbles as Investors Consider Future Without CEO Huang",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-11/nvidia-tumbles-as-investors-consider-future-without-ceo-huang"
-        }
-      ],
-      "watch_next": "Whether SMH holds the 500 level, how NVDA settles relative to the 165 area as the interim CEO and board chair transition is digested, analyst target changes, and whether the VIX stays below 20. CNBC has listed Nvidia earnings for Nov. 17 (not confirmed against company investor relations).",
-      "desk_call": null,
-      "at": "2026-11-12T15:42:52+00:00"
-    },
     {
       "session": "midday",
       "summary": "Yahoo Finance data retrieved 2026-11-12 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows the broad market flat while Nvidia stays under pressure after CEO Jensen Huang's resignation. NVDA is 165.80 (-4.57%), well off the early-session lows CNBC reported (as much as -14%), so buyers stepped in. SPY is 760.23 (+0.06%), QQQ 690.73 (+0.05%) and SMH 503.88 (-0.61%), still above the 500 level the desk was watching. Money is rotating within chips: AMD is 581.16 (+5.11%) and AVGO 364.84 (+5.68%), while TSM is 407.91 (-1.32%). The VIX is 17.69 (+1.14%), below 20. CNBC and Bloomberg frame AMD and Broadcom as beneficiaries of Nvidia's leadership uncertainty.",
@@ -3581,6 +3514,63 @@
       "watch_next": "Whether SMH can recover the 420 level, whether the VIX stays above 25, and whether SPY keeps falling away from 735. Confirm from a trusted source the cause of today's selloff, Broadcom's reported results and guidance, and whether Nvidia has filed its delayed 10-Q. Next run is the close.",
       "desk_call": null,
       "at": "2026-12-10T18:35:13+00:00"
+    },
+    {
+      "session": "close",
+      "summary": "Stocks stayed sharply lower into the close, with chips hit hardest. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago, shortly before the final close), SPY was 703.50 (-2.93%) and QQQ 632.60 (-3.23%), well below the 735 level the desk has been watching. SMH was 413.49 (-5.11%), below the 420 level, NVDA 125.57 (-5.46%), AMD 407.45 (-6.94%) and TSM 324.26 (-5.03%). AVGO was the exception at 322.66 (+1.99%). The VIX rose to 26.23 (+26.53%). Search results conflict on how the day ended: some outlets describe a steep selloff and others a recovery to a flat finish, so these figures are the snapshot, not official closes. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 125.57,
+          "chg_pct": -5.46
+        },
+        {
+          "sym": "SPY",
+          "price": 703.5,
+          "chg_pct": -2.93
+        },
+        {
+          "sym": "QQQ",
+          "price": 632.6,
+          "chg_pct": -3.23
+        },
+        {
+          "sym": "SMH",
+          "price": 413.49,
+          "chg_pct": -5.11
+        },
+        {
+          "sym": "AMD",
+          "price": 407.45,
+          "chg_pct": -6.94
+        },
+        {
+          "sym": "AVGO",
+          "price": 322.66,
+          "chg_pct": 1.99
+        },
+        {
+          "sym": "TSM",
+          "price": 324.26,
+          "chg_pct": -5.03
+        },
+        {
+          "sym": "^VIX",
+          "price": 26.23,
+          "chg_pct": 26.53
+        }
+      ],
+      "movers": "AMD (-6.94%), NVDA (-5.46%), SMH (-5.11%) and TSM (-5.03%) fell most, and the VIX rose 26.53%; AVGO (+1.99%) held up. Search snippets point to Nvidia's delayed quarterly filing and the Fed's rate hike as possible drivers, but the desk could not open a trusted article to confirm the cause.",
+      "news": [
+        {
+          "title": "Stock market news for Dec. 10, 2026",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        }
+      ],
+      "watch_next": "Official closing levels for SPY and SMH, since sources conflict. Whether SMH can recover 420, whether the VIX stays above 25, and whether SPY can climb back toward 735. Confirm from a trusted source the cause of the selloff, Broadcom's results and guidance, and the status of Nvidia's delayed 10-Q. Note: www.cnbc.com could not be fetched from this session because it is outside the network allowlist.",
+      "desk_call": null,
+      "at": "2026-12-10T21:35:17+00:00"
     }
   ],
   "calls": [

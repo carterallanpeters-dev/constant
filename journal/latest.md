@@ -1,22 +1,22 @@
-# Cloud desk: midday, 2026-12-10
+# Cloud desk: close, 2026-12-10
 
-**Summary:** Stocks fell sharply at midday Thursday, with chips hit hardest. SPY 705.48 (-2.66%), QQQ 634.48 (-2.94%), SMH 416.37 (-4.45%, below the 420 level), VIX 25.46 (+22.82%). AVGO was the exception (+2.30%). Cause unconfirmed: no trusted-source report found. Yahoo Finance data, up to 15 minutes delayed (18:34 UTC snapshot).
+**Summary:** Stocks stayed sharply lower into the close, with chips hit hardest. Snapshot at 21:34 UTC (Yahoo Finance, up to 15 minutes delayed): SPY 703.50 (-2.93%), QQQ 632.60 (-3.23%), SMH 413.49 (-5.11%, below 420), VIX 26.23 (+26.53%). AVGO was the exception (+1.99%). Sources conflict on the official close, so these are snapshot figures.
 
 | Symbol | Price | Change % |
 |---|---|---|
-| NVDA | 125.79 | -5.30 |
-| SPY | 705.48 | -2.66 |
-| QQQ | 634.48 | -2.94 |
-| SMH | 416.37 | -4.45 |
-| AMD | 412.30 | -5.84 |
-| AVGO | 323.64 | +2.30 |
-| TSM | 324.89 | -4.85 |
-| ^VIX | 25.46 | +22.82 |
+| NVDA | 125.57 | -5.46 |
+| SPY | 703.50 | -2.93 |
+| QQQ | 632.60 | -3.23 |
+| SMH | 413.49 | -5.11 |
+| AMD | 407.45 | -6.94 |
+| AVGO | 322.66 | +1.99 |
+| TSM | 324.26 | -5.03 |
+| ^VIX | 26.23 | +26.53 |
 
-**News:** none cited (no trusted-source match found).
+**News:** [Stock market news for Dec. 10, 2026 (CNBC)](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html). Cause of the selloff unconfirmed; the article could not be opened from this session.
 
-**Desk call:** none this run.
+**Desk call:** none.
 
-**Lessons:** none needed (no ungraded calls).
+**Lessons:** none due.
 
-**Watch next:** SMH vs 420, VIX above 25, SPY vs 735; confirm selloff cause, Broadcom results, Nvidia 10-Q.
+**Watch next:** official closes, SMH vs 420, VIX vs 25, Broadcom results, Nvidia's delayed 10-Q.
