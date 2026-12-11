@@ -1,68 +1,6 @@
 {
-  "updated": "2026-12-11T18:35:13+00:00",
+  "updated": "2026-12-11T21:35:11+00:00",
   "entries": [
-    {
-      "session": "open",
-      "summary": "Yahoo Finance data retrieved 2026-11-13 16:15 UTC (about 10:15am Chicago; may be delayed up to 15 minutes) shows a broad chip selloff. SMH is 475.05 (-5.32%), below the 500 level the desk was watching, and QQQ is 672.72 (-2.25%) while SPY is 749.43 (-1.02%). NVDA is 158.94 (-4.36%), extending a losing streak that CNBC says is now six weeks. The rotation into AMD and AVGO seen yesterday has reversed: AMD is 525.15 (-10.28%) and AVGO 339.31 (-6.88%), and TSM is 392.82 (-3.13%). The VIX is 20.18 (+7.91%), back above 20. The sources the desk could reach describe only premarket trading, so the cause of the larger intraday drops in AMD and SMH is not confirmed.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 158.94,
-          "chg_pct": -4.36
-        },
-        {
-          "sym": "SPY",
-          "price": 749.43,
-          "chg_pct": -1.02
-        },
-        {
-          "sym": "QQQ",
-          "price": 672.72,
-          "chg_pct": -2.25
-        },
-        {
-          "sym": "SMH",
-          "price": 475.05,
-          "chg_pct": -5.32
-        },
-        {
-          "sym": "AMD",
-          "price": 525.15,
-          "chg_pct": -10.28
-        },
-        {
-          "sym": "AVGO",
-          "price": 339.31,
-          "chg_pct": -6.88
-        },
-        {
-          "sym": "TSM",
-          "price": 392.82,
-          "chg_pct": -3.13
-        },
-        {
-          "sym": "^VIX",
-          "price": 20.18,
-          "chg_pct": 7.91
-        }
-      ],
-      "movers": "AMD (-10.28%) and AVGO (-6.88%) are the biggest decliners, reversing this week's gains from the Nvidia leadership story; SMH (-5.32%) fell through 500. CNBC's premarket coverage had AMD down 2.6% and Broadcom down 2.8%, so the selling deepened well beyond that after the open.",
-      "news": [
-        {
-          "title": "Nvidia stock drops for 6th week, shedding $1.6 trillion in market cap",
-          "source": "CNBC",
-          "url": "https://cnbc.com/2026/11/13/nvidia-stock-jensen-affair-ai.html"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang resigns: Live updates",
-          "source": "CNBC",
-          "url": "https://cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html"
-        }
-      ],
-      "watch_next": "Whether SMH can reclaim 500 or keeps falling, whether the VIX holds above 20, a search for the cause of the AMD and AVGO reversal in trusted coverage, and analyst rating changes (HSBC downgraded Nvidia to hold per CNBC). CNBC lists Nvidia earnings for Nov. 17 (not confirmed against company investor relations).",
-      "desk_call": null,
-      "at": "2026-11-13T16:16:23+00:00"
-    },
     {
       "session": "midday",
       "summary": "Yahoo Finance data retrieved 2026-11-13 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows the chip selloff continuing but off the morning lows. SMH is 483.67 (-3.60%), up from 475.05 at the open check but still below the 500 level the desk was watching. QQQ is 678.31 (-1.43%) and SPY 752.64 (-0.59%). NVDA is 162.09 (-2.47%), AMD 528.55 (-9.70%), AVGO 346.58 (-4.88%) and TSM 397.51 (-1.97%). The VIX is 19.65 (+5.08%), just under 20 after touching 20.18 earlier. Two searches this run found no same-day coverage from trusted sources explaining the AMD and SMH drops, so the cause is not confirmed.",
@@ -3555,6 +3493,63 @@
       "watch_next": "Whether SMH holds above 420, whether SPY can climb back toward 735 from 709.73, and whether the VIX stays below 25. Confirm from a trusted source the cause of the rebound and the official Thursday closes, which outlets reported inconsistently. Concerns still cited in coverage: AI infrastructure financing and possible Fed rate hikes in 2027. Next run is the close.",
       "desk_call": null,
       "at": "2026-12-11T18:35:13+00:00"
+    },
+    {
+      "session": "close",
+      "summary": "Stocks held a chip-led rebound into the close after Thursday's steep selloff. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago), SPY was 705.29 (+0.25%) and QQQ 640.57 (+1.26%), still below the 735 level the desk has been watching. SMH was 427.03 (+3.27%), above 420, NVDA 127.53 (+1.56%), AMD 420.28 (+3.15%) and TSM 330.97 (+2.07%). AVGO rose to 350.80 (+8.72%) after strong fiscal fourth-quarter results. The VIX fell to 23.25 (-11.36%), below 25. Prices are Yahoo Finance data and may be delayed up to 15 minutes; these are not official closes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 127.53,
+          "chg_pct": 1.56
+        },
+        {
+          "sym": "SPY",
+          "price": 705.29,
+          "chg_pct": 0.25
+        },
+        {
+          "sym": "QQQ",
+          "price": 640.57,
+          "chg_pct": 1.26
+        },
+        {
+          "sym": "SMH",
+          "price": 427.03,
+          "chg_pct": 3.27
+        },
+        {
+          "sym": "AMD",
+          "price": 420.28,
+          "chg_pct": 3.15
+        },
+        {
+          "sym": "AVGO",
+          "price": 350.8,
+          "chg_pct": 8.72
+        },
+        {
+          "sym": "TSM",
+          "price": 330.97,
+          "chg_pct": 2.07
+        },
+        {
+          "sym": "^VIX",
+          "price": 23.25,
+          "chg_pct": -11.36
+        }
+      ],
+      "movers": "AVGO (+8.72%) led, then SMH (+3.27%) and AMD (+3.15%); the VIX fell 11.36%. Reuters-attributed coverage ties the rebound to a pause in AI selling and a drop in oil prices (Brent down more than 5%); the desk read this through a syndicated copy, not the Reuters site.",
+      "news": [
+        {
+          "title": "Wall St bounces back as oil price slump powers AI recovery",
+          "source": "Reuters (syndicated by MarketScreener)",
+          "url": "https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726"
+        }
+      ],
+      "watch_next": "Official closing levels for SPY and SMH, since outlets reported the day differently. Whether SMH holds above 420, whether the VIX stays below 25, and whether SPY can climb back toward 735 from about 705. Lingering concerns cited in coverage: AI infrastructure financing and possible Fed rate hikes in 2027. Next run is Monday's open.",
+      "desk_call": null,
+      "at": "2026-12-11T21:35:11+00:00"
     }
   ],
   "calls": [

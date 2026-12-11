@@ -1,24 +1,25 @@
-# Cloud desk: midday, 2026-12-11
+# Cloud desk journal: 2026-12-11, close
 
-**Summary:** Stocks rebounded strongly at midday Friday after Thursday's steep selloff, led by chips. SPY 709.73 (+0.89%) and QQQ 643.83 (+1.78%) remain below the 735 level the desk watches. SMH is back above 420. The VIX fell below 25. Prices are Yahoo Finance data (up to 15 minutes delayed), snapshot 18:34 UTC.
+**Summary.** Stocks held a chip-led rebound into the close after Thursday's steep selloff. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago), SPY was 705.29 (+0.25%) and QQQ 640.57 (+1.26%), still below the 735 level the desk has been watching. SMH was 427.03 (+3.27%), above 420. AVGO rose 8.72% after strong fiscal fourth-quarter results, and the VIX fell to 23.25 (-11.36%). Prices are Yahoo Finance data, possibly delayed up to 15 minutes; not official closes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 128.43 | +2.27% |
-| SPY | 709.73 | +0.89% |
-| QQQ | 643.83 | +1.78% |
-| SMH | 429.66 | +3.91% |
-| AMD | 421.48 | +3.44% |
-| AVGO | 351.59 | +8.97% |
-| TSM | 331.81 | +2.33% |
-| ^VIX | 23.08 | -12.01% |
+| NVDA | 127.53 | +1.56% |
+| SPY | 705.29 | +0.25% |
+| QQQ | 640.57 | +1.26% |
+| SMH | 427.03 | +3.27% |
+| AMD | 420.28 | +3.15% |
+| AVGO | 350.80 | +8.72% |
+| TSM | 330.97 | +2.07% |
+| ^VIX | 23.25 | -11.36% |
 
-**Movers:** AVGO (+8.97%), SMH (+3.91%), AMD (+3.44%). Cause of the rebound is unverified; no trusted article could be opened.
+**Movers.** AVGO, SMH and AMD led; the VIX fell 11.36%. Reuters-attributed coverage ties the rebound to a pause in AI selling and lower oil prices.
 
-**News:** none verified this run.
+**News**
+- [Wall St bounces back as oil price slump powers AI recovery](https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726) (Reuters, syndicated by MarketScreener)
 
-**Desk call:** none.
+**Desk call.** None. Evidence from sources is mixed and the record is only one graded call.
 
-**Lessons:** none due.
+**Lessons.** None due.
 
-**Watch next:** SMH above 420, SPY toward 735, VIX below 25; confirm rebound cause and official Thursday closes.
+**Watch next.** Official closes for SPY and SMH; SMH above 420; VIX below 25; SPY toward 735. AI financing and Fed hike concerns persist. Next run: Monday's open.
