@@ -1,24 +1,24 @@
-# Cloud Desk Journal: 2026-12-14, midday
+# Cloud desk journal: close, 2026-12-14
 
-**Summary:** Stocks gave back Monday's early gains at midday. SPY 702.83 (-0.35%), QQQ 638.44 (-0.33%), still below the 735 level the desk watches. SMH 423.22 (-0.89%) is just above 420. The VIX rose to 24.14 (+3.83%), near 25. Secondary outlets cite AI infrastructure financing worries ahead of Oracle's results after the close. Yahoo Finance data, may be delayed up to 15 minutes.
+**Summary:** Stocks reversed lower into the close after the midday dip. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago), SPY was 697.43 (-1.11%) and QQQ 631.80 (-1.37%), further below the 735 level the desk has been watching. SMH fell to 414.88 (-2.85%), now below 420. The VIX rose to 24.61 (+5.85%), just under 25. Yahoo Finance data, may be delayed up to 15 minutes; not official closes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 125.50 | -1.59% |
-| SPY | 702.83 | -0.35% |
-| QQQ | 638.44 | -0.33% |
-| SMH | 423.22 | -0.89% |
-| AMD | 417.30 | -0.71% |
-| AVGO | 353.99 | +0.91% |
-| TSM | 326.80 | -1.26% |
-| ^VIX | 24.14 | +3.83% |
+| NVDA | 123.62 | -3.07% |
+| SPY | 697.43 | -1.11% |
+| QQQ | 631.80 | -1.37% |
+| SMH | 414.88 | -2.85% |
+| AMD | 408.50 | -2.80% |
+| AVGO | 348.12 | -0.76% |
+| TSM | 323.20 | -2.35% |
+| ^VIX | 24.61 | +5.85% |
 
-**Movers:** NVDA and TSM were weakest among chips; AVGO was the only gainer apart from the VIX. Cause unverified (no trusted-list article found).
+**Movers:** NVDA, SMH and AMD fell most; cause unverified (no trusted-source report found).
 
 **News:** none from trusted sources this run.
 
-**Watch next:** Oracle fiscal Q2 results after the close; SMH above 420; VIX below 25; SPY toward 735; Micron Thursday.
+**Watch next:** Oracle fiscal Q2 results after the close; SMH vs 420; VIX vs 25; SPY vs 735; Micron Thursday.
 
 **Desk call:** none.
 
-**Lessons:** none due (record: 1 graded, 1 right).
+**Lessons:** none needed (no ungraded calls).
