@@ -1,25 +1,24 @@
-# Cloud desk journal: 2026-12-11, close
+# Cloud Desk Journal: 2026-12-14 (open)
 
-**Summary.** Stocks held a chip-led rebound into the close after Thursday's steep selloff. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago), SPY was 705.29 (+0.25%) and QQQ 640.57 (+1.26%), still below the 735 level the desk has been watching. SMH was 427.03 (+3.27%), above 420. AVGO rose 8.72% after strong fiscal fourth-quarter results, and the VIX fell to 23.25 (-11.36%). Prices are Yahoo Finance data, possibly delayed up to 15 minutes; not official closes.
+**Summary:** Stocks opened higher Monday after last week's slide. SPY 709.63 (+0.62%) and QQQ 647.18 (+1.03%) remain below the 735 level the desk is watching. The VIX eased to 22.51 (-3.18%), below 25. Search results say Oracle reports after today's close. Prices are Yahoo Finance data, possibly delayed up to 15 minutes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 127.53 | +1.56% |
-| SPY | 705.29 | +0.25% |
-| QQQ | 640.57 | +1.26% |
-| SMH | 427.03 | +3.27% |
-| AMD | 420.28 | +3.15% |
-| AVGO | 350.80 | +8.72% |
-| TSM | 330.97 | +2.07% |
-| ^VIX | 23.25 | -11.36% |
+| NVDA | 128.08 | +0.43% |
+| SPY | 709.63 | +0.62% |
+| QQQ | 647.18 | +1.03% |
+| SMH | 431.59 | +1.07% |
+| AMD | 435.85 | +3.70% |
+| AVGO | 361.57 | +3.07% |
+| TSM | 333.11 | +0.65% |
+| ^VIX | 22.51 | -3.18% |
 
-**Movers.** AVGO, SMH and AMD led; the VIX fell 11.36%. Reuters-attributed coverage ties the rebound to a pause in AI selling and lower oil prices.
+**Movers:** AMD and AVGO led. The cause is unverified: only secondary outlets turned up.
 
-**News**
-- [Wall St bounces back as oil price slump powers AI recovery](https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726) (Reuters, syndicated by MarketScreener)
+**News:** No trusted-source article was opened this run, so none is cited.
 
-**Desk call.** None. Evidence from sources is mixed and the record is only one graded call.
+**Watch next:** Oracle fiscal Q2 results after the close; SMH above 420; SPY toward 735; VIX below 25; Fed rate-path commentary.
 
-**Lessons.** None due.
+**Desk call:** None this run.
 
-**Watch next.** Official closes for SPY and SMH; SMH above 420; VIX below 25; SPY toward 735. AI financing and Fed hike concerns persist. Next run: Monday's open.
+**Lessons:** None needed (no ungraded calls).
