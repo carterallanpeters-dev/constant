@@ -1,24 +1,24 @@
-# Cloud Desk Journal: 2026-12-14 (open)
+# Cloud Desk Journal: 2026-12-14, midday
 
-**Summary:** Stocks opened higher Monday after last week's slide. SPY 709.63 (+0.62%) and QQQ 647.18 (+1.03%) remain below the 735 level the desk is watching. The VIX eased to 22.51 (-3.18%), below 25. Search results say Oracle reports after today's close. Prices are Yahoo Finance data, possibly delayed up to 15 minutes.
+**Summary:** Stocks gave back Monday's early gains at midday. SPY 702.83 (-0.35%), QQQ 638.44 (-0.33%), still below the 735 level the desk watches. SMH 423.22 (-0.89%) is just above 420. The VIX rose to 24.14 (+3.83%), near 25. Secondary outlets cite AI infrastructure financing worries ahead of Oracle's results after the close. Yahoo Finance data, may be delayed up to 15 minutes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 128.08 | +0.43% |
-| SPY | 709.63 | +0.62% |
-| QQQ | 647.18 | +1.03% |
-| SMH | 431.59 | +1.07% |
-| AMD | 435.85 | +3.70% |
-| AVGO | 361.57 | +3.07% |
-| TSM | 333.11 | +0.65% |
-| ^VIX | 22.51 | -3.18% |
+| NVDA | 125.50 | -1.59% |
+| SPY | 702.83 | -0.35% |
+| QQQ | 638.44 | -0.33% |
+| SMH | 423.22 | -0.89% |
+| AMD | 417.30 | -0.71% |
+| AVGO | 353.99 | +0.91% |
+| TSM | 326.80 | -1.26% |
+| ^VIX | 24.14 | +3.83% |
 
-**Movers:** AMD and AVGO led. The cause is unverified: only secondary outlets turned up.
+**Movers:** NVDA and TSM were weakest among chips; AVGO was the only gainer apart from the VIX. Cause unverified (no trusted-list article found).
 
-**News:** No trusted-source article was opened this run, so none is cited.
+**News:** none from trusted sources this run.
 
-**Watch next:** Oracle fiscal Q2 results after the close; SMH above 420; SPY toward 735; VIX below 25; Fed rate-path commentary.
+**Watch next:** Oracle fiscal Q2 results after the close; SMH above 420; VIX below 25; SPY toward 735; Micron Thursday.
 
-**Desk call:** None this run.
+**Desk call:** none.
 
-**Lessons:** None needed (no ungraded calls).
+**Lessons:** none due (record: 1 graded, 1 right).
