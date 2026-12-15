@@ -1,24 +1,25 @@
-# Cloud desk journal: 2026-12-15, midday
+# Cloud Desk Journal: 2026-12-15, close
 
-**Summary:** Stocks were mixed at midday Tuesday after Monday's slide. Per the 18:34 UTC snapshot, SPY was 692.56 (-0.70%), well below the 735 level the desk watches; QQQ was flat at 631.80. SMH was 415.87 (+0.24%), still below 420. AMD led chips at 420.87 (+3.03%) and AVGO rose 1.38%, while NVDA fell to 121.10 (-2.04%) and TSM to 318.38 (-1.49%). The VIX was 24.90 (+1.18%). Prices are Yahoo Finance data, possibly delayed up to 15 minutes. Secondary outlets point to hot producer prices and higher yields, offset by Oracle's gain, but this is unverified by a trusted source.
+**Summary:** Stocks closed lower again on Tuesday as chips and the broad market weakened. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago), SPY was 688.57 (-1.27%) and QQQ 626.53 (-0.83%), further below the 735 level the desk has been watching. SMH fell to 409.58 (-1.28%), under the 420 line, and NVDA slid to 119.22 (-3.56%), its lowest level in the desk's record. AMD bucked the trend at 415.79 (+1.78%) and AVGO edged up to 349.95 (+0.53%), while TSM fell to 317.41 (-1.79%). The VIX rose to 25.40 (+3.21%). Prices are Yahoo Finance data, possibly delayed up to 15 minutes; not official closes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 121.10 | -2.04% |
-| SPY | 692.56 | -0.70% |
-| QQQ | 631.80 | 0.00% |
-| SMH | 415.87 | +0.24% |
-| AMD | 420.87 | +3.03% |
-| AVGO | 352.94 | +1.38% |
-| TSM | 318.38 | -1.49% |
-| ^VIX | 24.90 | +1.18% |
+| NVDA | 119.22 | -3.56% |
+| SPY | 688.57 | -1.27% |
+| QQQ | 626.53 | -0.83% |
+| SMH | 409.58 | -1.28% |
+| AMD | 415.79 | +1.78% |
+| AVGO | 349.95 | +0.53% |
+| TSM | 317.41 | -1.79% |
+| ^VIX | 25.40 | +3.21% |
 
-**Movers:** AMD (+3.03%) up; NVDA (-2.04%) and TSM (-1.49%) down. Cause unverified.
+**Movers:** NVDA (-3.56%) and TSM (-1.79%) fell most; AMD (+1.78%) led. The cause of NVDA's weakness is unverified.
 
-**News:** None from trusted sources this run.
+**News:**
+- [Stocks waver on Wall Street as Big Tech remains unsteady following Monday's slide](https://www.durangoherald.com/articles/associated-press/wall-street-looking-to-bounce-back-as-oracle-and-cloudflare-lead-the-way-in-premarket/) (AP via Durango Herald)
 
-**Desk call:** None.
+**Watch next:** NVDA near 119, SMH vs 420, VIX vs 25, SPY vs 735; trusted confirmation of Nvidia export/China issues; yields and Fed expectations; Micron reports Thursday.
 
-**Lessons:** None needed (no ungraded calls).
+**Desk call:** None this run.
 
-**Watch next:** SMH vs 420, VIX vs 25, SPY toward 735, inflation and yields, Micron on Thursday.
+**Lessons:** No calls needed lessons.
