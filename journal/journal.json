@@ -1,68 +1,6 @@
 {
-  "updated": "2026-12-15T15:35:04+00:00",
+  "updated": "2026-12-15T18:34:54+00:00",
   "entries": [
-    {
-      "session": "close",
-      "summary": "Chip stocks extended their losses into the close on Nov. 16. SMH fell 5.11% to 461.90, TSM dropped 6.34% to 373.45, AMD fell 5.58% to 504.28 and NVDA fell 4.12% to 156.14. Broader indexes were weaker too, with SPY down 1.91% to 739.95 and QQQ down 2.67% to 661.75. The VIX rose 18.70% to 22.91. CNBC ties the Nvidia weakness to the fallout from Jensen Huang's resignation as CEO and a wider chipmaker selloff. Prices are from Yahoo Finance and may be delayed up to 15 minutes.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 156.14,
-          "chg_pct": -4.12
-        },
-        {
-          "sym": "SPY",
-          "price": 739.95,
-          "chg_pct": -1.91
-        },
-        {
-          "sym": "QQQ",
-          "price": 661.75,
-          "chg_pct": -2.67
-        },
-        {
-          "sym": "SMH",
-          "price": 461.9,
-          "chg_pct": -5.11
-        },
-        {
-          "sym": "AMD",
-          "price": 504.28,
-          "chg_pct": -5.58
-        },
-        {
-          "sym": "AVGO",
-          "price": 333.4,
-          "chg_pct": -3.92
-        },
-        {
-          "sym": "TSM",
-          "price": 373.45,
-          "chg_pct": -6.34
-        },
-        {
-          "sym": "^VIX",
-          "price": 22.91,
-          "chg_pct": 18.7
-        }
-      ],
-      "movers": "The VIX (+18.70%) and TSM (-6.34%) moved most, followed by AMD (-5.58%) and SMH (-5.11%). NVDA ended the session lower than at the midday check (-4.12% vs -4.59% at midday), a slight recovery, while SPY (-1.91%) was little changed from midday (-1.98%).",
-      "news": [
-        {
-          "title": "Nvidia stock falls as investors price in fallout from Jensen Huang's resignation",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/16/nvidia-stock-price-jensen-huang.html"
-        },
-        {
-          "title": "Nvidia closes below $4T market cap for first time since July 2025 in Huang fallout",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/13/nvidia-nvda-stock-jensen-huang-transition.html"
-        }
-      ],
-      "watch_next": "Nvidia fiscal third-quarter earnings, reported as due after the close on Tuesday Nov. 17 and the first call without Huang (per search summaries of CNBC; not confirmed against company investor relations). Also watch whether the VIX holds above 22 and whether SMH stabilizes after a five-percent drop.",
-      "desk_call": null,
-      "at": "2026-11-16T21:40:15+00:00"
-    },
     {
       "session": "open",
       "summary": "Yahoo Finance data retrieved 2026-11-17 15:40 UTC (about 9:40am Chicago; may be delayed up to 15 minutes) shows chip weakness continuing into Tuesday's open, though less severe than Monday. SMH is 452.06 (-2.13%), still below the 500 level the desk was watching, QQQ is 653.57 (-1.24%) and SPY 733.00 (-0.94%). NVDA is 151.65 (-2.88%) ahead of its fiscal third-quarter report, which CNBC reported as due after the close today. TSM is 359.01 (-3.87%) and AMD 491.95 (-2.45%), while AVGO is 334.60 (+0.36%). The VIX is 22.98 (+0.31%). A search this run found no same-day trusted coverage, so the news below is carried from prior entries and may not explain today's moves.",
@@ -3502,6 +3440,57 @@
       "watch_next": "Whether NVDA stabilizes near 120 or breaks lower, whether SMH can reclaim 420, whether the VIX holds above 25, and whether SPY can recover toward 735 from about 695. Oracle's debt load (near $135 billion per search summaries) and any China chip export news. Micron reports Thursday. Next run is midday.",
       "desk_call": null,
       "at": "2026-12-15T15:35:04+00:00"
+    },
+    {
+      "session": "midday",
+      "summary": "Stocks were mixed at midday Tuesday after Monday's slide. Per the 18:34 UTC snapshot (about 12:34 p.m. Chicago), SPY was 692.56 (-0.70%), still well below the 735 level the desk has been watching, while QQQ was flat at 631.80 (0.00%). SMH was 415.87 (+0.24%), still below 420. AMD led the chips at 420.87 (+3.03%) and AVGO rose to 352.94 (+1.38%), while NVDA slipped to 121.10 (-2.04%) and TSM to 318.38 (-1.49%). The VIX was 24.90 (+1.18%), just under 25. Prices are Yahoo Finance data and may be delayed up to 15 minutes. Search snippets from secondary outlets point to hot producer prices and higher Treasury yields, partly offset by Oracle's post-earnings gain, but the desk did not open a trusted-list article, so the explanation is unverified.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 121.1,
+          "chg_pct": -2.04
+        },
+        {
+          "sym": "SPY",
+          "price": 692.56,
+          "chg_pct": -0.7
+        },
+        {
+          "sym": "QQQ",
+          "price": 631.8,
+          "chg_pct": 0.0
+        },
+        {
+          "sym": "SMH",
+          "price": 415.87,
+          "chg_pct": 0.24
+        },
+        {
+          "sym": "AMD",
+          "price": 420.87,
+          "chg_pct": 3.03
+        },
+        {
+          "sym": "AVGO",
+          "price": 352.94,
+          "chg_pct": 1.38
+        },
+        {
+          "sym": "TSM",
+          "price": 318.38,
+          "chg_pct": -1.49
+        },
+        {
+          "sym": "^VIX",
+          "price": 24.9,
+          "chg_pct": 1.18
+        }
+      ],
+      "movers": "AMD (+3.03%) was the biggest gainer and NVDA (-2.04%) and TSM (-1.49%) the biggest decliners, so chips were split. The cause is unverified: searches returned only secondary outlets, not Reuters, CNBC or another trusted-list report.",
+      "news": [],
+      "watch_next": "Whether SMH can reclaim 420, whether the VIX stays below 25, and whether SPY can recover toward 735 from about 693. Inflation and Treasury yield moves after the producer price data, and any confirmation from a trusted source of reported Nvidia China shipment interruptions. Micron reports Thursday. Next run is the close.",
+      "desk_call": null,
+      "at": "2026-12-15T18:34:54+00:00"
     }
   ],
   "calls": [

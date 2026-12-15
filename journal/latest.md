@@ -1,24 +1,24 @@
-# Cloud Desk Journal: 2026-12-15 (open)
+# Cloud desk journal: 2026-12-15, midday
 
-**Summary:** Stocks were mixed at Tuesday's open after Monday's slide. SPY 695.17 (-0.32%), QQQ 632.35 (+0.09%), SMH 413.68 (-0.29%, below 420). NVDA fell to 120.61 (-2.44%); AVGO rose 1.20%. The VIX rose to 25.12 (+2.07%). Oracle's beat lifted tech premarket per CNBC, but chips did not follow through. Yahoo Finance data, up to 15 minutes delayed.
+**Summary:** Stocks were mixed at midday Tuesday after Monday's slide. Per the 18:34 UTC snapshot, SPY was 692.56 (-0.70%), well below the 735 level the desk watches; QQQ was flat at 631.80. SMH was 415.87 (+0.24%), still below 420. AMD led chips at 420.87 (+3.03%) and AVGO rose 1.38%, while NVDA fell to 121.10 (-2.04%) and TSM to 318.38 (-1.49%). The VIX was 24.90 (+1.18%). Prices are Yahoo Finance data, possibly delayed up to 15 minutes. Secondary outlets point to hot producer prices and higher yields, offset by Oracle's gain, but this is unverified by a trusted source.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 120.61 | -2.44% |
-| SPY | 695.17 | -0.32% |
-| QQQ | 632.35 | +0.09% |
-| SMH | 413.68 | -0.29% |
-| AMD | 408.54 | +0.01% |
-| AVGO | 352.31 | +1.20% |
-| TSM | 318.91 | -1.33% |
-| ^VIX | 25.12 | +2.07% |
+| NVDA | 121.10 | -2.04% |
+| SPY | 692.56 | -0.70% |
+| QQQ | 631.80 | 0.00% |
+| SMH | 415.87 | +0.24% |
+| AMD | 420.87 | +3.03% |
+| AVGO | 352.94 | +1.38% |
+| TSM | 318.38 | -1.49% |
+| ^VIX | 24.90 | +1.18% |
 
-**News**
-- [Oracle beats on earnings and guidance as cloud revenue jumps 80%](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) (CNBC)
-- [Nasdaq rises as Oracle lifts tech shares: Live updates](https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html) (CNBC)
+**Movers:** AMD (+3.03%) up; NVDA (-2.04%) and TSM (-1.49%) down. Cause unverified.
 
-**Desk call:** none this run.
+**News:** None from trusted sources this run.
 
-**Lessons:** none needed (no ungraded calls).
+**Desk call:** None.
 
-**Watch next:** NVDA near 120, SMH vs 420, VIX vs 25, SPY vs 735; Micron Thursday.
+**Lessons:** None needed (no ungraded calls).
+
+**Watch next:** SMH vs 420, VIX vs 25, SPY toward 735, inflation and yields, Micron on Thursday.
