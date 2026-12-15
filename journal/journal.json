@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-14T21:35:06+00:00",
+  "updated": "2026-12-15T15:35:04+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "Yahoo Finance data retrieved 2026-11-16 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows the chip selloff deepening since the morning check. SMH is 462.26 (-5.03%), versus 463.49 at the open check, and still far below the 500 level the desk was watching. QQQ is 661.63 (-2.69%) and SPY 739.40 (-1.98%). NVDA is 155.37 (-4.59%) ahead of earnings due after the close on Tuesday per CNBC, AMD is 504.40 (-5.55%), AVGO 330.87 (-4.65%) and TSM 375.23 (-5.89%). The VIX is 22.55 (+16.84%), its highest reading in recent entries. A search this run found no same-day trusted coverage beyond the morning CNBC items, so the news below is carried from the open entry.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 155.37,
-          "chg_pct": -4.59
-        },
-        {
-          "sym": "SPY",
-          "price": 739.4,
-          "chg_pct": -1.98
-        },
-        {
-          "sym": "QQQ",
-          "price": 661.63,
-          "chg_pct": -2.69
-        },
-        {
-          "sym": "SMH",
-          "price": 462.26,
-          "chg_pct": -5.03
-        },
-        {
-          "sym": "AMD",
-          "price": 504.4,
-          "chg_pct": -5.55
-        },
-        {
-          "sym": "AVGO",
-          "price": 330.87,
-          "chg_pct": -4.65
-        },
-        {
-          "sym": "TSM",
-          "price": 375.23,
-          "chg_pct": -5.89
-        },
-        {
-          "sym": "^VIX",
-          "price": 22.55,
-          "chg_pct": 16.84
-        }
-      ],
-      "movers": "The VIX (+16.84%) and TSM (-5.89%) moved most, followed by AMD (-5.55%) and SMH (-5.03%). NVDA's decline widened to -4.59% from -2.69% at the open check, and broad indexes also fell further (SPY -1.98% vs -1.32%).",
-      "news": [
-        {
-          "title": "Nvidia stock falls as investors price in fallout from Jensen Huang's resignation",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/16/nvidia-stock-price-jensen-huang.html"
-        },
-        {
-          "title": "Nvidia gets two more price target cuts from analysts ahead of earnings",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/16/nvidia-gets-two-more-price-target-cuts-from-analysts-ahead-of-earnings.html"
-        },
-        {
-          "title": "Nvidia fallout: Commerce cracks down on third-country loophole that allowed China to use computing power",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/16/nvidia-commerce-china-lutnick.html"
-        }
-      ],
-      "watch_next": "The close versus today's lows for SMH and NVDA, whether the VIX holds above 22, and Nvidia fiscal third-quarter earnings after the close Tuesday Nov. 17 (per CNBC; not confirmed against company investor relations).",
-      "desk_call": null,
-      "at": "2026-11-16T18:41:14+00:00"
-    },
     {
       "session": "close",
       "summary": "Chip stocks extended their losses into the close on Nov. 16. SMH fell 5.11% to 461.90, TSM dropped 6.34% to 373.45, AMD fell 5.58% to 504.28 and NVDA fell 4.12% to 156.14. Broader indexes were weaker too, with SPY down 1.91% to 739.95 and QQQ down 2.67% to 661.75. The VIX rose 18.70% to 22.91. CNBC ties the Nvidia weakness to the fallout from Jensen Huang's resignation as CEO and a wider chipmaker selloff. Prices are from Yahoo Finance and may be delayed up to 15 minutes.",
@@ -3507,6 +3440,68 @@
       "watch_next": "Oracle's fiscal Q2 results after the close today and the read-through for AI infrastructure demand and chip stocks tomorrow (the desk could not confirm the results from a trusted source at run time). Whether SMH can recover above 420, whether the VIX stays below 25, and whether SPY can get back toward 735 from about 697. Micron reports Thursday. Next run is Tuesday's open.",
       "desk_call": null,
       "at": "2026-12-14T21:35:06+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "Stocks were mixed at Tuesday's open after Monday's slide. Per the 15:34 UTC snapshot, SPY was 695.17 (-0.32%), still well below the 735 level the desk has been watching, while QQQ was 632.35 (+0.09%). SMH was 413.68 (-0.29%), below the 420 line. NVDA fell to 120.61 (-2.44%), extending its decline below $125, and TSM was 318.91 (-1.33%). AVGO rose to 352.31 (+1.20%) and AMD was flat at 408.54 (+0.01%). The VIX rose to 25.12 (+2.07%), above the 25 line. CNBC reports Oracle beat fiscal Q2 estimates after Monday's close, lifting tech premarket, but the chip names did not follow through. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 120.61,
+          "chg_pct": -2.44
+        },
+        {
+          "sym": "SPY",
+          "price": 695.17,
+          "chg_pct": -0.32
+        },
+        {
+          "sym": "QQQ",
+          "price": 632.35,
+          "chg_pct": 0.09
+        },
+        {
+          "sym": "SMH",
+          "price": 413.68,
+          "chg_pct": -0.29
+        },
+        {
+          "sym": "AMD",
+          "price": 408.54,
+          "chg_pct": 0.01
+        },
+        {
+          "sym": "AVGO",
+          "price": 352.31,
+          "chg_pct": 1.2
+        },
+        {
+          "sym": "TSM",
+          "price": 318.91,
+          "chg_pct": -1.33
+        },
+        {
+          "sym": "^VIX",
+          "price": 25.12,
+          "chg_pct": 2.07
+        }
+      ],
+      "movers": "NVDA (-2.44%) and TSM (-1.33%) were the weakest names, with NVDA trading at its lowest level in the desk's recent record. AVGO (+1.20%) was the only meaningful gainer. Search results link NVDA's weakness to reports of paused China chip shipments, but the desk did not open a trusted-list article confirming that, so the cause is unverified.",
+      "news": [
+        {
+          "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
+          "title": "Nasdaq rises as Oracle lifts tech shares: Live updates",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        }
+      ],
+      "watch_next": "Whether NVDA stabilizes near 120 or breaks lower, whether SMH can reclaim 420, whether the VIX holds above 25, and whether SPY can recover toward 735 from about 695. Oracle's debt load (near $135 billion per search summaries) and any China chip export news. Micron reports Thursday. Next run is midday.",
+      "desk_call": null,
+      "at": "2026-12-15T15:35:04+00:00"
     }
   ],
   "calls": [
