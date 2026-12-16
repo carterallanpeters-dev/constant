@@ -1,68 +1,6 @@
 {
-  "updated": "2026-12-15T21:35:16+00:00",
+  "updated": "2026-12-16T15:35:00+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "Yahoo Finance data retrieved 2026-11-17 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows chip stocks recovering slightly from the open but still lower ahead of Nvidia's earnings after the close today. SMH is 455.45 (-1.40%), QQQ 654.89 (-1.04%) and SPY 731.84 (-1.10%). NVDA is 153.49 (-1.70%), better than -2.88% at the open check, while AMD is 490.23 (-2.79%), TSM 359.26 (-3.80%) and AVGO 338.20 (+1.44%). The VIX jumped to 25.73 (+12.31%), up from 22.98 at the open check, a sign of rising hedging demand. Reuters, as summarized in search results, said options imply roughly an 8.5% Nvidia move after the report.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 153.49,
-          "chg_pct": -1.7
-        },
-        {
-          "sym": "SPY",
-          "price": 731.84,
-          "chg_pct": -1.1
-        },
-        {
-          "sym": "QQQ",
-          "price": 654.89,
-          "chg_pct": -1.04
-        },
-        {
-          "sym": "SMH",
-          "price": 455.45,
-          "chg_pct": -1.4
-        },
-        {
-          "sym": "AMD",
-          "price": 490.23,
-          "chg_pct": -2.79
-        },
-        {
-          "sym": "AVGO",
-          "price": 338.2,
-          "chg_pct": 1.44
-        },
-        {
-          "sym": "TSM",
-          "price": 359.26,
-          "chg_pct": -3.8
-        },
-        {
-          "sym": "^VIX",
-          "price": 25.73,
-          "chg_pct": 12.31
-        }
-      ],
-      "movers": "The VIX (+12.31%) and TSM (-3.80%) moved most, followed by AMD (-2.79%). AVGO (+1.44%) was the only chip name higher, and NVDA's loss narrowed to -1.70% from -2.88% at the open check.",
-      "news": [
-        {
-          "title": "Stocks making the biggest moves Tuesday: Salesforce, Nvidia, SpaceX, Strategy & more",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html"
-        },
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq losses pick up in countdown to Nvidia earnings",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-17-dow-sp-500-nasdaq-nvidia-earnings-retail-sales-143848454.html"
-        }
-      ],
-      "watch_next": "Nvidia fiscal third-quarter results after the close today (consensus per search summaries about $109 billion revenue and $2.47 EPS; guidance was $108 billion plus or minus 2%; not confirmed against company investor relations), including commentary from interim CEO Colette Kress. Also whether the VIX holds above 25 and whether SMH holds above 452.",
-      "desk_call": null,
-      "at": "2026-11-17T18:40:24+00:00"
-    },
     {
       "session": "close",
       "summary": "Yahoo Finance data retrieved 2026-11-17 21:40 UTC (about 3:40pm Chicago; may be delayed up to 15 minutes) shows chip stocks recovering most of their morning losses ahead of Nvidia's fiscal third-quarter report due after the close. NVDA is 155.46 (-0.44%), improved from -2.88% at the open check, SMH is 460.10 (-0.39%) and AMD 503.41 (-0.17%). AVGO is 341.60 (+2.46%) while TSM remains weak at 359.69 (-3.68%). SPY is 732.44 (-1.01%) and QQQ 656.95 (-0.73%). The VIX is 25.46 (+11.13%), still elevated as hedging demand builds into the earnings release. A search this run found no post-close coverage, so the news below is carried from the midday entry.",
@@ -3481,6 +3419,68 @@
       "watch_next": "Whether NVDA stabilizes near 119 or breaks lower, whether SMH can reclaim 420, whether the VIX stays above 25, and whether SPY can recover toward 735 from about 689. Any trusted-source confirmation of Nvidia export-license or China shipment issues, and Treasury yield and Fed expectations after hotter core producer prices (per secondary reports). Micron reports Thursday. Next run is Wednesday's open.",
       "desk_call": null,
       "at": "2026-12-15T21:35:16+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "Chip stocks rebounded sharply at Wednesday's open after Tuesday's slide. Per the 15:34 UTC snapshot, SMH was 425.96 (+4.00%), back above the 420 line the desk has been watching, while SPY was 690.54 (+0.29%) and QQQ 632.66 (+0.98%), both still below SPY's 735 level. AMD jumped to 441.79 (+6.25%), TSM rose to 330.45 (+4.11%), AVGO to 359.40 (+2.70%) and NVDA to 120.18 (+0.81%), still near its recent lows. The VIX eased to 24.49 (-3.58%), just under 25. AP reports Nvidia rallied after a report that President Trump told Xi the U.S. is willing to export more computing chips to China, while Treasury yields rose. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 120.18,
+          "chg_pct": 0.81
+        },
+        {
+          "sym": "SPY",
+          "price": 690.54,
+          "chg_pct": 0.29
+        },
+        {
+          "sym": "QQQ",
+          "price": 632.66,
+          "chg_pct": 0.98
+        },
+        {
+          "sym": "SMH",
+          "price": 425.96,
+          "chg_pct": 4.0
+        },
+        {
+          "sym": "AMD",
+          "price": 441.79,
+          "chg_pct": 6.25
+        },
+        {
+          "sym": "AVGO",
+          "price": 359.4,
+          "chg_pct": 2.7
+        },
+        {
+          "sym": "TSM",
+          "price": 330.45,
+          "chg_pct": 4.11
+        },
+        {
+          "sym": "^VIX",
+          "price": 24.49,
+          "chg_pct": -3.58
+        }
+      ],
+      "movers": "AMD (+6.25%), TSM (+4.11%) and the SMH chip ETF (+4.00%) led, with chips broadly bouncing on the reported willingness to export more chips to China. NVDA's gain was smaller (+0.81% in the desk snapshot, versus the roughly 3% AP cited at the opening bell).",
+      "news": [
+        {
+          "title": "Nvidia leads Wall Street higher, even though most of the US stock market is falling",
+          "source": "AP (via Local10)",
+          "url": "https://www.local10.com/business/2026/12/16/nvidia-leads-wall-street-higher-a-day-after-the-dow-lost-all-of-its-gain-for-2026/"
+        },
+        {
+          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+          "source": "Motley Fool (not on the trusted list; used for context only)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"
+        }
+      ],
+      "watch_next": "Whether SMH holds above 420 after the bounce, whether the VIX stays under 25, whether NVDA holds above about 119, and whether SPY can recover toward 735 from about 690. Treasury yields and Fed expectations, and any official confirmation of looser chip export policy toward China. Micron reports Thursday. Next run is midday.",
+      "desk_call": null,
+      "at": "2026-12-16T15:35:00+00:00"
     }
   ],
   "calls": [
