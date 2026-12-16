@@ -1,23 +1,24 @@
-# Cloud desk journal: midday, Wed 2026-12-16 (18:34 UTC)
+# Cloud desk journal: close, 2026-12-16
 
-**Summary:** Chips extended the opening bounce at midday while the broad market was firmer. SMH 425.04 (+3.77%) is above the 420 line; SPY 692.95 (+0.64%) and QQQ 633.80 (+1.16%) remain below SPY's 735 level. AMD led (+6.59%). The VIX eased to 24.15 (-4.92%). AP attributes Nvidia's rally to China's leader saying Trump told him the U.S. is willing to export more computing chips to China. Prices are Yahoo Finance data, up to 15 minutes delayed.
+**Summary:** Stocks and chips rallied into the close on Wednesday. Per the 21:34 UTC snapshot, SPY 696.15 (+1.10%), QQQ 638.94 (+1.98%), SMH 432.29 (+5.54%, above the 420 line), NVDA 123.28 (+3.41%) after Tuesday's lowest close since May 2025, AMD 454.45 (+9.30%). VIX 23.77 (-6.42%). AP attributes the chip rally to a report that the U.S. is willing to export more chips to China. Yahoo Finance data, may be delayed up to 15 minutes; not official closes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 120.52 | +1.09% |
-| SPY | 692.95 | +0.64% |
-| QQQ | 633.80 | +1.16% |
-| SMH | 425.04 | +3.77% |
-| AMD | 443.20 | +6.59% |
-| AVGO | 357.16 | +2.06% |
-| TSM | 329.16 | +3.70% |
-| ^VIX | 24.15 | -4.92% |
+| NVDA | 123.28 | +3.41% |
+| SPY | 696.15 | +1.10% |
+| QQQ | 638.94 | +1.98% |
+| SMH | 432.29 | +5.54% |
+| AMD | 454.45 | +9.30% |
+| AVGO | 360.68 | +3.07% |
+| TSM | 333.40 | +5.04% |
+| ^VIX | 23.77 | -6.42% |
 
 **News**
 - [Nvidia leads Wall Street higher, even though most of the US stock market is falling](https://www.dailyherald.com/2026/12/16/technology-stocks-wall-street/) (AP)
-
-**Watch next:** SMH above 420, VIX under 25, NVDA near 119, SPY toward 735; retail sales and yields; Micron reports Thursday.
+- [Nvidia shares fall below $120 mark to lowest close since May 2025](https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html) (CNBC)
 
 **Desk call:** none this run.
 
-**Lessons:** none needed (no ungraded calls).
+**Lessons:** none needed.
+
+**Watch next:** SMH above 420, NVDA above about 120, VIX under 25, SPY toward 735; official word on chip exports to China; Treasury yields; Micron reports Thursday.

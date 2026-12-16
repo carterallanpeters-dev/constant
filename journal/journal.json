@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-16T18:34:56+00:00",
+  "updated": "2026-12-16T21:35:09+00:00",
   "entries": [
-    {
-      "session": "open",
-      "summary": "Yahoo Finance data retrieved 2026-11-18 15:40 UTC (about 9:40am Chicago; may be delayed up to 15 minutes) shows chip stocks mixed after Nvidia's fiscal third-quarter report. CNBC reported revenue of $115.8 billion against about $109 billion expected, EPS of $2.68, and a raised fiscal 2028 growth outlook of 75%, with shares up more than 3% after hours. At this check NVDA is 152.49 (-1.91%), so the after-hours gain has not held at the open. AVGO is 351.87 (+3.01%), AMD 506.84 (+0.68%) and TSM 361.27 (+0.44%), while SMH is 457.53 (-0.56%), SPY 729.62 (-0.39%) and QQQ 656.60 (-0.05%). The VIX eased to 24.50 (-3.77%).",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 152.49,
-          "chg_pct": -1.91
-        },
-        {
-          "sym": "SPY",
-          "price": 729.62,
-          "chg_pct": -0.39
-        },
-        {
-          "sym": "QQQ",
-          "price": 656.6,
-          "chg_pct": -0.05
-        },
-        {
-          "sym": "SMH",
-          "price": 457.53,
-          "chg_pct": -0.56
-        },
-        {
-          "sym": "AMD",
-          "price": 506.84,
-          "chg_pct": 0.68
-        },
-        {
-          "sym": "AVGO",
-          "price": 351.87,
-          "chg_pct": 3.01
-        },
-        {
-          "sym": "TSM",
-          "price": 361.27,
-          "chg_pct": 0.44
-        },
-        {
-          "sym": "^VIX",
-          "price": 24.5,
-          "chg_pct": -3.77
-        }
-      ],
-      "movers": "AVGO (+3.01%) led the chip group, while NVDA (-1.91%) lagged despite the earnings beat. The VIX fell 3.77% to 24.50 but remains above 22.",
-      "news": [
-        {
-          "title": "Nvidia (NVDA) Q3 2027 earnings report",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html"
-        },
-        {
-          "title": "'Who and what comes next': Analysts expect Nvidia investor uncertainty despite earnings beat",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/18/nvidia-earnings-market-analysis.html"
-        },
-        {
-          "title": "Nvidia's numbers and Anthropic anticipation drive Nasdaq futures up",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/18/nvidias-numbers-and-anthropic-anticipation-drive-nasdaq-futures-up.html"
-        }
-      ],
-      "watch_next": "Whether NVDA holds near 152 after fading its after-hours gain, analyst target changes, and news on the CEO search after Jensen Huang's resignation. Also whether the VIX falls back below 22 and SMH holds above 452. Figures from search summaries are not confirmed against Nvidia investor relations.",
-      "desk_call": null,
-      "at": "2026-11-18T15:41:12+00:00"
-    },
     {
       "session": "midday",
       "summary": "Yahoo Finance data retrieved 2026-11-18 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows the market stabilizing after Nvidia's report while NVDA itself lags. SPY is 733.04 (+0.08%) and QQQ 661.14 (+0.64%), while SMH is 459.23 (-0.19%). NVDA is 152.12 (-2.15%), so the post-earnings gain has fully faded despite revenue of $115.84 billion versus about $109.1 billion expected, per CNBC. AMD is 520.53 (+3.40%), AVGO 353.66 (+3.53%) and TSM 361.06 (+0.38%). The VIX fell to 24.07 (-5.46%).",
@@ -3476,6 +3409,68 @@
       "watch_next": "Whether SMH holds above 420 into the close, whether the VIX stays under 25, whether NVDA holds above about 119, and whether SPY can recover toward 735 from about 693. November retail sales data and Treasury yields (10-year near 4.87% per AP). Any official confirmation of looser chip export policy toward China. Micron reports Thursday. Next run is the close.",
       "desk_call": null,
       "at": "2026-12-16T18:34:56+00:00"
+    },
+    {
+      "session": "close",
+      "summary": "Stocks and chips rallied into the close on Wednesday. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago), SPY was 696.15 (+1.10%) and QQQ 638.94 (+1.98%), still below the 735 level the desk has been watching for SPY. SMH jumped to 432.29 (+5.54%), well above the 420 line. NVDA recovered to 123.28 (+3.41%) after Tuesday's lowest close since May 2025, AMD surged to 454.45 (+9.30%), TSM rose to 333.40 (+5.04%) and AVGO to 360.68 (+3.07%). The VIX fell to 23.77 (-6.42%), under 25. AP attributes the chip rally to China's leader saying President Trump told him the U.S. is willing to export more computing chips to China. Prices are Yahoo Finance data and may be delayed up to 15 minutes; these are not official closes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 123.28,
+          "chg_pct": 3.41
+        },
+        {
+          "sym": "SPY",
+          "price": 696.15,
+          "chg_pct": 1.1
+        },
+        {
+          "sym": "QQQ",
+          "price": 638.94,
+          "chg_pct": 1.98
+        },
+        {
+          "sym": "SMH",
+          "price": 432.29,
+          "chg_pct": 5.54
+        },
+        {
+          "sym": "AMD",
+          "price": 454.45,
+          "chg_pct": 9.3
+        },
+        {
+          "sym": "AVGO",
+          "price": 360.68,
+          "chg_pct": 3.07
+        },
+        {
+          "sym": "TSM",
+          "price": 333.4,
+          "chg_pct": 5.04
+        },
+        {
+          "sym": "^VIX",
+          "price": 23.77,
+          "chg_pct": -6.42
+        }
+      ],
+      "movers": "AMD (+9.30%) led, followed by SMH (+5.54%) and TSM (+5.04%), a broad chip bounce after Tuesday's slide. The reported willingness to export more chips to China is the cause cited by AP; it is a report of a statement, not a confirmed policy change.",
+      "news": [
+        {
+          "title": "Nvidia leads Wall Street higher, even though most of the US stock market is falling",
+          "source": "AP (via Daily Herald)",
+          "url": "https://www.dailyherald.com/2026/12/16/technology-stocks-wall-street/"
+        },
+        {
+          "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+          "source": "CNBC",
+          "url": "https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+        }
+      ],
+      "watch_next": "Whether SMH holds above 420 and NVDA holds above about 120 after the bounce, whether the VIX stays under 25, and whether SPY can move toward 735 from about 696. Any official confirmation of looser chip export policy toward China. Treasury yields and Fed expectations. Micron reports Thursday. Next run is Thursday's open.",
+      "desk_call": null,
+      "at": "2026-12-16T21:35:09+00:00"
     }
   ],
   "calls": [
