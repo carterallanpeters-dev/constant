@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-16T21:35:09+00:00",
+  "updated": "2026-12-17T15:34:56+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "Yahoo Finance data retrieved 2026-11-18 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows the market stabilizing after Nvidia's report while NVDA itself lags. SPY is 733.04 (+0.08%) and QQQ 661.14 (+0.64%), while SMH is 459.23 (-0.19%). NVDA is 152.12 (-2.15%), so the post-earnings gain has fully faded despite revenue of $115.84 billion versus about $109.1 billion expected, per CNBC. AMD is 520.53 (+3.40%), AVGO 353.66 (+3.53%) and TSM 361.06 (+0.38%). The VIX fell to 24.07 (-5.46%).",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 152.12,
-          "chg_pct": -2.15
-        },
-        {
-          "sym": "SPY",
-          "price": 733.04,
-          "chg_pct": 0.08
-        },
-        {
-          "sym": "QQQ",
-          "price": 661.14,
-          "chg_pct": 0.64
-        },
-        {
-          "sym": "SMH",
-          "price": 459.23,
-          "chg_pct": -0.19
-        },
-        {
-          "sym": "AMD",
-          "price": 520.53,
-          "chg_pct": 3.4
-        },
-        {
-          "sym": "AVGO",
-          "price": 353.66,
-          "chg_pct": 3.53
-        },
-        {
-          "sym": "TSM",
-          "price": 361.06,
-          "chg_pct": 0.38
-        },
-        {
-          "sym": "^VIX",
-          "price": 24.07,
-          "chg_pct": -5.46
-        }
-      ],
-      "movers": "AVGO (+3.53%) and AMD (+3.40%) led, while NVDA (-2.15%) lagged its own earnings beat. The VIX dropped 5.46% to 24.07.",
-      "news": [
-        {
-          "title": "Stocks making the biggest moves Wednesday: Nvidia, Take-Two Interactive, Lowe's & more",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/18/stocks-moving-the-most-today-live-updates.html"
-        },
-        {
-          "title": "Nvidia Results Boost Nasdaq 100 Futures, Soothe AI Market Concerns",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-18/us-stock-futures-rally-as-nvidia-results-ease-ai-trade-worries"
-        },
-        {
-          "title": "CoreWeave, Iren, Nebius shares sink following Nvidia earnings",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/18/nvidia-stock-earnings.html"
-        }
-      ],
-      "watch_next": "Whether NVDA holds near 152 or the gap to AMD and AVGO keeps widening, analyst target changes, and news on the Nvidia CEO question. Also whether the VIX falls below 22 and SMH holds above 452. Figures from search summaries are not confirmed against Nvidia investor relations.",
-      "desk_call": null,
-      "at": "2026-11-18T18:40:49+00:00"
-    },
     {
       "session": "open",
       "summary": "Early Thursday trading is mixed. SPY is at 726.80 (-0.47%) and QQQ at 657.50 (-0.30%), while SMH is nearly flat at 459.30 (-0.05%). NVDA is up 0.50% at 151.71 after lagging the group yesterday. AMD is the outlier at 488.64, down 7.83%. The VIX is 24.16 (-1.63%), still elevated. Data is from Yahoo Finance and may be delayed up to 15 minutes.",
@@ -3471,6 +3404,63 @@
       "watch_next": "Whether SMH holds above 420 and NVDA holds above about 120 after the bounce, whether the VIX stays under 25, and whether SPY can move toward 735 from about 696. Any official confirmation of looser chip export policy toward China. Treasury yields and Fed expectations. Micron reports Thursday. Next run is Thursday's open.",
       "desk_call": null,
       "at": "2026-12-16T21:35:09+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "Stocks and chips surged at Thursday's open, extending Wednesday's rally. Per the 15:34 UTC snapshot (about 9:34 a.m. Chicago), SPY was 711.45 (+2.20%) and QQQ 658.21 (+3.02%), now closer to the 735 level the desk has been watching for SPY. SMH rose to 456.80 (+5.67%), well above the 420 line. NVDA jumped to 132.83 (+7.75%), AMD to 485.01 (+6.72%), AVGO to 379.57 (+5.24%) and TSM to 350.48 (+5.12%). The VIX fell to 21.21 (-10.77%), its lowest in this journal's recent entries. The desk could not find a trusted news report explaining today's move, so the cause is unconfirmed. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 132.83,
+          "chg_pct": 7.75
+        },
+        {
+          "sym": "SPY",
+          "price": 711.45,
+          "chg_pct": 2.2
+        },
+        {
+          "sym": "QQQ",
+          "price": 658.21,
+          "chg_pct": 3.02
+        },
+        {
+          "sym": "SMH",
+          "price": 456.8,
+          "chg_pct": 5.67
+        },
+        {
+          "sym": "AMD",
+          "price": 485.01,
+          "chg_pct": 6.72
+        },
+        {
+          "sym": "AVGO",
+          "price": 379.57,
+          "chg_pct": 5.24
+        },
+        {
+          "sym": "TSM",
+          "price": 350.48,
+          "chg_pct": 5.12
+        },
+        {
+          "sym": "^VIX",
+          "price": 21.21,
+          "chg_pct": -10.77
+        }
+      ],
+      "movers": "NVDA (+7.75%) and AMD (+6.72%) led, with SMH (+5.67%) and the other chip names all up more than 5%. The VIX dropped 10.77%. The catalyst is not confirmed by a trusted source; Micron was expected to report earnings this week, which may be a factor.",
+      "news": [
+        {
+          "title": "Nvidia leads Wall Street higher, even though most of the US stock market is falling (Dec. 16 context for the prior day's chip rally; no trusted report for Dec. 17 found)",
+          "source": "AP (via Daily Herald)",
+          "url": "https://www.dailyherald.com/2026/12/16/technology-stocks-wall-street/"
+        }
+      ],
+      "watch_next": "Whether SMH holds above 420 and NVDA holds its gains after a two-day bounce, whether the VIX stays under 25, and whether SPY can approach 735 from about 711. Micron's earnings reaction and any confirmation of looser chip export policy toward China. Treasury yields. Next run is midday.",
+      "desk_call": null,
+      "at": "2026-12-17T15:34:56+00:00"
     }
   ],
   "calls": [
