@@ -1,20 +1,24 @@
-# Cloud desk journal: 2026-12-17 (open)
+# Cloud Desk Journal: 2026-12-17, midday
 
-**Summary:** Stocks and chips surged at Thursday's open, extending Wednesday's rally. SPY 711.45 (+2.20%), QQQ 658.21 (+3.02%), SMH 456.80 (+5.67%, above the 420 line). The VIX fell to 21.21 (-10.77%). No trusted news report explaining today's move was found, so the cause is unconfirmed. Yahoo Finance data, up to 15 minutes delayed.
+**Summary:** Chips and the broad market rallied sharply at midday Thursday. Per the 18:34 UTC snapshot (about 12:34 p.m. Chicago), SPY was 717.53 (+3.07%) and QQQ 665.35 (+4.13%), closing in on the 735 level the desk has been watching for SPY. SMH rose to 464.52 (+7.46%), well above the 420 line. NVDA, AMD, AVGO and TSM were up 6.6% to 11.8%. The VIX fell to 20.50 (-13.76%). Reports attribute the move to an AI and chip rebound on export optimism. Yahoo Finance data, may be delayed up to 15 minutes.
 
-| Symbol | Price | Change |
+| Symbol | Price | Change % |
 |---|---|---|
-| NVDA | 132.83 | +7.75% |
-| SPY | 711.45 | +2.20% |
-| QQQ | 658.21 | +3.02% |
-| SMH | 456.80 | +5.67% |
-| AMD | 485.01 | +6.72% |
-| AVGO | 379.57 | +5.24% |
-| TSM | 350.48 | +5.12% |
-| ^VIX | 21.21 | -10.77% |
+| NVDA | 137.79 | +11.77 |
+| SPY | 717.53 | +3.07 |
+| QQQ | 665.35 | +4.13 |
+| SMH | 464.52 | +7.46 |
+| AMD | 501.34 | +10.32 |
+| AVGO | 384.69 | +6.66 |
+| TSM | 355.40 | +6.60 |
+| ^VIX | 20.50 | -13.76 |
 
-**News (prior-day context only):** [Nvidia leads Wall Street higher...](https://www.dailyherald.com/2026/12/16/technology-stocks-wall-street/) (AP via Daily Herald)
+**News**
+- [S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again](https://www.adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again/) (AP via Anchorage Daily News)
+- [Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism](https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/) (Motley Fool)
 
-**Desk call:** none this run.
+**Desk call:** None this run.
 
-**Lessons:** no calls needed grading (record: 1 of 1 right).
+**Lessons:** No calls needed lessons.
+
+**Watch next:** SMH vs 420, VIX under 25, SPY toward 735, export policy confirmation, Micron earnings reaction, Treasury yields. Next run is the close.
