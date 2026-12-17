@@ -1,57 +1,6 @@
 {
-  "updated": "2026-12-17T18:35:03+00:00",
+  "updated": "2026-12-17T21:35:16+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "Yahoo Finance data retrieved 2026-11-19 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows a broad risk-off turn since the open. SPY is 722.06 (-1.11%), QQQ 651.80 (-1.17%) and SMH 454.61 (-1.07%). NVDA is 149.06 (-1.26%), AVGO 349.65 (-1.24%) and TSM 357.43 (-1.43%). AMD is the largest decliner at 483.34 (-8.83%). The VIX jumped to 27.37 (+11.44%), up from about 24.2 at the open. I could not find a trusted-source article explaining today's moves.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 149.06,
-          "chg_pct": -1.26
-        },
-        {
-          "sym": "SPY",
-          "price": 722.06,
-          "chg_pct": -1.11
-        },
-        {
-          "sym": "QQQ",
-          "price": 651.8,
-          "chg_pct": -1.17
-        },
-        {
-          "sym": "SMH",
-          "price": 454.61,
-          "chg_pct": -1.07
-        },
-        {
-          "sym": "AMD",
-          "price": 483.34,
-          "chg_pct": -8.83
-        },
-        {
-          "sym": "AVGO",
-          "price": 349.65,
-          "chg_pct": -1.24
-        },
-        {
-          "sym": "TSM",
-          "price": 357.43,
-          "chg_pct": -1.43
-        },
-        {
-          "sym": "^VIX",
-          "price": 27.37,
-          "chg_pct": 11.44
-        }
-      ],
-      "movers": "AMD (-8.83%) is the biggest move and the VIX (+11.44%) the biggest volatility signal. The cause of the AMD drop is still unconfirmed by any trusted source I could find.",
-      "news": [],
-      "watch_next": "Whether trusted coverage emerges explaining the AMD decline and the VIX jump; whether SMH holds above 452 and NVDA above 149; whether the VIX stays above 27. No trusted-source news items were verified in this run.",
-      "desk_call": null,
-      "at": "2026-11-19T18:41:08+00:00"
-    },
     {
       "session": "close",
       "summary": "Yahoo Finance data retrieved 2026-11-19 21:40 UTC (about 3:40pm Chicago; may be delayed up to 15 minutes) shows the risk-off move deepened into the close. SPY is 715.87 (-1.96%), QQQ 645.04 (-2.19%) and SMH 447.48 (-2.62%), below the 452 level the desk was watching. NVDA is 145.98 (-3.30%), AVGO 346.65 (-2.09%) and TSM 352.09 (-2.90%). AMD is 489.19 (-7.72%), recovering slightly from midday lows. The VIX is 28.44 (+15.80%), up from 27.37 at midday. CNBC reports the Nasdaq Composite fell 2.25% as the Anthropic IPO began trading and AMD was hit by a short-seller report.",
@@ -3472,6 +3421,68 @@
       "watch_next": "Whether SMH holds above 420 into the close after a roughly 7% gain, whether the VIX stays under 25, and whether SPY can approach 735 from about 718. Any official confirmation of looser chip export policy toward China. Micron's earnings reaction and Treasury yields. Next run is the close.",
       "desk_call": null,
       "at": "2026-12-17T18:35:03+00:00"
+    },
+    {
+      "session": "close",
+      "summary": "Stocks and chips rallied sharply into Thursday's close. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago), SPY was 719.14 (+3.30%) and QQQ 667.39 (+4.45%), closing in on the 735 level the desk has been watching for SPY. SMH rose to 468.28 (+8.33%), well above the 420 line. NVDA was 137.77 (+11.75%), AMD 507.18 (+11.60%), AVGO 389.05 (+7.87%) and TSM 357.07 (+7.10%). The VIX fell to 20.38 (-14.26%), well under 25. Reports attribute the move to President Trump's comments on possible AI chip sales to China and a broad AI rebound, with Micron reporting after the close. Prices are Yahoo Finance data and may be delayed up to 15 minutes; these are not official closes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 137.77,
+          "chg_pct": 11.75
+        },
+        {
+          "sym": "SPY",
+          "price": 719.14,
+          "chg_pct": 3.3
+        },
+        {
+          "sym": "QQQ",
+          "price": 667.39,
+          "chg_pct": 4.45
+        },
+        {
+          "sym": "SMH",
+          "price": 468.28,
+          "chg_pct": 8.33
+        },
+        {
+          "sym": "AMD",
+          "price": 507.18,
+          "chg_pct": 11.6
+        },
+        {
+          "sym": "AVGO",
+          "price": 389.05,
+          "chg_pct": 7.87
+        },
+        {
+          "sym": "TSM",
+          "price": 357.07,
+          "chg_pct": 7.1
+        },
+        {
+          "sym": "^VIX",
+          "price": 20.38,
+          "chg_pct": -14.26
+        }
+      ],
+      "movers": "NVDA (+11.75%) and AMD (+11.60%) led, with SMH (+8.33%), AVGO (+7.87%) and TSM (+7.10%) all up sharply. The VIX dropped 14.26%. No watchlist name declined. The cited cause, possible U.S. AI chip sales to China, is a reported statement rather than a confirmed policy change.",
+      "news": [
+        {
+          "title": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again",
+          "source": "AP (via Anchorage Daily News)",
+          "url": "https://www.adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again/"
+        },
+        {
+          "title": "Nvidia Jumps 10%, Chip Stocks Lift S&P 500: Stock Market Today",
+          "source": "Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"
+        }
+      ],
+      "watch_next": "Micron's fiscal first-quarter results after the close (analysts expected about $38.30 EPS on about $62.07 billion revenue, per search reports) and the reaction in chips on Friday. Whether SMH holds above 420, whether the VIX stays under 25, and whether SPY can reach 735 from about 719. Any official confirmation of looser chip export policy toward China. Next run is Friday's open.",
+      "desk_call": null,
+      "at": "2026-12-17T21:35:16+00:00"
     }
   ],
   "calls": [
