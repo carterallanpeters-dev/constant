@@ -1,24 +1,24 @@
-# Cloud Desk Journal: Fri 2026-12-18, open session
+# Cloud desk journal: midday, Fri 2026-12-18 (18:34 UTC)
 
-**Summary:** Chips gave back part of Thursday's surge at Friday's open while the broad market held flat. SPY 720.65 (+0.21%), QQQ 667.77 (+0.06%), still short of the 735 SPY level the desk watches. SMH 456.32 (-2.55%). The VIX fell to 19.13 (-6.13%). No trusted report dated today explained the chip pullback, so the cause is unconfirmed. Prices are Yahoo Finance data, possibly delayed up to 15 minutes.
+The broad market firmed into midday Friday while chips stayed roughly flat after Micron's results. SPY 726.41 (+1.01%) and QQQ 676.07 (+1.30%) moved closer to the 735 level the desk is watching for SPY. SMH 468.87 (+0.13%) stayed above 420. The VIX fell to 18.12 (-11.09%). Reports say Micron's record results came with a disappointing outlook and the stock fell sharply, while indexes still gained; one report also cites triple-witching expiration. Prices are Yahoo Finance data and may be delayed up to 15 minutes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 135.67 | -1.52% |
-| SPY | 720.65 | +0.21% |
-| QQQ | 667.77 | +0.06% |
-| SMH | 456.32 | -2.55% |
-| AMD | 495.05 | -2.39% |
-| AVGO | 384.59 | -1.15% |
-| TSM | 350.38 | -1.87% |
-| ^VIX | 19.13 | -6.13% |
+| NVDA | 139.18 | +1.03% |
+| SPY | 726.41 | +1.01% |
+| QQQ | 676.07 | +1.30% |
+| SMH | 468.87 | +0.13% |
+| AMD | 513.40 | +1.23% |
+| AVGO | 390.01 | +0.25% |
+| TSM | 357.10 | +0.01% |
+| ^VIX | 18.12 | -11.09% |
 
-**Movers:** SMH and AMD weakest; no watchlist equity rose. Micron reported after Thursday's close; no confirmed link to today's move.
+## News
+- [Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html) (Yahoo Finance)
+- [S&P 500, Nasdaq open subdued as Micron results halt AI rally](https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213) (Reuters via Investing.com)
 
-**News:** [Nvidia Jumps 10%, Chip Stocks Lift S&P 500](https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day) (Benzinga, Dec. 17 context; nothing trusted found for Dec. 18)
+## Desk call
+None this run; the evidence does not support one.
 
-**Watch next:** SMH above 420, VIX under 25, SPY toward 735, Micron reaction, chip export policy confirmation.
-
-**Desk call:** None this run.
-
-**Lessons:** None needed (no ungraded calls).
+## Lessons
+No calls needed lessons this run.
