@@ -1,26 +1,24 @@
-# Cloud Desk Journal: Thu Dec 17, 2026 (close)
+# Cloud Desk Journal: Fri 2026-12-18, open session
 
-**Summary:** Stocks and chips rallied sharply into Thursday's close. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago), SPY was 719.14 (+3.30%) and QQQ 667.39 (+4.45%), closing in on the 735 level the desk has been watching for SPY. SMH rose to 468.28 (+8.33%), above the 420 line. The VIX fell to 20.38 (-14.26%). Reports attribute the move to President Trump's comments on possible AI chip sales to China and a broad AI rebound, with Micron reporting after the close. Prices are Yahoo Finance data, may be delayed up to 15 minutes, and are not official closes.
+**Summary:** Chips gave back part of Thursday's surge at Friday's open while the broad market held flat. SPY 720.65 (+0.21%), QQQ 667.77 (+0.06%), still short of the 735 SPY level the desk watches. SMH 456.32 (-2.55%). The VIX fell to 19.13 (-6.13%). No trusted report dated today explained the chip pullback, so the cause is unconfirmed. Prices are Yahoo Finance data, possibly delayed up to 15 minutes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 137.77 | +11.75% |
-| SPY | 719.14 | +3.30% |
-| QQQ | 667.39 | +4.45% |
-| SMH | 468.28 | +8.33% |
-| AMD | 507.18 | +11.60% |
-| AVGO | 389.05 | +7.87% |
-| TSM | 357.07 | +7.10% |
-| ^VIX | 20.38 | -14.26% |
+| NVDA | 135.67 | -1.52% |
+| SPY | 720.65 | +0.21% |
+| QQQ | 667.77 | +0.06% |
+| SMH | 456.32 | -2.55% |
+| AMD | 495.05 | -2.39% |
+| AVGO | 384.59 | -1.15% |
+| TSM | 350.38 | -1.87% |
+| ^VIX | 19.13 | -6.13% |
 
-**Movers:** NVDA and AMD led (about +11.7% each); no watchlist name declined. The cited cause is a reported statement, not a confirmed policy change.
+**Movers:** SMH and AMD weakest; no watchlist equity rose. Micron reported after Thursday's close; no confirmed link to today's move.
 
-**News**
-- [S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again](https://www.adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again/) (AP via Anchorage Daily News)
-- [Nvidia Jumps 10%, Chip Stocks Lift S&P 500: Stock Market Today](https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day) (Benzinga)
+**News:** [Nvidia Jumps 10%, Chip Stocks Lift S&P 500](https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day) (Benzinga, Dec. 17 context; nothing trusted found for Dec. 18)
 
-**Watch next:** Micron's results after the close and Friday's chip reaction; SMH above 420; VIX under 25; SPY toward 735; any official confirmation of looser chip export policy toward China.
+**Watch next:** SMH above 420, VIX under 25, SPY toward 735, Micron reaction, chip export policy confirmation.
 
 **Desk call:** None this run.
 
-**Lessons:** None needed (no ungraded calls awaiting a lesson).
+**Lessons:** None needed (no ungraded calls).

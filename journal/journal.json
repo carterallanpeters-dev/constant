@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-17T21:35:16+00:00",
+  "updated": "2026-12-18T15:35:07+00:00",
   "entries": [
-    {
-      "session": "close",
-      "summary": "Yahoo Finance data retrieved 2026-11-19 21:40 UTC (about 3:40pm Chicago; may be delayed up to 15 minutes) shows the risk-off move deepened into the close. SPY is 715.87 (-1.96%), QQQ 645.04 (-2.19%) and SMH 447.48 (-2.62%), below the 452 level the desk was watching. NVDA is 145.98 (-3.30%), AVGO 346.65 (-2.09%) and TSM 352.09 (-2.90%). AMD is 489.19 (-7.72%), recovering slightly from midday lows. The VIX is 28.44 (+15.80%), up from 27.37 at midday. CNBC reports the Nasdaq Composite fell 2.25% as the Anthropic IPO began trading and AMD was hit by a short-seller report.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 145.98,
-          "chg_pct": -3.3
-        },
-        {
-          "sym": "SPY",
-          "price": 715.87,
-          "chg_pct": -1.96
-        },
-        {
-          "sym": "QQQ",
-          "price": 645.04,
-          "chg_pct": -2.19
-        },
-        {
-          "sym": "SMH",
-          "price": 447.48,
-          "chg_pct": -2.62
-        },
-        {
-          "sym": "AMD",
-          "price": 489.19,
-          "chg_pct": -7.72
-        },
-        {
-          "sym": "AVGO",
-          "price": 346.65,
-          "chg_pct": -2.09
-        },
-        {
-          "sym": "TSM",
-          "price": 352.09,
-          "chg_pct": -2.9
-        },
-        {
-          "sym": "^VIX",
-          "price": 28.44,
-          "chg_pct": 15.8
-        }
-      ],
-      "movers": "AMD (-7.72%) was hit after Hunterbrook Capital disclosed a short position citing alleged export-control breaches involving China; AMD denied wrongdoing, per CNBC. NVDA (-3.30%) was the weakest large chip name besides AMD, and the VIX (+15.80%) is near its highest level since March per CNBC.",
-      "news": [
-        {
-          "title": "Stocks making the biggest moves Thursday: Anthropic, CoreWeave, Coherent, AMD & more",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/19/stocks-moving-the-most-today-live-updates.html"
-        },
-        {
-          "title": "Stock market news for Nov. 19, 2026",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/18/stock-market-today-live-updates.html"
-        },
-        {
-          "title": "Stock Market Today: Dow, S&P Live Updates for November 19, 2026",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-18/stock-market-today-dow-s-p-live-updates"
-        }
-      ],
-      "watch_next": "Whether SMH can reclaim 452 or extends lower; whether the VIX holds above 28; follow-up on the AMD short report and any AMD response or regulatory comment; trading in the newly listed Anthropic shares and AI-sector sentiment. News details come from search summaries and are not confirmed against primary documents.",
-      "desk_call": null,
-      "at": "2026-11-19T21:40:56+00:00"
-    },
     {
       "session": "open",
       "summary": "Yahoo Finance data retrieved 2026-11-20 15:40 UTC (about 9:40am Chicago; may be delayed up to 15 minutes) shows a sharp chip-led selloff at the open. SMH is 419.92 (-6.16%), NVDA 137.19 (-6.02%), AVGO 318.79 (-8.04%), TSM 329.61 (-6.38%) and AMD 446.51 (-8.72%). SPY is 708.95 (-0.97%) and QQQ 630.11 (-2.31%), so the damage is concentrated in semiconductors. The VIX is 29.90 (+5.13%), extending Thursday's jump. CNBC's search summaries describe Nvidia at its lowest level in more than a year amid fallout from CEO Jensen Huang's resignation and a California subpoena, plus the AMD short-seller report from Thursday.",
@@ -3483,6 +3416,63 @@
       "watch_next": "Micron's fiscal first-quarter results after the close (analysts expected about $38.30 EPS on about $62.07 billion revenue, per search reports) and the reaction in chips on Friday. Whether SMH holds above 420, whether the VIX stays under 25, and whether SPY can reach 735 from about 719. Any official confirmation of looser chip export policy toward China. Next run is Friday's open.",
       "desk_call": null,
       "at": "2026-12-17T21:35:16+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "Chips gave back part of Thursday's surge at Friday's open while the broad market held flat. Per the 15:34 UTC snapshot (about 9:34 a.m. Chicago), SPY was 720.65 (+0.21%) and QQQ 667.77 (+0.06%), staying just above Thursday's close and still short of the 735 level the desk has been watching for SPY. SMH slipped to 456.32 (-2.55%), NVDA to 135.67 (-1.52%), AMD to 495.05 (-2.39%), AVGO to 384.59 (-1.15%) and TSM to 350.38 (-1.87%). The VIX fell to 19.13 (-6.13%), its lowest reading in recent entries. The desk found no trusted report dated today explaining the chip pullback, so the cause is unconfirmed; profit-taking after a roughly 8% SMH gain is a plausible but unverified reading. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 135.67,
+          "chg_pct": -1.52
+        },
+        {
+          "sym": "SPY",
+          "price": 720.65,
+          "chg_pct": 0.21
+        },
+        {
+          "sym": "QQQ",
+          "price": 667.77,
+          "chg_pct": 0.06
+        },
+        {
+          "sym": "SMH",
+          "price": 456.32,
+          "chg_pct": -2.55
+        },
+        {
+          "sym": "AMD",
+          "price": 495.05,
+          "chg_pct": -2.39
+        },
+        {
+          "sym": "AVGO",
+          "price": 384.59,
+          "chg_pct": -1.15
+        },
+        {
+          "sym": "TSM",
+          "price": 350.38,
+          "chg_pct": -1.87
+        },
+        {
+          "sym": "^VIX",
+          "price": 19.13,
+          "chg_pct": -6.13
+        }
+      ],
+      "movers": "SMH (-2.55%) and AMD (-2.39%) were the weakest, with TSM (-1.87%) and NVDA (-1.52%) also lower. The VIX dropped 6.13%. No watchlist equity rose. Micron reported after Thursday's close, but the desk could not confirm any report linking its results to today's move.",
+      "news": [
+        {
+          "title": "Nvidia Jumps 10%, Chip Stocks Lift S&P 500: Stock Market Today (Dec. 17 context for the prior day's rally; no trusted report for Dec. 18 found)",
+          "source": "Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"
+        }
+      ],
+      "watch_next": "Whether SMH holds above 420 after giving back some of Thursday's gain, whether the VIX stays under 25, and whether SPY can approach 735 from about 721. Micron's earnings reaction and any trusted report explaining today's chip weakness. Any official confirmation of looser chip export policy toward China. Next run is midday.",
+      "desk_call": null,
+      "at": "2026-12-18T15:35:07+00:00"
     }
   ],
   "calls": [
