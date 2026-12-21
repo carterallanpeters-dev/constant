@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-18T21:35:04+00:00",
+  "updated": "2026-12-21T15:34:59+00:00",
   "entries": [
-    {
-      "session": "close",
-      "summary": "Yahoo Finance data retrieved 2026-11-20 21:40 UTC (about 3:40pm Chicago; may be delayed up to 15 minutes) shows the selloff accelerating into the close. SPY is 689.81 (-3.64%), QQQ 608.45 (-5.67%) and SMH 400.06 (-10.60%), below the 410 level the desk was watching. NVDA is 125.53 (-14.01%), AMD 424.39 (-13.25%), AVGO 304.41 (-12.19%) and TSM 318.71 (-9.48%). The VIX is 35.89 (+26.20%), up from 31.68 at midday. CNBC describes an intensifying AI rout that has erased the Nasdaq's 2026 gains; CNBC's live blog cited a Reuters report that the SEC is exploring possible accounting issues at Nvidia, which I could not confirm against Reuters directly.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 125.53,
-          "chg_pct": -14.01
-        },
-        {
-          "sym": "SPY",
-          "price": 689.81,
-          "chg_pct": -3.64
-        },
-        {
-          "sym": "QQQ",
-          "price": 608.45,
-          "chg_pct": -5.67
-        },
-        {
-          "sym": "SMH",
-          "price": 400.06,
-          "chg_pct": -10.6
-        },
-        {
-          "sym": "AMD",
-          "price": 424.39,
-          "chg_pct": -13.25
-        },
-        {
-          "sym": "AVGO",
-          "price": 304.41,
-          "chg_pct": -12.19
-        },
-        {
-          "sym": "TSM",
-          "price": 318.71,
-          "chg_pct": -9.48
-        },
-        {
-          "sym": "^VIX",
-          "price": 35.89,
-          "chg_pct": 26.2
-        }
-      ],
-      "movers": "NVDA (-14.01%) and AMD (-13.25%) lead the decline, with AVGO (-12.19%) and SMH (-10.60%) close behind. The VIX (+26.20%) is the largest percentage mover. CNBC cites continued pressure on Nvidia from leadership turmoil and a reported SEC accounting inquiry, and on AMD from the Hunterbrook short report, which AMD disputes.",
-      "news": [
-        {
-          "title": "Intensifying AI rout wipes out Nasdaq's 2026 gains. Alphabet is a tech bright spot",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/11/20/ai-rout-wipes-out-nasdaqs-2026-gains-alphabet-is-a-tech-bright-spot.html"
-        },
-        {
-          "title": "Stock market news for Nov. 20, 2026",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html"
-        },
-        {
-          "title": "AMD stock dives on short-seller report of alleged China exposure",
-          "source": "CNBC",
-          "url": "https://cnbc.com/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html"
-        }
-      ],
-      "watch_next": "Monday's open: whether SMH holds 400 and the VIX stays above 35; any Nvidia statement on the reported SEC inquiry or leadership changes; AMD's response to the short report; whether selling spreads beyond tech. News details come from search summaries, not primary documents, and closing figures may differ from this late-afternoon snapshot.",
-      "desk_call": null,
-      "at": "2026-11-20T21:40:39+00:00"
-    },
     {
       "session": "open",
       "summary": "Yahoo Finance data retrieved 2026-11-23 15:40 UTC (about 9:40am Chicago; may be delayed up to 15 minutes) shows a violent rebound from Friday's close. NVDA is 168.76 (+34.44%), SMH 465.83 (+16.44%), TSM 371.00 (+16.41%) and AMD 462.47 (+8.97%), while AVGO is 312.68 (+2.72%). SPY is 727.22 (+5.42%) and QQQ 656.67 (+7.93%), recovering more than all of Friday's losses. The VIX is 26.26 (-26.83%), down from 35.89. A move of this size in NVDA is unusual and I could not find a trusted same-day article explaining it, so the cause is unconfirmed.",
@@ -3463,6 +3396,73 @@
       "watch_next": "Monday's open: whether SMH holds above 420, whether the VIX stays under 25, and whether SPY can reach 735 from about 727. Any analyst follow-through on Micron's outlook and any official word on chip export policy toward China. U.S. markets are closed for the weekend; next run is Monday's open.",
       "desk_call": null,
       "at": "2026-12-18T21:35:04+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "Monday's open began the holiday-shortened week with mixed signals on the watchlist. Per the 15:34 UTC snapshot (about 9:34 a.m. Chicago), SPY was 731.14 (+0.52%), closing in on the 735 level the desk has been watching, while QQQ was 675.57 (-0.34%). Chips diverged: SMH fell to 462.05 (-1.82%) and AMD to 500.85 (-2.34%), while NVDA rose to 143.43 (+1.56%), AVGO to 392.69 (+0.42%) and TSM to 356.08 (+0.29%). The VIX was little changed at 17.40 (+0.06%), well under 25. Trusted reports describe a higher open on Wall Street ahead of PCE inflation data later in the week. The desk found no trusted report explaining the chip-sector split, so the cause is unconfirmed. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 143.43,
+          "chg_pct": 1.56
+        },
+        {
+          "sym": "SPY",
+          "price": 731.14,
+          "chg_pct": 0.52
+        },
+        {
+          "sym": "QQQ",
+          "price": 675.57,
+          "chg_pct": -0.34
+        },
+        {
+          "sym": "SMH",
+          "price": 462.05,
+          "chg_pct": -1.82
+        },
+        {
+          "sym": "AMD",
+          "price": 500.85,
+          "chg_pct": -2.34
+        },
+        {
+          "sym": "AVGO",
+          "price": 392.69,
+          "chg_pct": 0.42
+        },
+        {
+          "sym": "TSM",
+          "price": 356.08,
+          "chg_pct": 0.29
+        },
+        {
+          "sym": "^VIX",
+          "price": 17.4,
+          "chg_pct": 0.06
+        }
+      ],
+      "movers": "AMD (-2.34%) and SMH (-1.82%) were the weakest, while NVDA (+1.56%) was the strongest. QQQ slipped 0.34% even as SPY gained. The reason for the divergence within chips is not confirmed by a trusted report.",
+      "news": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq move higher to kick off shortened Christmas trading week",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+        },
+        {
+          "title": "Wall Street opens higher as megacaps boost year-end rally hopes",
+          "source": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-higher-megacaps-143719636.html"
+        },
+        {
+          "title": "Stock market news: Wall Street rises Monday",
+          "source": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/wall-street-rises-toward-a-4th-straight-gain/"
+        }
+      ],
+      "watch_next": "Whether SPY reaches 735 from about 731, whether SMH holds above 420, and whether the VIX stays under 25. PCE inflation data later this week and the Fed's January policy meeting expectations. Thin, holiday-shortened trading. Next run is midday.",
+      "desk_call": null,
+      "at": "2026-12-21T15:34:59+00:00"
     }
   ],
   "calls": [
