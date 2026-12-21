@@ -1,25 +1,24 @@
-# Cloud desk journal — 2026-12-21 (open)
+# Desk journal: 2026-12-21, midday
 
-Monday's open began the holiday-shortened week with mixed signals on the watchlist. Per the 15:34 UTC snapshot (about 9:34 a.m. Chicago), SPY was 731.14 (+0.52%), closing in on the 735 level the desk has been watching, while QQQ was 675.57 (-0.34%). Chips diverged: SMH fell to 462.05 (-1.82%) and AMD to 500.85 (-2.34%), while NVDA rose to 143.43 (+1.56%), AVGO to 392.69 (+0.42%) and TSM to 356.08 (+0.29%). The VIX was little changed at 17.40 (+0.06%), well under 25. Trusted reports describe a higher open on Wall Street ahead of PCE inflation data later in the week. The desk found no trusted report explaining the chip-sector split, so the cause is unconfirmed. Prices are Yahoo Finance data and may be delayed up to 15 minutes.
+Per the 18:34 UTC snapshot (about 12:34 p.m. Chicago; Yahoo Finance, may be delayed up to 15 minutes), SPY was 730.17 (+0.38%), about 0.7% below the 735 level the desk is watching, while QQQ was 676.04 (-0.27%). SMH fell 1.89% to 461.71 (still above 420) and AMD 2.42% to 500.42. NVDA, AVGO and TSM were slightly higher. The VIX was 17.25, well under 25. The cause of the chip weakness is not confirmed by a trusted report.
 
-| Symbol | Price | Change % |
+| Symbol | Price | Change |
 |---|---|---|
-| NVDA | 143.43 | +1.56 |
-| SPY | 731.14 | +0.52 |
-| QQQ | 675.57 | -0.34 |
-| SMH | 462.05 | -1.82 |
-| AMD | 500.85 | -2.34 |
-| AVGO | 392.69 | +0.42 |
-| TSM | 356.08 | +0.29 |
-| ^VIX | 17.4 | +0.06 |
+| NVDA | 141.79 | +0.40% |
+| SPY | 730.17 | +0.38% |
+| QQQ | 676.04 | -0.27% |
+| SMH | 461.71 | -1.89% |
+| AMD | 500.42 | -2.42% |
+| AVGO | 395.05 | +1.02% |
+| TSM | 355.84 | +0.22% |
+| ^VIX | 17.25 | -0.81% |
 
 ## News
 - [Stock market today: Dow, S&P 500, Nasdaq move higher to kick off shortened Christmas trading week](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html) (Yahoo Finance)
-- [Wall Street opens higher as megacaps boost year-end rally hopes](https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-higher-megacaps-143719636.html) (Reuters (via Yahoo Finance))
 - [Stock market news: Wall Street rises Monday](https://www.bnnbloomberg.ca/markets/2026/12/21/wall-street-rises-toward-a-4th-straight-gain/) (BNN Bloomberg)
 
 ## Desk call
-No call this run: the evidence does not support one.
+None this run; the evidence does not support one.
 
 ## Lessons
 No calls needed lessons this run.
