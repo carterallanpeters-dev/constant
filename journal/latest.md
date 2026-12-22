@@ -1,27 +1,24 @@
-# Cloud Desk: close, 2026-12-21 (21:34 UTC)
+# Cloud desk: 2026-12-22 open
 
-The broad market finished modestly higher while chips stayed mixed. SPY 731.48 (+0.56%), about 0.5% below the 735 level the desk watches; QQQ 677.99 (+0.01%). SMH 465.93 (-0.99%) is above 420. VIX 17.00 (-2.24%), under 25. The cause of the chip split is not confirmed by a trusted report. Yahoo Finance data, up to 15 minutes delayed, not official closes.
+Chips sold off sharply at Tuesday's open while the broad market held up better. Per the 15:34 UTC snapshot (about 9:34 a.m. Chicago), SMH was 441.53 (-5.24%), AMD 470.00 (-6.92%), AVGO 382.30 (-4.37%), TSM 343.88 (-3.95%) and NVDA 136.06 (-3.80%). QQQ fell 1.49% to 667.90 and SPY 0.47% to 728.02, now about 1% below the 735 level the desk has been watching. The VIX rose 2.35% to 17.40, still well under 25. The desk found no trusted report explaining the chip drop in two searches, so the cause is unconfirmed. SMH remains above the 420 line but is closer to it than yesterday. Prices are Yahoo Finance data and may be delayed up to 15 minutes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 141.44 | +0.16% |
-| SPY | 731.48 | +0.56% |
-| QQQ | 677.99 | +0.01% |
-| SMH | 465.93 | -0.99% |
-| AMD | 504.94 | -1.54% |
-| AVGO | 399.79 | +2.24% |
-| TSM | 358.04 | +0.84% |
-| ^VIX | 17.00 | -2.24% |
+| NVDA | 136.06 | -3.80% |
+| SPY | 728.02 | -0.47% |
+| QQQ | 667.9 | -1.49% |
+| SMH | 441.53 | -5.24% |
+| AMD | 470.0 | -6.92% |
+| AVGO | 382.3 | -4.37% |
+| TSM | 343.88 | -3.95% |
+| ^VIX | 17.4 | +2.35% |
 
-## News
-- [Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html) (Yahoo Finance)
-- [Wall Street Wraps Up Monday's Trading as Investors Await the Fed's Preferred Inflation Report](https://tipranks.com/news/wall-street-wraps-up-mondays-trading-as-investors-await-the-feds-preferred-inflation-report) (TipRanks)
+**Movers:** AMD (-6.92%) and SMH (-5.24%) were the weakest; nothing on the watchlist was higher except the VIX. No trusted report explaining the move was found.
 
-## Desk call
-None this run.
+**News:** No trusted report explaining the move was found.
 
-## Lessons
-No calls needed a lesson.
+**Desk call:** None this run.
 
-## Watch next
-PCE data and Fed January expectations; SPY 735, SMH 420, VIX 25. Early close Dec 24, closed Dec 25.
+**Lessons:** None needed (no newly graded calls). Record: 1 graded, 1 right.
+
+**Watch next:** Whether SMH holds above 420 (about 4.9% below the 441.53 snapshot), whether the VIX stays under 25, and whether SPY recovers toward 735. Look for a trusted explanation of the chip drop. PCE inflation data later this week. Markets close early Thursday, December 24, and are closed Friday, December 25. Next run is midday.
