@@ -1,57 +1,6 @@
 {
-  "updated": "2026-12-22T15:34:55+00:00",
+  "updated": "2026-12-22T18:34:57+00:00",
   "entries": [
-    {
-      "session": "open",
-      "summary": "Yahoo Finance data retrieved 2026-11-24 15:40 UTC (about 9:40am Chicago; may be delayed up to 15 minutes) shows the Monday rebound reversing sharply. NVDA is 153.15 (-7.21%), SMH 425.44 (-7.55%), AMD 405.43 (-10.59%) and TSM 342.72 (-5.74%), while AVGO is 303.52 (-3.20%). SPY is 715.83 (-0.89%) and QQQ 636.01 (-2.31%). The VIX is 28.43 (+6.80%), up from 26.62 at yesterday's close. Semiconductors are leading the decline, giving back a large part of yesterday's gains. The cause is unconfirmed, because searches found no trusted same-day report.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 153.15,
-          "chg_pct": -7.21
-        },
-        {
-          "sym": "SPY",
-          "price": 715.83,
-          "chg_pct": -0.89
-        },
-        {
-          "sym": "QQQ",
-          "price": 636.01,
-          "chg_pct": -2.31
-        },
-        {
-          "sym": "SMH",
-          "price": 425.44,
-          "chg_pct": -7.55
-        },
-        {
-          "sym": "AMD",
-          "price": 405.43,
-          "chg_pct": -10.59
-        },
-        {
-          "sym": "AVGO",
-          "price": 303.52,
-          "chg_pct": -3.2
-        },
-        {
-          "sym": "TSM",
-          "price": 342.72,
-          "chg_pct": -5.74
-        },
-        {
-          "sym": "^VIX",
-          "price": 28.43,
-          "chg_pct": 6.8
-        }
-      ],
-      "movers": "AMD (-10.59%), SMH (-7.55%) and NVDA (-7.21%) are the biggest decliners; the VIX is up 6.80%. Two searches returned no trusted coverage of today's session, so the catalyst is unknown to the desk.",
-      "news": [],
-      "watch_next": "A trusted explanation for today's chip sell-off; whether NVDA holds above 150 and SMH above 420; whether the VIX stays below 30; any Nvidia statement on the reported SEC accounting inquiry. Early-session prices can reverse, and the snapshot reported a crumb rate-limit (HTTP 429) warning, so figures should be rechecked against a primary source.",
-      "desk_call": null,
-      "at": "2026-11-24T15:40:45+00:00"
-    },
     {
       "session": "midday",
       "summary": "Yahoo Finance data retrieved 2026-11-24 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows the chip sell-off easing slightly from the open but still deep. NVDA is 154.16 (-6.59%, versus -7.21% at the open), SMH 430.39 (-6.47%), AMD 415.45 (-8.38%) and TSM 349.92 (-3.76%). AVGO is 304.91 (-2.76%). SPY is 719.18 (-0.43%) and QQQ 639.69 (-1.74%), both off their morning lows. The VIX is 26.48 (-0.53%), down from 28.43 at the open. Searches again found no trusted same-day report explaining the decline, so the cause is unconfirmed.",
@@ -3458,6 +3407,68 @@
       "watch_next": "Whether SMH holds above 420 (about 4.9% below the 441.53 snapshot), whether the VIX stays under 25, and whether SPY recovers toward 735. Look for a trusted explanation of the chip drop. PCE inflation data later this week. Markets close early Thursday, December 24, and are closed Friday, December 25. Next run is midday.",
       "desk_call": null,
       "at": "2026-12-22T15:34:55+00:00"
+    },
+    {
+      "session": "midday",
+      "summary": "Chip stocks sold off sharply on Tuesday while the broad market fell less. Per the 18:34 UTC snapshot (about 12:34 p.m. Chicago), SMH was 441.55 (-5.23%), AMD 470.84 (-6.75%), NVDA 135.12 (-4.47%), AVGO 386.79 (-3.25%) and TSM 344.24 (-3.85%). QQQ fell 1.64% to 666.88 and SPY 0.59% to 727.14, about 1% below the 735 level the desk has been watching. The VIX rose 3.18% to 17.54, still well under 25. Press reports attribute the drop to Congress passing legislation that tightens export controls on advanced AI chips and chipmaking tools to China; this explains the open-session drop the desk could not source earlier. SMH remains above the 420 line, about 4.9% above it. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 135.12,
+          "chg_pct": -4.47
+        },
+        {
+          "sym": "SPY",
+          "price": 727.14,
+          "chg_pct": -0.59
+        },
+        {
+          "sym": "QQQ",
+          "price": 666.88,
+          "chg_pct": -1.64
+        },
+        {
+          "sym": "SMH",
+          "price": 441.55,
+          "chg_pct": -5.23
+        },
+        {
+          "sym": "AMD",
+          "price": 470.84,
+          "chg_pct": -6.75
+        },
+        {
+          "sym": "AVGO",
+          "price": 386.79,
+          "chg_pct": -3.25
+        },
+        {
+          "sym": "TSM",
+          "price": 344.24,
+          "chg_pct": -3.85
+        },
+        {
+          "sym": "^VIX",
+          "price": 17.54,
+          "chg_pct": 3.18
+        }
+      ],
+      "movers": "AMD (-6.75%) and SMH (-5.23%) were the weakest, followed by NVDA (-4.47%). Nothing on the watchlist except the VIX was higher. Reports tie the move to the China chip export-control bill; the desk did not independently verify the bill's details.",
+      "news": [
+        {
+          "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
+          "source": "Motley Fool",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street"
+        },
+        {
+          "title": "Chip stocks fall on US bill to tighten China exports",
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454826/chip-stocks-fall-on-us-bill-to-tighten-china-exports"
+        }
+      ],
+      "watch_next": "Whether SMH holds above 420 and whether the selloff extends or stabilizes; whether the export-control bill is signed and how China responds. Whether SPY can recover toward 735 and the VIX stays under 25. PCE inflation data later this week. Markets close early Thursday, December 24, and are closed Friday, December 25. Next run is the close.",
+      "desk_call": null,
+      "at": "2026-12-22T18:34:57+00:00"
     }
   ],
   "calls": [

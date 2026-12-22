@@ -1,24 +1,26 @@
-# Cloud desk: 2026-12-22 open
+# Cloud desk journal: midday, 2026-12-22 (18:34 UTC)
 
-Chips sold off sharply at Tuesday's open while the broad market held up better. Per the 15:34 UTC snapshot (about 9:34 a.m. Chicago), SMH was 441.53 (-5.24%), AMD 470.00 (-6.92%), AVGO 382.30 (-4.37%), TSM 343.88 (-3.95%) and NVDA 136.06 (-3.80%). QQQ fell 1.49% to 667.90 and SPY 0.47% to 728.02, now about 1% below the 735 level the desk has been watching. The VIX rose 2.35% to 17.40, still well under 25. The desk found no trusted report explaining the chip drop in two searches, so the cause is unconfirmed. SMH remains above the 420 line but is closer to it than yesterday. Prices are Yahoo Finance data and may be delayed up to 15 minutes.
+**Summary:** Chip stocks sold off sharply on Tuesday while the broad market fell less. Press reports attribute the drop to Congress passing legislation tightening export controls on advanced AI chips to China. SMH is still about 4.9% above the 420 line; the VIX is 17.54, well under 25. Prices are Yahoo Finance data, possibly delayed up to 15 minutes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 136.06 | -3.80% |
-| SPY | 728.02 | -0.47% |
-| QQQ | 667.9 | -1.49% |
-| SMH | 441.53 | -5.24% |
-| AMD | 470.0 | -6.92% |
-| AVGO | 382.3 | -4.37% |
-| TSM | 343.88 | -3.95% |
-| ^VIX | 17.4 | +2.35% |
+| NVDA | 135.12 | -4.47% |
+| SPY | 727.14 | -0.59% |
+| QQQ | 666.88 | -1.64% |
+| SMH | 441.55 | -5.23% |
+| AMD | 470.84 | -6.75% |
+| AVGO | 386.79 | -3.25% |
+| TSM | 344.24 | -3.85% |
+| ^VIX | 17.54 | +3.18% |
 
-**Movers:** AMD (-6.92%) and SMH (-5.24%) were the weakest; nothing on the watchlist was higher except the VIX. No trusted report explaining the move was found.
+**Movers:** AMD and SMH weakest, then NVDA.
 
-**News:** No trusted report explaining the move was found.
+**News:**
+- [Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street](https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street) (Motley Fool)
+- [Chip stocks fall on US bill to tighten China exports](https://www.brecorder.com/news/40454826/chip-stocks-fall-on-us-bill-to-tighten-china-exports) (Business Recorder)
 
-**Desk call:** None this run.
+**Desk call:** None this run; the evidence does not support a directional view.
 
-**Lessons:** None needed (no newly graded calls). Record: 1 graded, 1 right.
+**Lessons:** No calls needed grading lessons.
 
-**Watch next:** Whether SMH holds above 420 (about 4.9% below the 441.53 snapshot), whether the VIX stays under 25, and whether SPY recovers toward 735. Look for a trusted explanation of the chip drop. PCE inflation data later this week. Markets close early Thursday, December 24, and are closed Friday, December 25. Next run is midday.
+**Watch next:** SMH vs 420, export-bill signing and China response, SPY toward 735, VIX under 25, PCE data. Early close Dec 24; closed Dec 25.
