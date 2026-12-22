@@ -1,57 +1,6 @@
 {
-  "updated": "2026-12-22T18:34:57+00:00",
+  "updated": "2026-12-22T21:34:54+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "Yahoo Finance data retrieved 2026-11-24 18:40 UTC (about 12:40pm Chicago; may be delayed up to 15 minutes) shows the chip sell-off easing slightly from the open but still deep. NVDA is 154.16 (-6.59%, versus -7.21% at the open), SMH 430.39 (-6.47%), AMD 415.45 (-8.38%) and TSM 349.92 (-3.76%). AVGO is 304.91 (-2.76%). SPY is 719.18 (-0.43%) and QQQ 639.69 (-1.74%), both off their morning lows. The VIX is 26.48 (-0.53%), down from 28.43 at the open. Searches again found no trusted same-day report explaining the decline, so the cause is unconfirmed.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 154.16,
-          "chg_pct": -6.59
-        },
-        {
-          "sym": "SPY",
-          "price": 719.18,
-          "chg_pct": -0.43
-        },
-        {
-          "sym": "QQQ",
-          "price": 639.69,
-          "chg_pct": -1.74
-        },
-        {
-          "sym": "SMH",
-          "price": 430.39,
-          "chg_pct": -6.47
-        },
-        {
-          "sym": "AMD",
-          "price": 415.45,
-          "chg_pct": -8.38
-        },
-        {
-          "sym": "AVGO",
-          "price": 304.91,
-          "chg_pct": -2.76
-        },
-        {
-          "sym": "TSM",
-          "price": 349.92,
-          "chg_pct": -3.76
-        },
-        {
-          "sym": "^VIX",
-          "price": 26.48,
-          "chg_pct": -0.53
-        }
-      ],
-      "movers": "AMD (-8.38%), NVDA (-6.59%) and SMH (-6.47%) are the biggest decliners; the sell-off is concentrated in semiconductors while SPY is down less than half a percent. Two searches returned no trusted coverage of today's session (only older-dated articles), so the catalyst is unknown to the desk.",
-      "news": [],
-      "watch_next": "A trusted explanation for the chip sell-off; whether NVDA holds above 150 and SMH above 420 into the close; whether the VIX stays below 30; any Nvidia statement on the reported SEC accounting inquiry. Prices come from a delayed free feed and should be rechecked against a primary source.",
-      "desk_call": null,
-      "at": "2026-11-24T18:40:44+00:00"
-    },
     {
       "session": "close",
       "summary": "Yahoo Finance data retrieved 2026-11-24 21:40 UTC (about 3:40pm Chicago; may be delayed up to 15 minutes) shows the chip sell-off holding into the close. NVDA is 155.38 (-5.86%), SMH 426.75 (-7.26%), AMD 413.27 (-8.86%), TSM 349.20 (-3.96%) and AVGO 301.08 (-3.98%). SPY is 718.78 (-0.49%) and QQQ 638.10 (-1.99%), so the damage is concentrated in semiconductors. The VIX is 26.36 (-0.98%), below the morning's 28.43. CNBC describes the move as Nvidia giving back part of Monday's rally that followed Jensen Huang's reinstatement as CEO, and Bloomberg cites doubts about the durability of the AI trade plus talk of fresh US tariffs.",
@@ -3469,6 +3418,57 @@
       "watch_next": "Whether SMH holds above 420 and whether the selloff extends or stabilizes; whether the export-control bill is signed and how China responds. Whether SPY can recover toward 735 and the VIX stays under 25. PCE inflation data later this week. Markets close early Thursday, December 24, and are closed Friday, December 25. Next run is the close.",
       "desk_call": null,
       "at": "2026-12-22T18:34:57+00:00"
+    },
+    {
+      "session": "close",
+      "summary": "Chip stocks stayed sharply lower into the close while the broad market lost less. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago), SMH was 443.85 (-4.74%), AMD 475.64 (-5.80%), NVDA 134.93 (-4.60%), AVGO 388.94 (-2.71%) and TSM 347.09 (-3.06%). QQQ fell 1.30% to 669.19 and SPY 0.38% to 728.70, about 1% below the 735 level the desk has been watching. The VIX rose 2.06% to 17.35, still well under 25. Midday reports tied the drop to a bill tightening US export controls on AI chips to China; the desk's close-time search found no new trusted report confirming details of the bill or the final close. SMH remains about 5.7% above the 420 line. Prices are Yahoo Finance data, may be delayed up to 15 minutes, and are not official closes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 134.93,
+          "chg_pct": -4.6
+        },
+        {
+          "sym": "SPY",
+          "price": 728.7,
+          "chg_pct": -0.38
+        },
+        {
+          "sym": "QQQ",
+          "price": 669.19,
+          "chg_pct": -1.3
+        },
+        {
+          "sym": "SMH",
+          "price": 443.85,
+          "chg_pct": -4.74
+        },
+        {
+          "sym": "AMD",
+          "price": 475.64,
+          "chg_pct": -5.8
+        },
+        {
+          "sym": "AVGO",
+          "price": 388.94,
+          "chg_pct": -2.71
+        },
+        {
+          "sym": "TSM",
+          "price": 347.09,
+          "chg_pct": -3.06
+        },
+        {
+          "sym": "^VIX",
+          "price": 17.35,
+          "chg_pct": 2.06
+        }
+      ],
+      "movers": "AMD (-5.80%), SMH (-4.74%) and NVDA (-4.60%) were the weakest; nothing on the watchlist except the VIX was higher. The drop narrowed slightly from midday (SMH -5.23%).",
+      "news": [],
+      "watch_next": "Whether SMH holds above 420 and whether the chip selloff stabilizes; whether the export-control bill is signed and how China responds. Whether SPY recovers toward 735 and the VIX stays under 25. PCE inflation data later this week. Markets close early Thursday, December 24, and are closed Friday, December 25. Next run is Wednesday's open.",
+      "desk_call": null,
+      "at": "2026-12-22T21:34:54+00:00"
     }
   ],
   "calls": [
