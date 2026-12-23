@@ -1,24 +1,22 @@
-# Cloud desk journal: Dec 23, 2026 (open)
+# Cloud Desk Journal: midday, 2026-12-23
 
-**Summary:** Chip stocks steadied at Wednesday's open after Tuesday's export-control selloff. At about 9:34 a.m. Chicago, SMH was 441.28 (-0.58%), SPY 729.50 (+0.11%), QQQ 671.54 (+0.35%), VIX 17.21 (-0.81%). Pre-market reports tied the calmer tone to President Trump's skepticism about the chip export bill. Note: the snapshot tool's change figures were stale, so changes are computed from live quotes against the prior close. Yahoo Finance data, may be delayed up to 15 minutes.
+**Summary:** Chip stocks bounced on Wednesday after Tuesday's export-control selloff, and the broad market firmed. At about 12:34 p.m. Chicago, SMH was 446.18 (+0.52%), NVDA 138.81 (+2.87%), AMD 478.37 (+0.57%), AVGO 395.83 (+1.77%), TSM 346.98 (-0.03%). SPY 732.55 (+0.53%) and QQQ 674.70 (+0.82%) are about 0.3% below the 735 level. The VIX fell 7.14% to 16.11. The snapshot's change figures were stale, so changes come from live quotes. No trusted same-day report explaining the move was found, so no cause is asserted. Prices may be delayed up to 15 minutes.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 135.26 | +0.24% |
-| SPY | 729.50 | +0.11% |
-| QQQ | 671.54 | +0.35% |
-| SMH | 441.28 | -0.58% |
-| AMD | 474.22 | -0.30% |
-| AVGO | 395.50 | +1.69% |
-| TSM | 343.30 | -1.09% |
-| ^VIX | 17.21 | -0.81% |
+| NVDA | 138.81 | +2.87% |
+| SPY | 732.55 | +0.53% |
+| QQQ | 674.70 | +0.82% |
+| SMH | 446.18 | +0.52% |
+| AMD | 478.37 | +0.57% |
+| AVGO | 395.83 | +1.77% |
+| TSM | 346.98 | -0.03% |
+| ^VIX | 16.11 | -7.14% |
 
-**News**
-- [Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules](https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules) (Motley Fool)
-- [Chip Stocks Nvidia, AMD, and Broadcom Are Extending Losses in Overnight Trading After Trump's Remarks on Chip Bill](https://www.tipranks.com/news/chip-stocks-nvidia-amd-and-broadcom-are-extending-losses-in-overnight-trading-after-trumps-remarks-on-chip-bill) (TipRanks)
+**News:** none sourced this run.
 
-**Desk call:** None this run.
+**Desk call:** none.
 
-**Lessons:** None needed (record: 1 of 1 graded right).
+**Lessons:** none needed (no ungraded calls).
 
-**Watch next:** SMH vs 420, export bill signing, SPY vs 735, VIX under 25, PCE data. Early close Thursday Dec 24; closed Dec 25.
+**Watch next:** SMH vs 420; export-control bill; SPY vs 735; VIX under 25; PCE data. Early close Thursday, closed Friday.
