@@ -1,22 +1,22 @@
-# Cloud Desk Journal: midday, 2026-12-23
+# Cloud desk: close, 2026-12-23
 
-**Summary:** Chip stocks bounced on Wednesday after Tuesday's export-control selloff, and the broad market firmed. At about 12:34 p.m. Chicago, SMH was 446.18 (+0.52%), NVDA 138.81 (+2.87%), AMD 478.37 (+0.57%), AVGO 395.83 (+1.77%), TSM 346.98 (-0.03%). SPY 732.55 (+0.53%) and QQQ 674.70 (+0.82%) are about 0.3% below the 735 level. The VIX fell 7.14% to 16.11. The snapshot's change figures were stale, so changes come from live quotes. No trusted same-day report explaining the move was found, so no cause is asserted. Prices may be delayed up to 15 minutes.
+**Summary:** Chip stocks stayed below Monday's levels into the close while the broad market edged up. Snapshot at 21:34 UTC (about 3:34 p.m. Chicago). Changes are two-day moves versus the Dec 21 close, because Yahoo had no Dec 22 bar. No trusted same-day news found, so no cause is asserted. Prices may be delayed up to 15 minutes.
 
-| Symbol | Price | Change |
+| Symbol | Price | Change vs Dec 21 close |
 |---|---|---|
-| NVDA | 138.81 | +2.87% |
-| SPY | 732.55 | +0.53% |
-| QQQ | 674.70 | +0.82% |
-| SMH | 446.18 | +0.52% |
-| AMD | 478.37 | +0.57% |
-| AVGO | 395.83 | +1.77% |
-| TSM | 346.98 | -0.03% |
-| ^VIX | 16.11 | -7.14% |
+| NVDA | 140.81 | -0.45% |
+| SPY | 734.44 | +0.40% |
+| QQQ | 677.26 | -0.11% |
+| SMH | 451.68 | -3.06% |
+| AMD | 487.62 | -3.43% |
+| AVGO | 399.65 | -0.04% |
+| TSM | 349.85 | -2.29% |
+| ^VIX | 15.68 | -7.76% |
 
-**News:** none sourced this run.
+**News:** none from trusted sources for today.
 
 **Desk call:** none.
 
-**Lessons:** none needed (no ungraded calls).
+**Lessons:** none due.
 
-**Watch next:** SMH vs 420; export-control bill; SPY vs 735; VIX under 25; PCE data. Early close Thursday, closed Friday.
+**Watch next:** SMH vs 420; SPY vs 735; export-control bill; PCE this week. Early close Dec 24, closed Dec 25.

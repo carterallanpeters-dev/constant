@@ -1,57 +1,6 @@
 {
-  "updated": "2026-12-23T18:35:21+00:00",
+  "updated": "2026-12-23T21:35:24+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "US equities and chip stocks stayed weak at midday but recovered part of the morning's losses. SPY was 714.80 (-0.55%) and QQQ 629.23 (-1.39%), while SMH was 414.46 (-2.88%). NVDA was 147.17 (-5.28%), AMD 396.63 (-4.03%), AVGO 291.84 (-3.07%) and TSM 337.83 (-3.26%). The VIX was 28.56 (+8.35%), below the roughly 34 reading logged at the open session but still elevated. No dated trusted-source explanation for today's move was found, so no cause is asserted.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 147.17,
-          "chg_pct": -5.28
-        },
-        {
-          "sym": "SPY",
-          "price": 714.8,
-          "chg_pct": -0.55
-        },
-        {
-          "sym": "QQQ",
-          "price": 629.23,
-          "chg_pct": -1.39
-        },
-        {
-          "sym": "SMH",
-          "price": 414.46,
-          "chg_pct": -2.88
-        },
-        {
-          "sym": "AMD",
-          "price": 396.63,
-          "chg_pct": -4.03
-        },
-        {
-          "sym": "AVGO",
-          "price": 291.84,
-          "chg_pct": -3.07
-        },
-        {
-          "sym": "TSM",
-          "price": 337.83,
-          "chg_pct": -3.26
-        },
-        {
-          "sym": "^VIX",
-          "price": 28.56,
-          "chg_pct": 8.35
-        }
-      ],
-      "movers": "NVDA (-5.28%) and AMD (-4.03%) were the largest decliners, and the VIX rose 8.35%. Losses are noticeably smaller than at the open session, a partial recovery rather than a confirmed reversal.",
-      "news": [],
-      "watch_next": "Whether the VIX holds below 30 and chip stocks hold their midday levels into the close; the US market is closed Thursday for Thanksgiving, so the close carries into a long weekend; a trusted, dated explanation for the decline. Prices come from a delayed free feed and should be rechecked against a primary source.",
-      "desk_call": null,
-      "at": "2026-11-25T18:41:03+00:00"
-    },
     {
       "session": "close",
       "summary": "Yahoo Finance data retrieved 2026-11-25 21:40 UTC (about 3:40pm Chicago; may be delayed up to 15 minutes) shows a sizable recovery from the morning lows ahead of the Thanksgiving closure. NVDA is 149.30 (-3.91%), up from 142.85 at the open session, and SMH is 422.46 (-1.01%) versus 398.55 at the open. SPY is 716.70 (-0.29%) and QQQ 633.93 (-0.65%), compared with -2.64% and -4.17% at the open. AMD is 406.03 (-1.75%), TSM 342.34 (-1.96%) and AVGO 300.86 (-0.07%). The VIX is 28.29 (+7.32%), down from 34.05 at the open but still above the 20s calm range. No dated trusted-source report for today was found, so no cause is asserted.",
@@ -3464,6 +3413,57 @@
       "watch_next": "Whether SMH holds above 420 (about 6% below 446.18) and the chip bounce lasts; whether the export-control bill is signed or changed. Whether SPY clears 735 and the VIX stays under 25. PCE inflation data later this week. Markets close early Thursday, December 24, and are closed Friday, December 25. Next run is the close.",
       "desk_call": null,
       "at": "2026-12-23T18:35:21+00:00"
+    },
+    {
+      "session": "close",
+      "summary": "Chip stocks stayed below Monday's levels into the close while the broad market edged up. Per the 21:34 UTC snapshot (about 3:34 p.m. Chicago), SMH was 451.68, AMD 487.62, NVDA 140.81, AVGO 399.65 and TSM 349.85. SPY was 734.44 and QQQ 677.26, SPY about 0.1% below the 735 level the desk has been watching. The VIX was 15.68, well under 25. The change figures from the data tool are measured against the Dec 21 close because Yahoo returned no Dec 22 bar, so they are two-day moves: SMH -3.06%, AMD -3.43%, TSM -2.29%, NVDA -0.45%, AVGO -0.04%, QQQ -0.11%, SPY +0.40%, VIX -7.76%. The desk's news search found no trusted same-day report explaining today's moves, so no cause is asserted. Prices are Yahoo Finance data, may be delayed up to 15 minutes, and are not official closes.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 140.81,
+          "chg_pct": -0.45
+        },
+        {
+          "sym": "SPY",
+          "price": 734.44,
+          "chg_pct": 0.4
+        },
+        {
+          "sym": "QQQ",
+          "price": 677.26,
+          "chg_pct": -0.11
+        },
+        {
+          "sym": "SMH",
+          "price": 451.68,
+          "chg_pct": -3.06
+        },
+        {
+          "sym": "AMD",
+          "price": 487.62,
+          "chg_pct": -3.43
+        },
+        {
+          "sym": "AVGO",
+          "price": 399.65,
+          "chg_pct": -0.04
+        },
+        {
+          "sym": "TSM",
+          "price": 349.85,
+          "chg_pct": -2.29
+        },
+        {
+          "sym": "^VIX",
+          "price": 15.68,
+          "chg_pct": -7.76
+        }
+      ],
+      "movers": "AMD (-3.43% over two days) and SMH (-3.06%) were the weakest; the VIX (-7.76%) fell the most. SMH remains about 7.5% above the 420 line.",
+      "news": [],
+      "watch_next": "Whether SMH holds above 420 and chips stabilize; whether the chip export-control bill is signed or changed. Whether SPY clears 735 and the VIX stays under 25. PCE inflation data later this week. Markets close early Thursday, December 24, and are closed Friday, December 25. Next run is the Monday, December 28 open.",
+      "desk_call": null,
+      "at": "2026-12-23T21:35:24+00:00"
     }
   ],
   "calls": [
