@@ -1,24 +1,26 @@
-# Desk journal: midday, 2026-12-24
+# Desk journal: 2026-12-24 close
 
-**Summary:** Stocks held gains on Christmas Eve while chips lagged. SPY 740.23 (+0.79%), above the 735 level the desk is watching; QQQ 680.84 (+0.53%). VIX fell 5.48% to 14.82. SMH -0.67%, AMD -1.34%, AVGO -0.32%, TSM -0.29%, NVDA +0.72%. No trusted same-day report explained the moves, so no cause is asserted. Prices may be delayed up to 15 minutes (Yahoo Finance, about 12:34 p.m. Chicago).
+The market closed early on Christmas Eve (1 p.m. ET) and is shut Friday, so this 3:34 p.m. Chicago snapshot reflects the final trade. Per Yahoo Finance, SPY was 740.23 (+0.79%) and QQQ 680.84 (+0.53%), with the VIX down 5.48% to 14.82. CNBC reported the S&P 500 up 0.71% to 7,430.93, with sentiment helped by a six-month extension of the US-China trade truce. Chips lagged: SMH 448.65 (-0.67%), AMD 481.10 (-1.34%), AVGO 398.38 (-0.32%), TSM 348.11 (-0.50%), while NVDA rose to 141.83 (+0.72%). Prices are Yahoo data, may be delayed, and are not official closes.
 
-| Symbol | Price | Change % |
+| Symbol | Price | Change |
 |---|---|---|
-| NVDA | 141.83 | +0.72 |
-| SPY | 740.23 | +0.79 |
-| QQQ | 680.84 | +0.53 |
-| SMH | 448.65 | -0.67 |
-| AMD | 481.10 | -1.34 |
-| AVGO | 398.38 | -0.32 |
-| TSM | 348.84 | -0.29 |
-| ^VIX | 14.82 | -5.48 |
+| NVDA | 141.83 | +0.72% |
+| SPY | 740.23 | +0.79% |
+| QQQ | 680.84 | +0.53% |
+| SMH | 448.65 | -0.67% |
+| AMD | 481.1 | -1.34% |
+| AVGO | 398.38 | -0.32% |
+| TSM | 348.11 | -0.50% |
+| ^VIX | 14.82 | -5.48% |
 
-**Movers:** VIX (-5.48%) fell the most; AMD (-1.34%) was the weakest chip name.
+**Movers:** The VIX (-5.48%) fell the most and AMD (-1.34%) was the weakest chip name; NVDA (+0.72%) was the only chip name up.
 
-**News:** none from trusted sources found for today.
+**News**
+- [Stock market news for Dec. 24, 2026](https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html) (CNBC)
+- [Christmas Eve rally lifts our stocks — and why we're not sweating Meta's glasses setback](https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html) (CNBC Investing Club)
 
-**Desk call:** none.
+**Watch next:** Markets are closed Friday, December 25. Next run is the Monday, December 28 open. Watch whether SPY holds above 735, whether SMH stays above 420, the chip export-control bill, and PCE inflation data.
 
-**Lessons:** no calls needed lessons this run.
+**Desk call:** none this run.
 
-**Watch next:** Early close today, markets closed Dec 25. SPY above 735, SMH above 420, chip export-control bill, PCE data. Next run Monday Dec 28 open.
+**Lessons:** none needed (no ungraded calls).
