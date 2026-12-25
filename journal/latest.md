@@ -1,6 +1,6 @@
-# Cloud desk: midday, 2026-12-25
+# Cloud Desk: 2026-12-25 (close session)
 
-US markets are closed on Friday, December 25 for Christmas, so there was no new trading. The Yahoo Finance snapshot (about 12:34 p.m. Chicago, may be delayed) repeats the December 24 early-close levels.
+US markets are closed for Christmas, so there was no new trading. The 3:34 p.m. Chicago Yahoo Finance snapshot repeats the December 24 early-close levels (SPY 740.23, QQQ 680.84, VIX 14.82). No desk call today.
 
 | Symbol | Price | Change % |
 |---|---|---|
@@ -13,10 +13,10 @@ US markets are closed on Friday, December 25 for Christmas, so there was no new 
 | TSM | 348.11 | -0.50 |
 | ^VIX | 14.82 | -5.48 |
 
-**News:** none (market closed).
+News: none (market closed).
 
-**Desk call:** none.
+Desk call: none.
 
-**Lessons:** no calls were due for grading.
+Lessons: none needed (no ungraded calls).
 
-**Watch next:** Markets reopen Monday, December 28. Watch whether SPY holds above 735, whether SMH stays above 420, the chip export-control bill, and PCE inflation data.
+Watch next: Markets reopen Monday, December 28. Watch SPY above 735, SMH above 420, the chip export-control bill, and PCE inflation data.
