@@ -1,57 +1,6 @@
 {
-  "updated": "2026-12-24T21:34:54+00:00",
+  "updated": "2026-12-25T15:34:58+00:00",
   "entries": [
-    {
-      "session": "close",
-      "summary": "US equity markets are closed on Thursday, November 26, 2026 for Thanksgiving Day, so there is no new trading session and no desk call this run. Snapshot equity prices are unchanged from Wednesday's close (NVDA 149.30, SPY 716.70, QQQ 633.93, SMH 422.46).",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 149.3,
-          "chg_pct": -3.91
-        },
-        {
-          "sym": "SPY",
-          "price": 716.7,
-          "chg_pct": -0.29
-        },
-        {
-          "sym": "QQQ",
-          "price": 633.93,
-          "chg_pct": -0.65
-        },
-        {
-          "sym": "SMH",
-          "price": 422.46,
-          "chg_pct": -1.01
-        },
-        {
-          "sym": "AMD",
-          "price": 406.03,
-          "chg_pct": -1.75
-        },
-        {
-          "sym": "AVGO",
-          "price": 300.86,
-          "chg_pct": -0.07
-        },
-        {
-          "sym": "TSM",
-          "price": 342.34,
-          "chg_pct": -1.96
-        },
-        {
-          "sym": "^VIX",
-          "price": 26.8,
-          "chg_pct": -5.27
-        }
-      ],
-      "movers": "Market closed for the holiday; equity figures are Wednesday's closes carried forward. The VIX reading of 26.80 is not a trading-session move.",
-      "news": [],
-      "watch_next": "Markets reopen Friday, November 27 with an early close; the next full session is Monday, November 30. Watch whether NVDA holds 150, SMH 420 and the VIX stays below 30.",
-      "desk_call": null,
-      "at": "2026-11-26T21:40:37+00:00"
-    },
     {
       "session": "open",
       "summary": "US stocks rebounded in the first minutes of the shortened post-Thanksgiving session (market closes at 1 p.m. ET). Per the 15:40 UTC snapshot, SPY was 725.18 (+1.18%), QQQ 645.20 (+1.78%) and SMH 432.15 (+2.29%), with chips leading. AVGO gained 3.50% to 311.38, TSM 2.45% to 350.74 and AMD 2.44% to 415.92. NVDA lagged at 147.90 (-0.93%), and the VIX eased 2.05% to 26.25. CNBC attributes the move to a tech rally after a volatile week, and notes the S&P 500 remains in a correction from its October high.",
@@ -3475,6 +3424,57 @@
       "watch_next": "Markets are closed Friday, December 25. Next run is the Monday, December 28 open. Watch whether SPY holds above 735, whether SMH stays above 420, the chip export-control bill, and PCE inflation data.",
       "desk_call": null,
       "at": "2026-12-24T21:34:54+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "US markets are closed on Friday, December 25 for Christmas, so there is no new trading. The Yahoo Finance snapshot at about 9:34 a.m. Chicago repeats the December 24 early-close levels (SPY 740.23, QQQ 680.84, VIX 14.82). No desk call today.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 141.83,
+          "chg_pct": 0.72
+        },
+        {
+          "sym": "SPY",
+          "price": 740.23,
+          "chg_pct": 0.79
+        },
+        {
+          "sym": "QQQ",
+          "price": 680.84,
+          "chg_pct": 0.53
+        },
+        {
+          "sym": "SMH",
+          "price": 448.65,
+          "chg_pct": -0.67
+        },
+        {
+          "sym": "AMD",
+          "price": 481.1,
+          "chg_pct": -1.34
+        },
+        {
+          "sym": "AVGO",
+          "price": 398.38,
+          "chg_pct": -0.32
+        },
+        {
+          "sym": "TSM",
+          "price": 348.11,
+          "chg_pct": -0.5
+        },
+        {
+          "sym": "^VIX",
+          "price": 14.82,
+          "chg_pct": -5.48
+        }
+      ],
+      "movers": "No new moves; markets are closed.",
+      "news": [],
+      "watch_next": "Markets reopen Monday, December 28. Watch whether SPY holds above 735, whether SMH stays above 420, the chip export-control bill, and PCE inflation data.",
+      "desk_call": null,
+      "at": "2026-12-25T15:34:58+00:00"
     }
   ],
   "calls": [
