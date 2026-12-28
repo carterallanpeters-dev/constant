@@ -1,63 +1,6 @@
 {
-  "updated": "2026-12-25T21:34:42+00:00",
+  "updated": "2026-12-28T15:34:58+00:00",
   "entries": [
-    {
-      "session": "close",
-      "summary": "US markets closed early at 1 p.m. ET after a shortened post-Thanksgiving session, and the 21:40 UTC snapshot matches the final prices from the midday run. SPY finished at 728.32 (+1.62%), QQQ at 650.99 (+2.69%) and SMH at 440.06 (+4.17%), with semiconductors leading. AMD rose 4.56% to 424.54, AVGO 3.82% to 312.34 and TSM 3.21% to 353.34. NVDA lagged at 150.49 (+0.80%). The VIX fell 11.16% to 23.81 from Wednesday's close. Percent changes are measured from Wednesday's close because Thursday was a holiday.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 150.49,
-          "chg_pct": 0.8
-        },
-        {
-          "sym": "SPY",
-          "price": 728.32,
-          "chg_pct": 1.62
-        },
-        {
-          "sym": "QQQ",
-          "price": 650.99,
-          "chg_pct": 2.69
-        },
-        {
-          "sym": "SMH",
-          "price": 440.06,
-          "chg_pct": 4.17
-        },
-        {
-          "sym": "AMD",
-          "price": 424.54,
-          "chg_pct": 4.56
-        },
-        {
-          "sym": "AVGO",
-          "price": 312.34,
-          "chg_pct": 3.82
-        },
-        {
-          "sym": "TSM",
-          "price": 353.34,
-          "chg_pct": 3.21
-        },
-        {
-          "sym": "^VIX",
-          "price": 23.81,
-          "chg_pct": -11.16
-        }
-      ],
-      "movers": "AMD (+4.56%) and SMH (+4.17%) led, with AVGO and TSM also strong. NVDA (+0.80%) again lagged the semiconductor group. A search for a Friday-specific market wrap returned only Wednesday coverage, so the desk does not assign a verified cause to today's rally.",
-      "news": [
-        {
-          "title": "Tech stocks sink but close well off the lows (Nov 25 context; not a Nov 27 wrap)",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html"
-        }
-      ],
-      "watch_next": "Next full session is Monday, November 30. Watch whether SPY holds above 725 and SMH above 435, whether NVDA's lag versus SMH persists, and whether the VIX stays below 30. Broadcom earnings are reported for December 9 (from search results, not independently confirmed).",
-      "desk_call": null,
-      "at": "2026-11-27T21:40:46+00:00"
-    },
     {
       "session": "open",
       "summary": "US stocks opened the first full December-eve session higher. Per the 15:40 UTC snapshot, SPY was 731.49 (+0.44%), QQQ 656.63 (+0.87%) and SMH 447.65 (+1.72%), with chips leading. AVGO gained 3.65% to 323.74 and TSM 3.60% to 366.05, while AMD rose 1.05% to 428.98. NVDA again lagged, at 148.77 (-1.14%). The VIX eased 1.76% to 23.39. A same-day news search returned no verified coverage of today's session, so the desk assigns no cause to the moves.",
@@ -3453,6 +3396,68 @@
       "watch_next": "Markets reopen Monday, December 28. Watch whether SPY holds above 735, whether SMH stays above 420, the chip export-control bill, and PCE inflation data.",
       "desk_call": null,
       "at": "2026-12-25T21:34:42+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "US stocks opened lower on Monday, December 28, after the holiday break. SPY traded at 737.14 (-0.42%) and QQQ at 676.08 (-0.70%) at about 9:34 a.m. Chicago. The VIX rose 8.64% to 16.10. Chip names led the decline: AMD -1.53%, NVDA -1.45%, TSM -1.07% and SMH -0.63%. Press reports tie the weakness to a bill tightening AI chip exports to China, plus U.S. strikes on Cuba.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 139.78,
+          "chg_pct": -1.45
+        },
+        {
+          "sym": "SPY",
+          "price": 737.14,
+          "chg_pct": -0.42
+        },
+        {
+          "sym": "QQQ",
+          "price": 676.08,
+          "chg_pct": -0.7
+        },
+        {
+          "sym": "SMH",
+          "price": 445.83,
+          "chg_pct": -0.63
+        },
+        {
+          "sym": "AMD",
+          "price": 473.76,
+          "chg_pct": -1.53
+        },
+        {
+          "sym": "AVGO",
+          "price": 396.37,
+          "chg_pct": -0.5
+        },
+        {
+          "sym": "TSM",
+          "price": 344.39,
+          "chg_pct": -1.07
+        },
+        {
+          "sym": "^VIX",
+          "price": 16.1,
+          "chg_pct": 8.64
+        }
+      ],
+      "movers": "The VIX (+8.64%) and AMD (-1.53%) moved most, followed by NVDA (-1.45%). Chip names fell more than the broad market, consistent with the export-bill headlines.",
+      "news": [
+        {
+          "title": "Stocks fall after U.S. strikes Cuba; semiconductor names extend losses: Live updates",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+        }
+      ],
+      "watch_next": "Watch whether SPY holds above 735 and SMH above 420, further details on the chip export bill (reported to become law around Jan. 2; sources differ on wording), Cuba headlines, and whether the VIX stays above 16.",
+      "desk_call": null,
+      "at": "2026-12-28T15:34:58+00:00"
     }
   ],
   "calls": [

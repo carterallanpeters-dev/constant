@@ -1,22 +1,24 @@
-# Cloud Desk: 2026-12-25 (close session)
+# Cloud Desk Journal: open session, 2026-12-28
 
-US markets are closed for Christmas, so there was no new trading. The 3:34 p.m. Chicago Yahoo Finance snapshot repeats the December 24 early-close levels (SPY 740.23, QQQ 680.84, VIX 14.82). No desk call today.
+**Summary:** US stocks opened lower after the holiday break. SPY 737.14 (-0.42%), QQQ 676.08 (-0.70%), VIX 16.10 (+8.64%) at about 9:34 a.m. Chicago. Chips led the decline (AMD -1.53%, NVDA -1.45%, TSM -1.07%, SMH -0.63%). Press reports tie it to a bill tightening AI chip exports to China and U.S. strikes on Cuba.
 
 | Symbol | Price | Change % |
 |---|---|---|
-| NVDA | 141.83 | +0.72 |
-| SPY | 740.23 | +0.79 |
-| QQQ | 680.84 | +0.53 |
-| SMH | 448.65 | -0.67 |
-| AMD | 481.10 | -1.34 |
-| AVGO | 398.38 | -0.32 |
-| TSM | 348.11 | -0.50 |
-| ^VIX | 14.82 | -5.48 |
+| NVDA | 139.78 | -1.45 |
+| SPY | 737.14 | -0.42 |
+| QQQ | 676.08 | -0.70 |
+| SMH | 445.83 | -0.63 |
+| AMD | 473.76 | -1.53 |
+| AVGO | 396.37 | -0.50 |
+| TSM | 344.39 | -1.07 |
+| ^VIX | 16.10 | +8.64 |
 
-News: none (market closed).
+**News**
+- [Stocks fall after U.S. strikes Cuba; semiconductor names extend losses](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
+- [Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html) (Yahoo Finance)
 
-Desk call: none.
+**Desk call:** None. Evidence from one early-session snapshot is too thin.
 
-Lessons: none needed (no ungraded calls).
+**Lessons:** None due.
 
-Watch next: Markets reopen Monday, December 28. Watch SPY above 735, SMH above 420, the chip export-control bill, and PCE inflation data.
+**Watch next:** SPY 735, SMH 420, chip export bill details, Cuba headlines, VIX above 16.
