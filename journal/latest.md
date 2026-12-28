@@ -1,24 +1,26 @@
-# Cloud Desk Journal: midday, 2026-12-28
+# Cloud Desk Journal — 2026-12-28 (close)
 
-**Summary:** US stocks stayed lower at midday, though losses narrowed from the open. At about 12:34 p.m. Chicago, SPY was 738.27 (-0.26%), QQQ 677.30 (-0.52%), VIX 15.83 (+6.82%, below the morning's 16.10). Chip names stayed weak (AMD -1.65%, NVDA -0.97%, TSM -0.88%, SMH -0.47%); AVGO was +0.64%. Press reports tie the weakness to the China AI chip export bill becoming law without a signature, plus U.S. strikes on Cuba.
+**Summary:** US stocks finished Monday modestly lower; at about 3:34 p.m. Chicago SPY was 738.58 (-0.22%) and QQQ 678.67 (-0.32%). Chips recovered from morning losses (SMH +0.72%, AVGO +1.44%, AMD +0.63%), NVDA flat. VIX 15.43 (+4.12%), below the 16.10 open. Earlier weakness was tied to the China AI chip export bill becoming law without a signature and U.S. strikes on Cuba. Sources disagree on official index closes, so none are cited.
 
-| Symbol | Price | Change % |
+| Symbol | Price | Change |
 |---|---|---|
-| NVDA | 140.46 | -0.97 |
-| SPY | 738.27 | -0.26 |
-| QQQ | 677.30 | -0.52 |
-| SMH | 446.52 | -0.47 |
-| AMD | 473.14 | -1.65 |
-| AVGO | 400.93 | +0.64 |
-| TSM | 345.05 | -0.88 |
-| ^VIX | 15.83 | +6.82 |
+| NVDA | 141.85 | +0.01% |
+| SPY | 738.58 | -0.22% |
+| QQQ | 678.67 | -0.32% |
+| SMH | 451.88 | +0.72% |
+| AMD | 484.13 | +0.63% |
+| AVGO | 404.12 | +1.44% |
+| TSM | 348.03 | -0.02% |
+| ^VIX | 15.43 | +4.12% |
 
-**News**
-- [Stock market today: Live updates](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
-- [Chip stocks fall as Trump lets AI chip export limits on China become law](https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html) (Yahoo Finance)
+**Movers:** AVGO and the VIX moved most; chips reversed from morning losses.
+
+**News:**
+- [CNBC: Stock market news for Dec. 28, 2026](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)
+- [Yahoo Finance: Dow, S&P 500, Nasdaq slip on chip curb concerns and Cuba](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html)
+
+**Watch next:** SPY above 735, SMH above 420, VIX below 15, China's response to the export bill, Cuba headlines, PCE data.
 
 **Desk call:** None this run.
 
-**Lessons:** None needed; no calls awaiting lessons.
-
-**Watch next:** SPY above 735, SMH above 420, VIX back below 16, China's response to the export bill, PCE data.
+**Lessons:** None needed (no ungraded calls).
