@@ -1,24 +1,24 @@
-# Cloud Desk Journal: open session, 2026-12-28
+# Cloud Desk Journal: midday, 2026-12-28
 
-**Summary:** US stocks opened lower after the holiday break. SPY 737.14 (-0.42%), QQQ 676.08 (-0.70%), VIX 16.10 (+8.64%) at about 9:34 a.m. Chicago. Chips led the decline (AMD -1.53%, NVDA -1.45%, TSM -1.07%, SMH -0.63%). Press reports tie it to a bill tightening AI chip exports to China and U.S. strikes on Cuba.
+**Summary:** US stocks stayed lower at midday, though losses narrowed from the open. At about 12:34 p.m. Chicago, SPY was 738.27 (-0.26%), QQQ 677.30 (-0.52%), VIX 15.83 (+6.82%, below the morning's 16.10). Chip names stayed weak (AMD -1.65%, NVDA -0.97%, TSM -0.88%, SMH -0.47%); AVGO was +0.64%. Press reports tie the weakness to the China AI chip export bill becoming law without a signature, plus U.S. strikes on Cuba.
 
 | Symbol | Price | Change % |
 |---|---|---|
-| NVDA | 139.78 | -1.45 |
-| SPY | 737.14 | -0.42 |
-| QQQ | 676.08 | -0.70 |
-| SMH | 445.83 | -0.63 |
-| AMD | 473.76 | -1.53 |
-| AVGO | 396.37 | -0.50 |
-| TSM | 344.39 | -1.07 |
-| ^VIX | 16.10 | +8.64 |
+| NVDA | 140.46 | -0.97 |
+| SPY | 738.27 | -0.26 |
+| QQQ | 677.30 | -0.52 |
+| SMH | 446.52 | -0.47 |
+| AMD | 473.14 | -1.65 |
+| AVGO | 400.93 | +0.64 |
+| TSM | 345.05 | -0.88 |
+| ^VIX | 15.83 | +6.82 |
 
 **News**
-- [Stocks fall after U.S. strikes Cuba; semiconductor names extend losses](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
-- [Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html) (Yahoo Finance)
+- [Stock market today: Live updates](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
+- [Chip stocks fall as Trump lets AI chip export limits on China become law](https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html) (Yahoo Finance)
 
-**Desk call:** None. Evidence from one early-session snapshot is too thin.
+**Desk call:** None this run.
 
-**Lessons:** None due.
+**Lessons:** None needed; no calls awaiting lessons.
 
-**Watch next:** SPY 735, SMH 420, chip export bill details, Cuba headlines, VIX above 16.
+**Watch next:** SPY above 735, SMH above 420, VIX back below 16, China's response to the export bill, PCE data.
