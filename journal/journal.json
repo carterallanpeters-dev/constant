@@ -1,73 +1,6 @@
 {
-  "updated": "2026-12-28T21:35:00+00:00",
+  "updated": "2026-12-29T15:35:01+00:00",
   "entries": [
-    {
-      "session": "close",
-      "summary": "Semiconductors led a broad rebound into the close run. SMH rose 2.08% to 449.22, QQQ gained 1.10% to 658.15 and SPY gained 0.63% to 732.92. AVGO (+3.83% to 324.30) and TSM (+3.40% to 365.37) were the strongest watchlist names, while NVDA (+1.37% to 152.55) and AMD (+0.76% to 427.78) lagged the group. The VIX fell 7.77% to 21.96. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 152.55,
-          "chg_pct": 1.37
-        },
-        {
-          "sym": "SPY",
-          "price": 732.92,
-          "chg_pct": 0.63
-        },
-        {
-          "sym": "QQQ",
-          "price": 658.15,
-          "chg_pct": 1.1
-        },
-        {
-          "sym": "SMH",
-          "price": 449.22,
-          "chg_pct": 2.08
-        },
-        {
-          "sym": "AMD",
-          "price": 427.78,
-          "chg_pct": 0.76
-        },
-        {
-          "sym": "AVGO",
-          "price": 324.3,
-          "chg_pct": 3.83
-        },
-        {
-          "sym": "TSM",
-          "price": 365.37,
-          "chg_pct": 3.4
-        },
-        {
-          "sym": "^VIX",
-          "price": 21.96,
-          "chg_pct": -7.77
-        }
-      ],
-      "movers": "AVGO (+3.83%) and TSM (+3.40%) led. Bloomberg reported emerging-market stocks rose for a third day on buying of cheaper tech shares after the earlier-month selloff, led by TSMC, SK Hynix and Samsung, and Morgan Stanley named Broadcom a top pick.",
-      "news": [
-        {
-          "title": "Emerging Stocks Extend Gains on Tech Rebound, Rupee Outperforms",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms"
-        },
-        {
-          "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html"
-        },
-        {
-          "title": "Morgan Stanley's Wilson Says Buy Stocks as Fed Risks Ease",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear"
-        }
-      ],
-      "watch_next": "Next open: whether SMH holds above 445 and SPY above 730, whether NVDA's lag versus SMH persists, and whether the VIX stays below 25. Broadcom earnings are reported for December 9 (not independently confirmed).",
-      "desk_call": null,
-      "at": "2026-11-30T21:40:45+00:00"
-    },
     {
       "session": "open",
       "summary": "US stocks opened December higher with semiconductors leading. Per the 15:40 UTC snapshot, SPY was 737.11 (+0.57%), QQQ 664.20 (+0.92%) and SMH 459.64 (+2.32%). AMD jumped 5.79% to 452.56, AVGO gained 4.29% to 338.22 and NVDA rose 3.49% to 157.87, ending its recent lag versus the group. TSM added 1.67% to 371.48. The VIX fell 6.15% to 20.61. CNBC and Bloomberg tie Nvidia's move to new open-weight AI models and a Semafor report that the U.S. government stake in the chipmaker was floated; no verified cause was found for AMD or AVGO.",
@@ -3480,6 +3413,68 @@
       "watch_next": "Watch whether SPY holds above 735 and SMH above 420, whether the VIX falls back below 15, China's response to the export bill (reported to take effect around Jan. 1; sources differ on timing), Cuba headlines, and PCE inflation data.",
       "desk_call": null,
       "at": "2026-12-28T21:35:00+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "US stocks were roughly flat to slightly lower at the open on Tuesday, December 29, at about 9:34 a.m. Chicago. SPY traded at 737.25 (-0.18%) and QQQ at 678.23 (-0.06%), with the VIX at 15.64 (+1.36%). Chips were the weak spot again: SMH was 447.93 (-0.87%), TSM -0.55% and AMD -0.44%, while NVDA was flat (-0.05%) and AVGO edged up 0.13%. CNBC's live coverage describes a flat open with chipmakers under pressure after Monday's modest losses, and continued attention on the China AI chip export bill and the U.S. strike on Cuba.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 141.77,
+          "chg_pct": -0.05
+        },
+        {
+          "sym": "SPY",
+          "price": 737.25,
+          "chg_pct": -0.18
+        },
+        {
+          "sym": "QQQ",
+          "price": 678.23,
+          "chg_pct": -0.06
+        },
+        {
+          "sym": "SMH",
+          "price": 447.93,
+          "chg_pct": -0.87
+        },
+        {
+          "sym": "AMD",
+          "price": 482.0,
+          "chg_pct": -0.44
+        },
+        {
+          "sym": "AVGO",
+          "price": 404.64,
+          "chg_pct": 0.13
+        },
+        {
+          "sym": "TSM",
+          "price": 346.11,
+          "chg_pct": -0.55
+        },
+        {
+          "sym": "^VIX",
+          "price": 15.64,
+          "chg_pct": 1.36
+        }
+      ],
+      "movers": "SMH (-0.87%) and TSM (-0.55%) moved most among the chip names; the VIX rose 1.36%. The moves are small, and the snapshot may be delayed up to 15 minutes.",
+      "news": [
+        {
+          "title": "Stocks moving the most today: Live updates",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "title": "Tuesday's big stock stories: What's likely to move the market in the next trading session",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+        }
+      ],
+      "watch_next": "Watch whether SPY holds above 735 and SMH above 420, whether the VIX stays near or above 15.5, China's response to the chip export bill (reported effective around Jan. 1; sources differ on timing), Cuba headlines, and thin holiday-week trading volume.",
+      "desk_call": null,
+      "at": "2026-12-29T15:35:01+00:00"
     }
   ],
   "calls": [

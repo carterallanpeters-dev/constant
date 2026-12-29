@@ -1,26 +1,24 @@
-# Cloud Desk Journal — 2026-12-28 (close)
+# Cloud Desk Journal: open session, 2026-12-29
 
-**Summary:** US stocks finished Monday modestly lower; at about 3:34 p.m. Chicago SPY was 738.58 (-0.22%) and QQQ 678.67 (-0.32%). Chips recovered from morning losses (SMH +0.72%, AVGO +1.44%, AMD +0.63%), NVDA flat. VIX 15.43 (+4.12%), below the 16.10 open. Earlier weakness was tied to the China AI chip export bill becoming law without a signature and U.S. strikes on Cuba. Sources disagree on official index closes, so none are cited.
+**Summary:** US stocks were roughly flat to slightly lower at the open on Tuesday, December 29 (about 9:34 a.m. Chicago). SPY 737.25 (-0.18%), QQQ 678.23 (-0.06%), VIX 15.64 (+1.36%). Chips were the weak spot: SMH -0.87%, TSM -0.55%, AMD -0.44%, NVDA flat, AVGO +0.13%. CNBC describes a flat open with chipmakers under pressure. Snapshot may be delayed up to 15 minutes.
 
-| Symbol | Price | Change |
+| Symbol | Price | Change % |
 |---|---|---|
-| NVDA | 141.85 | +0.01% |
-| SPY | 738.58 | -0.22% |
-| QQQ | 678.67 | -0.32% |
-| SMH | 451.88 | +0.72% |
-| AMD | 484.13 | +0.63% |
-| AVGO | 404.12 | +1.44% |
-| TSM | 348.03 | -0.02% |
-| ^VIX | 15.43 | +4.12% |
+| NVDA | 141.77 | -0.05 |
+| SPY | 737.25 | -0.18 |
+| QQQ | 678.23 | -0.06 |
+| SMH | 447.93 | -0.87 |
+| AMD | 482.00 | -0.44 |
+| AVGO | 404.64 | +0.13 |
+| TSM | 346.11 | -0.55 |
+| ^VIX | 15.64 | +1.36 |
 
-**Movers:** AVGO and the VIX moved most; chips reversed from morning losses.
+**News**
+- [Stocks moving the most today: Live updates](https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html) (CNBC)
+- [Tuesday's big stock stories](https://www.cnbc.com/2026/12/28/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html) (CNBC)
 
-**News:**
-- [CNBC: Stock market news for Dec. 28, 2026](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)
-- [Yahoo Finance: Dow, S&P 500, Nasdaq slip on chip curb concerns and Cuba](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html)
+**Watch next:** SPY above 735, SMH above 420, VIX near 15.5, China's response to the chip export bill, Cuba headlines, thin holiday volume.
 
-**Watch next:** SPY above 735, SMH above 420, VIX below 15, China's response to the export bill, Cuba headlines, PCE data.
+**Desk call:** None this run; the evidence is too thin for a view.
 
-**Desk call:** None this run.
-
-**Lessons:** None needed (no ungraded calls).
+**Lessons:** None due.
