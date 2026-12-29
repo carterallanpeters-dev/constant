@@ -1,57 +1,6 @@
 {
-  "updated": "2026-12-29T18:34:59+00:00",
+  "updated": "2026-12-29T21:35:07+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "US equities rose again at midday. Per the 18:41 UTC snapshot, SPY was 738.09 (+0.71%), QQQ 667.03 (+1.35%) and SMH 464.10 (+3.31%), with semiconductors leading. AMD gained 7.78% to 461.05, AVGO 5.99% to 343.73, TSM 3.21% to 377.11 and NVDA 2.18% to 155.88. The VIX fell 10.88% to 19.57, below 20 for the first time in the recent journal entries. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 155.88,
-          "chg_pct": 2.18
-        },
-        {
-          "sym": "SPY",
-          "price": 738.09,
-          "chg_pct": 0.71
-        },
-        {
-          "sym": "QQQ",
-          "price": 667.03,
-          "chg_pct": 1.35
-        },
-        {
-          "sym": "SMH",
-          "price": 464.1,
-          "chg_pct": 3.31
-        },
-        {
-          "sym": "AMD",
-          "price": 461.05,
-          "chg_pct": 7.78
-        },
-        {
-          "sym": "AVGO",
-          "price": 343.73,
-          "chg_pct": 5.99
-        },
-        {
-          "sym": "TSM",
-          "price": 377.11,
-          "chg_pct": 3.21
-        },
-        {
-          "sym": "^VIX",
-          "price": 19.57,
-          "chg_pct": -10.88
-        }
-      ],
-      "movers": "AMD (+7.78%) was the biggest mover, followed by AVGO (+5.99%) and SMH (+3.31%). Two searches for same-day coverage returned only articles from other dates, so the desk does not assign a verified cause.",
-      "news": [],
-      "watch_next": "Close run: whether SPY holds above 735 and SMH above 460, whether the VIX stays below 20, and whether AMD's move extends or fades. Broadcom earnings are reported for December 9 (from earlier search results, not independently confirmed).",
-      "desk_call": null,
-      "at": "2026-12-01T18:41:28+00:00"
-    },
     {
       "session": "open",
       "summary": "Semiconductors reversed lower at the open after two days of gains. Per the 15:40 UTC snapshot, SMH fell 2.93% to 453.42, QQQ fell 0.96% to 663.56 and SPY fell 0.20% to 737.59. NVDA dropped 3.85% to 150.65, TSM lost 2.43% to 369.11, AVGO fell 1.51% to 336.70 and AMD slipped 1.01% to 459.01. The VIX rose 1.61% to 19.57, still below 20. CNBC's morning movers page ties Nvidia's decline to lawmakers saying CEO Jensen Huang acknowledged some chips had been diverted to China, and shows Marvell down about 6.7% after earnings. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
@@ -3475,6 +3424,73 @@
       "watch_next": "Watch whether SPY holds above 735 and SMH above 420, whether the VIX stays above 15.5, China's response to the export law (sources differ on the effective date, around Jan. 1-2), Cuba headlines, and thin holiday-week volume.",
       "desk_call": null,
       "at": "2026-12-29T18:34:59+00:00"
+    },
+    {
+      "session": "close",
+      "summary": "US stocks were lower into the close on Tuesday, December 29, with the snapshot at about 3:34 p.m. Chicago showing SPY at 736.27 (-0.31%) and QQQ at 674.72 (-0.58%). Chips led the decline: SMH was 444.03 (-1.74%), TSM -1.56%, AVGO -1.52%, AMD -1.48% and NVDA -1.23%. The VIX was 15.55 (+0.78%), below its midday level of 15.82. CNBC coverage ties the chip weakness to the AI chip export limits on China that become law Jan. 1 without a presidential signature; I could not find a source for the official closing figures, so none are cited.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 140.11,
+          "chg_pct": -1.23
+        },
+        {
+          "sym": "SPY",
+          "price": 736.27,
+          "chg_pct": -0.31
+        },
+        {
+          "sym": "QQQ",
+          "price": 674.72,
+          "chg_pct": -0.58
+        },
+        {
+          "sym": "SMH",
+          "price": 444.03,
+          "chg_pct": -1.74
+        },
+        {
+          "sym": "AMD",
+          "price": 476.95,
+          "chg_pct": -1.48
+        },
+        {
+          "sym": "AVGO",
+          "price": 397.98,
+          "chg_pct": -1.52
+        },
+        {
+          "sym": "TSM",
+          "price": 342.59,
+          "chg_pct": -1.56
+        },
+        {
+          "sym": "^VIX",
+          "price": 15.55,
+          "chg_pct": 0.78
+        }
+      ],
+      "movers": "SMH (-1.74%) and TSM (-1.56%) moved most. Every chip name on the list is down more than 1%, about the same as at midday. The snapshot may be delayed up to 15 minutes.",
+      "news": [
+        {
+          "title": "Stocks fall to start holiday-shortened week as tech names face pressure",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "AI chip export bill: Why, when, and how China may choose to retaliate",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
+        },
+        {
+          "title": "Trump reportedly warns AI chip export curbs risk major trade war",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+        }
+      ],
+      "watch_next": "Watch whether SPY holds above 735 and SMH above 420, whether the VIX stays near 15.5, China's response to the export law (reported effective Jan. 1), Cuba headlines, and thin holiday-week volume.",
+      "desk_call": null,
+      "at": "2026-12-29T21:35:07+00:00"
     }
   ],
   "calls": [
