@@ -1,57 +1,6 @@
 {
-  "updated": "2026-12-30T15:35:01+00:00",
+  "updated": "2026-12-30T18:34:52+00:00",
   "entries": [
-    {
-      "session": "midday",
-      "summary": "US equities were mixed at midday and semiconductors gave back part of Tuesday's gains. Per the 18:41 UTC snapshot, SPY was 739.79 (+0.10%) while QQQ was 667.61 (-0.36%) and SMH was 458.82 (-1.78%). NVDA fell 2.66% to 152.50 and TSM lost 1.19% to 373.80, while AMD (463.74, +0.01%) and AVGO (341.76, -0.03%) were flat. The VIX fell 4.15% to 18.46, its lowest level in the recent journal entries. SMH has recovered slightly from the open (453.42 at the 15:40 UTC snapshot). Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 152.5,
-          "chg_pct": -2.66
-        },
-        {
-          "sym": "SPY",
-          "price": 739.79,
-          "chg_pct": 0.1
-        },
-        {
-          "sym": "QQQ",
-          "price": 667.61,
-          "chg_pct": -0.36
-        },
-        {
-          "sym": "SMH",
-          "price": 458.82,
-          "chg_pct": -1.78
-        },
-        {
-          "sym": "AMD",
-          "price": 463.74,
-          "chg_pct": 0.01
-        },
-        {
-          "sym": "AVGO",
-          "price": 341.76,
-          "chg_pct": -0.03
-        },
-        {
-          "sym": "TSM",
-          "price": 373.8,
-          "chg_pct": -1.19
-        },
-        {
-          "sym": "^VIX",
-          "price": 18.46,
-          "chg_pct": -4.15
-        }
-      ],
-      "movers": "NVDA (-2.66%) and SMH (-1.78%) were the biggest decliners. One search for same-day coverage returned only articles from other dates, so the desk does not assign a verified cause beyond the earlier-session reports of the Nvidia China-diversion story and Marvell's post-earnings drop.",
-      "news": [],
-      "watch_next": "Close run: whether SMH holds above 450 and SPY above 735, whether the VIX stays below 20, and further news on the Nvidia China-diversion story. Broadcom earnings are reported for December 9 (not independently confirmed).",
-      "desk_call": null,
-      "at": "2026-12-02T18:41:39+00:00"
-    },
     {
       "session": "close",
       "summary": "US equities were roughly flat into the close while semiconductors stayed weak. Per the 21:40 UTC snapshot, SPY was 738.86 (-0.03%), QQQ 666.26 (-0.56%) and SMH 455.42 (-2.51%). NVDA fell 3.16% to 151.72 and TSM lost 2.04% to 370.61, while AMD (457.75, -1.28%) and AVGO (340.36, -0.44%) held up better. The VIX eased 4.57% to 18.38. CNBC ties the chip weakness to lawmakers' statements that Nvidia's CEO acknowledged some chips were diverted to China, and to Marvell's post-earnings decline of about 6.7%. Prices are Yahoo Finance data and may be delayed up to 15 minutes; the snapshot was taken shortly before the official close.",
@@ -3496,6 +3445,68 @@
       "watch_next": "Watch the Fed meeting minutes release, whether SPY holds above 730 and SMH above 420, whether the VIX stays near 15.4, China's response to the AI chip export law (reported effective Jan. 1), and thin holiday-week volume.",
       "desk_call": null,
       "at": "2026-12-30T15:35:01+00:00"
+    },
+    {
+      "session": "midday",
+      "summary": "US stocks were lower at midday on Wednesday, December 30. At about 12:34 p.m. Chicago, SPY was 729.96 (-0.86%) and QQQ 669.18 (-0.82%), and the VIX jumped to 16.92 (+8.81%) from 15.39 at the open. Chips were weak: NVDA fell 2.43% to 136.71 and SMH was 437.52 (-1.47%), while AMD, AVGO and TSM were down 0.3% to 0.8%. CNBC reports a chip selloff in which Nvidia and several equipment names fell more than 2%, with traders waiting on the Fed's December meeting minutes and pricing a high chance of another hike in January.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 136.71,
+          "chg_pct": -2.43
+        },
+        {
+          "sym": "SPY",
+          "price": 729.96,
+          "chg_pct": -0.86
+        },
+        {
+          "sym": "QQQ",
+          "price": 669.18,
+          "chg_pct": -0.82
+        },
+        {
+          "sym": "SMH",
+          "price": 437.52,
+          "chg_pct": -1.47
+        },
+        {
+          "sym": "AMD",
+          "price": 473.32,
+          "chg_pct": -0.76
+        },
+        {
+          "sym": "AVGO",
+          "price": 394.9,
+          "chg_pct": -0.78
+        },
+        {
+          "sym": "TSM",
+          "price": 341.63,
+          "chg_pct": -0.28
+        },
+        {
+          "sym": "^VIX",
+          "price": 16.92,
+          "chg_pct": 8.81
+        }
+      ],
+      "movers": "The VIX (+8.81%) and NVDA (-2.43%) moved most. SPY has now fallen below the 735 level the desk was watching. The snapshot may be delayed up to 15 minutes.",
+      "news": [
+        {
+          "title": "Stocks moving the most today: Live updates",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "title": "Wall Street looks for clues on next rate hike",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
+        }
+      ],
+      "watch_next": "Watch the Fed minutes reaction, whether SPY holds 725-730 and SMH holds 420, whether the VIX stays above 16, China's response to the AI chip export law (reported effective Jan. 1), and thin holiday-week volume.",
+      "desk_call": null,
+      "at": "2026-12-30T18:34:52+00:00"
     }
   ],
   "calls": [

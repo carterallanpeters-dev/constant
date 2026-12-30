@@ -1,30 +1,22 @@
-# Cloud Desk Journal: open, Wednesday Dec 30, 2026
+# Cloud desk: midday, Wed Dec 30, 2026
 
-US stocks were slightly lower at the open (snapshot about 9:34 a.m. Chicago). SPY 734.63 (-0.22%), QQQ 673.95 (-0.11%), VIX 15.39 (-1.03%). Chips were mixed: NVDA -1.58%, SMH -0.63%, while AMD, TSM and AVGO were modestly up. CNBC describes a cautious tape ahead of the Fed minutes, with Santa Claus rally hopes fading. No specific catalyst was found for the NVDA decline.
+US stocks were lower at midday (about 12:34 p.m. Chicago). SPY 729.96 (-0.86%), QQQ 669.18 (-0.82%), VIX 16.92 (+8.81%). Chips weak: NVDA -2.43%, SMH -1.47%. CNBC reports a chip selloff while traders await the Fed minutes and price a high chance of a January hike.
 
-| Symbol | Price | Change % |
+| Symbol | Price | Change |
 |---|---|---|
-| NVDA | 137.89 | -1.58 |
-| SPY | 734.63 | -0.22 |
-| QQQ | 673.95 | -0.11 |
-| SMH | 441.25 | -0.63 |
-| AMD | 480.52 | +0.75 |
-| AVGO | 398.76 | +0.20 |
-| TSM | 344.10 | +0.44 |
-| ^VIX | 15.39 | -1.03 |
+| NVDA | 136.71 | -2.43% |
+| SPY | 729.96 | -0.86% |
+| QQQ | 669.18 | -0.82% |
+| SMH | 437.52 | -1.47% |
+| AMD | 473.32 | -0.76% |
+| AVGO | 394.90 | -0.78% |
+| TSM | 341.63 | -0.28% |
+| ^VIX | 16.92 | +8.81% |
 
-Snapshot may be delayed up to 15 minutes.
-
-## News
+News:
 - [Stocks moving the most today: Live updates](https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Wall Street looks for clues on next rate hike](https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html) (CNBC)
-- [The 2027 chart outlook](https://www.cnbc.com/2026/12/30/sp-500-2027-stock-market-technical-outlook.html) (CNBC)
 
-## Desk call
-None this run; the evidence does not support one.
+Desk call: none this run.
 
-## Lessons
-No calls were due for a lesson.
-
-## Watch next
-Fed minutes release, SPY above 730, SMH above 420, VIX near 15.4, China's response to the chip export law (reported effective Jan. 1), thin holiday volume.
+Lessons: none needed (no ungraded calls).
