@@ -1,26 +1,26 @@
-# Cloud Desk Journal: midday, Thursday Dec 31, 2026
+# Cloud desk journal: close, Thursday Dec 31, 2026
 
-**Summary:** US stocks fell further at midday on the last trading day of 2026. At about 12:34 p.m. Chicago, SPY was 721.28 (-1.14%) and QQQ 660.10 (-1.42%), and the VIX jumped to 19.25 (+14.45%), up from 17.66 at the open. Chips stayed weak: AMD -2.07%, NVDA -1.54%, AVGO -1.42%, SMH -1.67%, TSM -0.97%. Yahoo Finance's live blog links the weakness to a jump in oil prices; the cause was not verified beyond that headline.
+**Summary:** US stocks ended 2026 lower. At about 3:34 p.m. Chicago, SPY was 723.41 (-0.85%), QQQ 662.52 (-1.06%) and the VIX 17.69 (+5.17%), below the midday high of 19.25. Chips fell with the market. Invezz reported the Dow closed 447 points (0.90%) lower and the S&P 500 fell 0.88% to 7,266.93.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 134.57 | -1.54% |
-| SPY | 721.28 | -1.14% |
-| QQQ | 660.10 | -1.42% |
-| SMH | 429.84 | -1.67% |
-| AMD | 463.28 | -2.07% |
-| AVGO | 388.10 | -1.42% |
-| TSM | 338.06 | -0.97% |
-| ^VIX | 19.25 | +14.45% |
+| NVDA | 134.85 | -1.33% |
+| SPY | 723.41 | -0.85% |
+| QQQ | 662.52 | -1.06% |
+| SMH | 431.04 | -1.40% |
+| AMD | 466.37 | -1.41% |
+| AVGO | 386.85 | -1.74% |
+| TSM | 339.09 | -0.67% |
+| ^VIX | 17.69 | +5.17% |
 
-Snapshot may be delayed up to 15 minutes.
+**Movers:** AVGO (-1.74%) and AMD (-1.41%) fell most; the VIX rose 5.17%. Snapshot may be delayed up to 15 minutes.
 
 **News**
-- [Stock market today: Dow, S&P 500, Nasdaq fall as oil jumps in 2026's final trading day](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html) (Yahoo Finance)
-- [Wall Street's last test of 2026](https://cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html) (CNBC)
+- [Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note](https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/) (Invezz)
+- [Dow Slides 441 Points in Final Session of 2026](https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today) (Kiplinger)
 
 **Desk call:** None this run.
 
-**Lessons:** No calls needed a lesson.
+**Lessons:** No calls needed lessons.
 
-**Watch next:** Markets closed Jan. 1; next run Monday Jan. 4. Watch the year-end close, SPY near 720, SMH near 420, VIX above 19, oil, China's response to the AI chip export law, and thin volume.
+**Watch next:** Markets closed Jan. 1; next run Monday Jan. 4. SPY 720, SMH 420, VIX below 17, oil, China's response to the AI chip export law, volume after the holiday.

@@ -1,63 +1,6 @@
 {
-  "updated": "2026-12-31T18:34:57+00:00",
+  "updated": "2026-12-31T21:34:55+00:00",
   "entries": [
-    {
-      "session": "close",
-      "summary": "US equities finished the day slightly higher with semiconductors rebounding strongly. Per the 21:40 UTC snapshot, SPY was 739.18 (+0.04%) and QQQ 672.16 (+0.89%), while SMH rose 3.02% to 469.17, recovering most of Wednesday's 2.51% drop. AMD led at 490.43 (+7.14%), with AVGO at 344.08 (+1.09%) and TSM at 376.05 (+1.47%). NVDA stayed the laggard at 150.57 (-0.76%). The VIX was 18.46 (+0.44%), below 20. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 150.57,
-          "chg_pct": -0.76
-        },
-        {
-          "sym": "SPY",
-          "price": 739.18,
-          "chg_pct": 0.04
-        },
-        {
-          "sym": "QQQ",
-          "price": 672.16,
-          "chg_pct": 0.89
-        },
-        {
-          "sym": "SMH",
-          "price": 469.17,
-          "chg_pct": 3.02
-        },
-        {
-          "sym": "AMD",
-          "price": 490.43,
-          "chg_pct": 7.14
-        },
-        {
-          "sym": "AVGO",
-          "price": 344.08,
-          "chg_pct": 1.09
-        },
-        {
-          "sym": "TSM",
-          "price": 376.05,
-          "chg_pct": 1.47
-        },
-        {
-          "sym": "^VIX",
-          "price": 18.46,
-          "chg_pct": 0.44
-        }
-      ],
-      "movers": "AMD (+7.14%) was the biggest gainer and NVDA (-0.76%) the only chip name down. The desk could not verify a same-day cause for the AMD move from trusted sources; the search found only the CNBC quote page and older background articles.",
-      "news": [
-        {
-          "title": "Advanced Micro Devices, Inc. (AMD) stock quote",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/quotes/AMD"
-        }
-      ],
-      "watch_next": "Next open: whether SMH holds above 465 and SPY above 735, whether the VIX stays below 20, whether AMD holds its large gain, and further news on the Nvidia China-diversion story. Broadcom earnings are reported for December 9 (not independently confirmed).",
-      "desk_call": null,
-      "at": "2026-12-03T21:40:19+00:00"
-    },
     {
       "session": "open",
       "summary": "Chips sold off hard at the open. Per the 15:39 UTC snapshot, SMH fell 6.25% to 439.85, giving back yesterday's 3.02% rebound and more. NVDA dropped 8.82% to 137.29, AMD 9.00% to 446.27, AVGO 8.74% to 314.02 and TSM 4.63% to 358.64. QQQ fell 2.43% to 655.80 and SPY 1.13% to 730.86, so SPY is now below the 735 level the desk was watching. The VIX jumped 14.46% to 21.13, above 20. CNBC attributes the early weakness to a Semafor report that Nvidia may delay its 10-Q and a WSJ report that OpenAI is behind on internal Q4 revenue targets. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
@@ -3518,6 +3461,68 @@
       "watch_next": "Markets are closed Friday, Jan. 1 for New Year's Day, so the next run is Monday, Jan. 4. Watch the year-end close, whether SPY holds the 720 area and SMH holds 420, whether the VIX stays above 19, oil prices, China's response to the AI chip export law (reported effective Jan. 1), and thin holiday-week volume.",
       "desk_call": null,
       "at": "2026-12-31T18:34:57+00:00"
+    },
+    {
+      "session": "close",
+      "summary": "US stocks ended 2026 lower on Thursday, December 31, the last trading day of the year. The snapshot at about 3:34 p.m. Chicago (after the close) showed SPY at 723.41 (-0.85%) and QQQ at 662.52 (-1.06%), with the VIX at 17.69 (+5.17%), below the midday high of 19.25. Chips fell with the market: AVGO -1.74% to 386.85, AMD -1.41% to 466.37, SMH -1.40% to 431.04 and NVDA -1.33% to 134.85, while TSM was down 0.67%. Invezz reported the Dow closed 447 points (0.90%) lower and the S&P 500 fell 0.88% to 7,266.93; its coverage cites rising oil and a volatile year-end, and I did not verify the causes further.",
+      "watchlist": [
+        {
+          "sym": "NVDA",
+          "price": 134.85,
+          "chg_pct": -1.33
+        },
+        {
+          "sym": "SPY",
+          "price": 723.41,
+          "chg_pct": -0.85
+        },
+        {
+          "sym": "QQQ",
+          "price": 662.52,
+          "chg_pct": -1.06
+        },
+        {
+          "sym": "SMH",
+          "price": 431.04,
+          "chg_pct": -1.4
+        },
+        {
+          "sym": "AMD",
+          "price": 466.37,
+          "chg_pct": -1.41
+        },
+        {
+          "sym": "AVGO",
+          "price": 386.85,
+          "chg_pct": -1.74
+        },
+        {
+          "sym": "TSM",
+          "price": 339.09,
+          "chg_pct": -0.67
+        },
+        {
+          "sym": "^VIX",
+          "price": 17.69,
+          "chg_pct": 5.17
+        }
+      ],
+      "movers": "AVGO (-1.74%) and AMD (-1.41%) were the biggest decliners and the VIX rose 5.17%. Stocks recovered slightly from the midday lows (SPY 721.28, VIX 19.25) but still ended the session lower. The snapshot may be delayed up to 15 minutes.",
+      "news": [
+        {
+          "title": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note",
+          "source": "Invezz",
+          "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"
+        },
+        {
+          "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+          "source": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+        }
+      ],
+      "watch_next": "Markets are closed Friday, Jan. 1 for New Year's Day, so the next run is Monday, Jan. 4. Watch the first session of 2027, whether SPY holds the 720 area and SMH holds 420, whether the VIX falls back below 17, oil prices, China's response to the AI chip export law (reported effective Jan. 1), and the return of normal volume after the holiday week.",
+      "desk_call": null,
+      "at": "2026-12-31T21:34:55+00:00"
     }
   ],
   "calls": [
