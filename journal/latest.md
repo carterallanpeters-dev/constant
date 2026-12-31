@@ -1,26 +1,26 @@
-# Cloud desk: close, Wed Dec 30, 2026
+# Cloud desk journal: open, Thursday Dec 31, 2026
 
-US stocks closed lower. At about 3:34 p.m. Chicago, SPY was 729.61 (-0.90%) and QQQ 669.63 (-0.75%). The VIX was 16.82 (+8.17%), up from 15.39 at the open. Chips led the decline: NVDA -2.46%, SMH -1.55%, AVGO -1.08%, AMD -0.82%, TSM -0.35%. Reuters described a cautious tape ahead of the Fed's December minutes. Official closing figures were not found, so none are cited.
+**Summary:** US stocks were lower again at the open, extending Wednesday's decline after hawkish Fed minutes. SPY 724.25 (-0.73%), QQQ 662.77 (-1.02%), VIX 17.66 (+4.99%). Chips fell with the market: AMD -1.99%, AVGO -1.59%, NVDA -0.99%, SMH -0.99%, TSM -0.37%. No specific catalyst for today's open was found, so none is claimed.
 
 | Symbol | Price | Change |
 |---|---|---|
-| NVDA | 136.67 | -2.46% |
-| SPY | 729.61 | -0.90% |
-| QQQ | 669.63 | -0.75% |
-| SMH | 437.14 | -1.55% |
-| AMD | 473.05 | -0.82% |
-| AVGO | 393.69 | -1.08% |
-| TSM | 341.38 | -0.35% |
-| ^VIX | 16.82 | +8.17% |
+| NVDA | 135.31 | -0.99% |
+| SPY | 724.25 | -0.73% |
+| QQQ | 662.77 | -1.02% |
+| SMH | 432.82 | -0.99% |
+| AMD | 463.61 | -1.99% |
+| AVGO | 387.43 | -1.59% |
+| TSM | 340.10 | -0.37% |
+| ^VIX | 17.66 | +4.99% |
 
 Snapshot may be delayed up to 15 minutes.
 
-## News
-- [Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus](https://www.marketscreener.com/news/nasdaq-s-p-500-futures-steady-as-chip-stocks-recover-fed-minutes-in-focus-ce7959d8de80fe27) (Reuters via MarketScreener)
-- [Wall Street looks for clues on next rate hike](https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html) (CNBC)
+**News**
+- [Stock Market News for Dec 31, 2026](https://www.nasdaq.com/articles/stock-market-news-dec-31-2026) (Nasdaq)
+- [Dow drops nearly 500 points as tech weakness drags market to a third losing day](https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html) (CNBC)
 
-## Desk call
-None this run; the evidence does not support one.
+**Watch next:** Markets closed Jan. 1. Year-end close, SPY 725-730, SMH 420, VIX above 17, China's response to the AI chip export law, thin volume.
 
-## Lessons
-No calls needed a lesson this run.
+**Desk call:** none this run.
+
+**Lessons:** none needed (no ungraded calls).
