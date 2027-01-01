@@ -1,68 +1,6 @@
 {
-  "updated": "2026-12-31T21:34:55+00:00",
+  "updated": "2027-01-01T15:34:47+00:00",
   "entries": [
-    {
-      "session": "open",
-      "summary": "Chips sold off hard at the open. Per the 15:39 UTC snapshot, SMH fell 6.25% to 439.85, giving back yesterday's 3.02% rebound and more. NVDA dropped 8.82% to 137.29, AMD 9.00% to 446.27, AVGO 8.74% to 314.02 and TSM 4.63% to 358.64. QQQ fell 2.43% to 655.80 and SPY 1.13% to 730.86, so SPY is now below the 735 level the desk was watching. The VIX jumped 14.46% to 21.13, above 20. CNBC attributes the early weakness to a Semafor report that Nvidia may delay its 10-Q and a WSJ report that OpenAI is behind on internal Q4 revenue targets. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
-      "watchlist": [
-        {
-          "sym": "NVDA",
-          "price": 137.29,
-          "chg_pct": -8.82
-        },
-        {
-          "sym": "SPY",
-          "price": 730.86,
-          "chg_pct": -1.13
-        },
-        {
-          "sym": "QQQ",
-          "price": 655.8,
-          "chg_pct": -2.43
-        },
-        {
-          "sym": "SMH",
-          "price": 439.85,
-          "chg_pct": -6.25
-        },
-        {
-          "sym": "AMD",
-          "price": 446.27,
-          "chg_pct": -9.0
-        },
-        {
-          "sym": "AVGO",
-          "price": 314.02,
-          "chg_pct": -8.74
-        },
-        {
-          "sym": "TSM",
-          "price": 358.64,
-          "chg_pct": -4.63
-        },
-        {
-          "sym": "^VIX",
-          "price": 21.13,
-          "chg_pct": 14.46
-        }
-      ],
-      "movers": "AMD (-9.00%), NVDA (-8.82%) and AVGO (-8.74%) led the decline, reversing AMD's +7.14% gain from Thursday. CNBC's early-Friday coverage cites an unconfirmed Semafor report of a possible Nvidia 10-Q delay and a WSJ report on OpenAI revenue targets hitting neocloud and chip names; the desk did not open the underlying reports.",
-      "news": [
-        {
-          "title": "Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
-        },
-        {
-          "title": "Friday's big stock stories: What's likely to move the market in the next trading session",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/fridays-big-stock-stories-whats-likely-to-move-the-market.html"
-        }
-      ],
-      "watch_next": "Midday and close runs: whether SMH stabilizes near 440 or extends the drop, whether SPY reclaims 735, whether the VIX stays above 20, any Nvidia statement on the 10-Q timing, and follow-up on the OpenAI revenue report. Broadcom earnings are reported for December 9 (not independently confirmed).",
-      "desk_call": null,
-      "at": "2026-12-04T15:40:10+00:00"
-    },
     {
       "session": "midday",
       "summary": "The chip selloff that began at the open eased slightly by midday but stayed deep. Per the 18:39 UTC snapshot, SMH was 445.73 (-5.00%), up from 439.85 (-6.25%) at the open. NVDA was 139.25 (-7.52%), AMD 451.79 (-7.88%), AVGO 317.94 (-7.60%) and TSM 360.95 (-4.02%). QQQ was 656.38 (-2.35%) and SPY 728.91 (-1.39%), still below the 735 level the desk was watching. The VIX was 20.85 (+12.95%), just above 20. Prices are Yahoo Finance data and may be delayed up to 15 minutes.",
@@ -3523,6 +3461,16 @@
       "watch_next": "Markets are closed Friday, Jan. 1 for New Year's Day, so the next run is Monday, Jan. 4. Watch the first session of 2027, whether SPY holds the 720 area and SMH holds 420, whether the VIX falls back below 17, oil prices, China's response to the AI chip export law (reported effective Jan. 1), and the return of normal volume after the holiday week.",
       "desk_call": null,
       "at": "2026-12-31T21:34:55+00:00"
+    },
+    {
+      "session": "open",
+      "summary": "US markets are closed today, Friday January 1, 2027, for New Year's Day. No trading session occurred, so there is no new market data and no desk call.",
+      "watchlist": [],
+      "movers": "None: markets closed.",
+      "news": [],
+      "watch_next": "Markets reopen Monday, January 4, 2027. Watch the first session of the new year and any data releases that week.",
+      "desk_call": null,
+      "at": "2027-01-01T15:34:47+00:00"
     }
   ],
   "calls": [
