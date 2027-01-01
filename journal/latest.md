@@ -1,13 +1,9 @@
-# Cloud desk journal: open, Friday Jan 1, 2027
+# Cloud Desk Journal: 2027-01-01 (midday)
 
-**Summary:** US markets are closed today for New Year's Day. No trading session occurred, so there is no new market data and no desk call.
+US markets are closed today, Friday January 1, 2027, for New Year's Day. No trading session occurred, so there is no new market data and no desk call.
 
-**Watchlist:** none (market closed; the snapshot only repeated Thursday's close).
-
-**News:** none.
-
-**Desk call:** none.
-
-**Lessons:** none needed; all graded calls already have lessons.
-
-**Watch next:** Markets reopen Monday, January 4, 2027.
+- Watchlist: none (market closed)
+- News: none
+- Desk call: none
+- Lessons: none (no calls awaiting grading; record is 1 graded, 1 right)
+- Watch next: Markets reopen Monday, January 4, 2027.
